@@ -1,0 +1,49 @@
+name: Update Steam game list
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-steam-games
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install dependencies
+        run: pip install -r script/requirements.txt
+
+      - name: Fetch Steam games
+        env:
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+        run: python script/fetch_steam_games.py
+
+      - name: Update README timestamp
+        run: python script/update_readme.py
+
+      - name: Commit updated game list
+        run: |
+          if git diff --quiet -- README.md steamapp_list.json steamapp_list_full.json; then
+            echo "Repository data is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md steamapp_list.json steamapp_list_full.json
+          git commit -m "chore: update Steam game list"
+          git push
