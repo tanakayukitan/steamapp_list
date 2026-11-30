@@ -1,5 +1,5 @@
 {
-  "total": 205896,
+  "total": 205933,
   "apps": [
     {
       "appid": 10,
@@ -63143,7 +63143,7 @@
     },
     {
       "appid": 666090,
-      "name": "Bad Government"
+      "name": "Bad Gov"
     },
     {
       "appid": 666100,
@@ -99676,6 +99676,10 @@
     {
       "appid": 895060,
       "name": "My House"
+    },
+    {
+      "appid": 895090,
+      "name": "Fish N Chill"
     },
     {
       "appid": 895110,
@@ -400434,6 +400438,10 @@
       "name": "Stacking Fairy"
     },
     {
+      "appid": 2762540,
+      "name": "Ultimate GTA Blaster"
+    },
+    {
       "appid": 2762560,
       "name": "Abyssal Frontier"
     },
@@ -432116,6 +432124,10 @@
     {
       "appid": 2961340,
       "name": "Secret Psychology"
+    },
+    {
+      "appid": 2961350,
+      "name": "Bladder Brigade"
     },
     {
       "appid": 2961460,
@@ -481870,6 +481882,10 @@
       "name": "Night shift: Warehouse"
     },
     {
+      "appid": 3276990,
+      "name": "Shelved: Supermarket Tidy Up!"
+    },
+    {
       "appid": 3277010,
       "name": "Tin Lord"
     },
@@ -507527,7 +507543,7 @@
     },
     {
       "appid": 3437190,
-      "name": "Always With You: Meow & Mystery"
+      "name": "Always With You"
     },
     {
       "appid": 3437200,
@@ -654142,6 +654158,10 @@
       "name": "Project Tomorrow"
     },
     {
+      "appid": 4402240,
+      "name": "Embergrim"
+    },
+    {
       "appid": 4402250,
       "name": "Disgaea Mayhem"
     },
@@ -701091,7 +701111,7 @@
     },
     {
       "appid": 4728860,
-      "name": "Roll一下勇士"
+      "name": "Dice of Braves"
     },
     {
       "appid": 4728900,
@@ -731434,6 +731454,10 @@
       "name": "Farm Bunnies"
     },
     {
+      "appid": 4935030,
+      "name": "镜头之下"
+    },
+    {
       "appid": 4935060,
       "name": "FarmFriendzy"
     },
@@ -756472,6 +756496,10 @@
     {
       "appid": 5094400,
       "name": "Warchaic"
+    },
+    {
+      "appid": 5094410,
+      "name": "The Cozy Florist"
     },
     {
       "appid": 5094420,
@@ -802874,6 +802902,10 @@
       "name": "Seeds Of Survival"
     },
     {
+      "appid": 5444370,
+      "name": "CUBECRUSHERS: Video Store Tidy Up"
+    },
+    {
       "appid": 5444380,
       "name": "Kusino"
     },
@@ -804504,6 +804536,10 @@
     {
       "appid": 5457010,
       "name": "777 HERO ~The One Who Defies Time~"
+    },
+    {
+      "appid": 5457060,
+      "name": "将棋２"
     },
     {
       "appid": 5457090,
@@ -806174,6 +806210,10 @@
       "name": "Trick or Mistreat?"
     },
     {
+      "appid": 5469240,
+      "name": "Cannon Drift"
+    },
+    {
       "appid": 5469290,
       "name": "Chrome Iris"
     },
@@ -806200,6 +806240,10 @@
     {
       "appid": 5469520,
       "name": "SHOCKWAVE"
+    },
+    {
+      "appid": 5469530,
+      "name": "Tabletime"
     },
     {
       "appid": 5469550,
@@ -806276,6 +806320,10 @@
     {
       "appid": 5470100,
       "name": "Take One Down"
+    },
+    {
+      "appid": 5470200,
+      "name": "File Exploiter"
     },
     {
       "appid": 5470210,
@@ -807387,7 +807435,7 @@
     },
     {
       "appid": 5479340,
-      "name": "An incremental city from a word search: Wordhood"
+      "name": "Wordhood: Incremental City from a Word Search"
     },
     {
       "appid": 5479360,
@@ -812966,6 +813014,10 @@
       "name": "Polish Liquor Store Tidy Up"
     },
     {
+      "appid": 5527970,
+      "name": "POPINTOGETHER"
+    },
+    {
       "appid": 5528010,
       "name": "风车农场悬案"
     },
@@ -813208,6 +813260,10 @@
     {
       "appid": 5529590,
       "name": "Entropic Signal"
+    },
+    {
+      "appid": 5529670,
+      "name": "Isohoppa"
     },
     {
       "appid": 5529710,
@@ -815484,6 +815540,10 @@
     {
       "appid": 5548410,
       "name": "World First Kill Challenge"
+    },
+    {
+      "appid": 5548420,
+      "name": "苹果，金融与信任"
     },
     {
       "appid": 5548510,
@@ -820558,6 +820618,10 @@
       "name": "SEA CATCH"
     },
     {
+      "appid": 5601500,
+      "name": "Order・Order"
+    },
+    {
       "appid": 5601510,
       "name": "A Secret Stay With : Hana"
     },
@@ -820804,6 +820868,10 @@
     {
       "appid": 5604300,
       "name": "Doody Calls - Turd World War"
+    },
+    {
+      "appid": 5604340,
+      "name": "Survive on Wheels"
     },
     {
       "appid": 5604410,
@@ -821160,6 +821228,10 @@
     {
       "appid": 5608170,
       "name": "Voidrush"
+    },
+    {
+      "appid": 5608190,
+      "name": "Jingle Boom"
     },
     {
       "appid": 5608300,
@@ -821866,6 +821938,10 @@
       "name": "Infinity Reactor"
     },
     {
+      "appid": 5619210,
+      "name": "Blast Guilds: Bomb Buddies"
+    },
+    {
       "appid": 5619240,
       "name": "Debt Demolition"
     },
@@ -822040,6 +822116,10 @@
     {
       "appid": 5622730,
       "name": "Silent Hunt: Horror Escape"
+    },
+    {
+      "appid": 5622740,
+      "name": "Penguin Pickup Party"
     },
     {
       "appid": 5622790,
@@ -822218,6 +822298,10 @@
       "name": "HellSouL"
     },
     {
+      "appid": 5624110,
+      "name": "Grill Shift"
+    },
+    {
       "appid": 5624120,
       "name": "UNK.A.N.I. VALLEY: MANA Special Operations Unit"
     },
@@ -822332,6 +822416,10 @@
     {
       "appid": 5625570,
       "name": "猫与夜归人"
+    },
+    {
+      "appid": 5625580,
+      "name": "Back to Work"
     },
     {
       "appid": 5625610,
@@ -822554,6 +822642,10 @@
       "name": "Game compressor"
     },
     {
+      "appid": 5628540,
+      "name": "Hostile Work Environment"
+    },
+    {
       "appid": 5628690,
       "name": "SHARDFALL"
     },
@@ -822624,6 +822716,10 @@
     {
       "appid": 5630300,
       "name": "Welcome to Gary's Warehouse"
+    },
+    {
+      "appid": 5630320,
+      "name": "俄罗斯方块2026"
     },
     {
       "appid": 5630330,
@@ -822766,6 +822862,10 @@
       "name": "Soul Of Sin"
     },
     {
+      "appid": 5633210,
+      "name": "Ancings: Human Kingdoms"
+    },
+    {
       "appid": 5633330,
       "name": "Zero Ops: Covert Warfare"
     },
@@ -822824,6 +822924,10 @@
     {
       "appid": 5634660,
       "name": "山河群侠传"
+    },
+    {
+      "appid": 5634680,
+      "name": "大唐生死簿"
     },
     {
       "appid": 5634690,
@@ -823010,6 +823114,10 @@
       "name": "Ping Pong with Augments"
     },
     {
+      "appid": 5637860,
+      "name": "Galaxy Defender"
+    },
+    {
       "appid": 5637870,
       "name": "Mercenary Survivors"
     },
@@ -823064,6 +823172,10 @@
     {
       "appid": 5638830,
       "name": "VVid"
+    },
+    {
+      "appid": 5638900,
+      "name": "TCG Grading Simulator"
     },
     {
       "appid": 5638920,
@@ -823258,6 +823370,10 @@
       "name": "Relic & Ruse"
     },
     {
+      "appid": 5641980,
+      "name": "Star Harvester"
+    },
+    {
       "appid": 5642000,
       "name": "Border Trail"
     },
@@ -823310,6 +823426,10 @@
       "name": "forge time"
     },
     {
+      "appid": 5642780,
+      "name": "Dirty Buzzness"
+    },
+    {
       "appid": 5643410,
       "name": "Drink the Ocean"
     },
@@ -823340,6 +823460,10 @@
     {
       "appid": 5643840,
       "name": "Paranormal Countermeasure AI LARU: The 4:44 Tunnel"
+    },
+    {
+      "appid": 5643880,
+      "name": "Pixboy Pixgun"
     },
     {
       "appid": 5644020,
@@ -823466,6 +823590,10 @@
       "name": "Bronze Commander"
     },
     {
+      "appid": 5647600,
+      "name": "The Intelligence Horizon"
+    },
+    {
       "appid": 5647950,
       "name": "Boom 'er Bust"
     },
@@ -823480,6 +823608,10 @@
     {
       "appid": 5648780,
       "name": "Huerto en Apuros: Garden in Trouble"
+    },
+    {
+      "appid": 5648840,
+      "name": "Tierras de Gadir"
     },
     {
       "appid": 5648870,
@@ -823530,6 +823662,18 @@
       "name": "GEKOKUJO"
     },
     {
+      "appid": 5650710,
+      "name": "Lomekwi"
+    },
+    {
+      "appid": 5650730,
+      "name": "それ、地雷です。"
+    },
+    {
+      "appid": 5650750,
+      "name": "Frontier Command"
+    },
+    {
       "appid": 5650830,
       "name": "Eightfold Depth's"
     },
@@ -823552,6 +823696,10 @@
     {
       "appid": 5654260,
       "name": "NEONOVA Puzzle: Pink"
+    },
+    {
+      "appid": 5654290,
+      "name": "Trippies Jump"
     },
     {
       "appid": 5654500,
