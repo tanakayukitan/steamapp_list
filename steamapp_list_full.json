@@ -1,5 +1,5 @@
 {
-  "total": 206722,
+  "total": 206999,
   "apps": [
     {
       "appid": 10,
@@ -146726,6 +146726,10 @@
       "name": "Beat Or Die The MiniGames"
     },
     {
+      "appid": 1189410,
+      "name": "Whisperwood Idle"
+    },
+    {
       "appid": 1189440,
       "name": "VenusBlood FRONTIER International"
     },
@@ -182886,10 +182890,6 @@
       "name": "CYBERSPACE VR"
     },
     {
-      "appid": 1411410,
-      "name": "Paddle Combat"
-    },
-    {
       "appid": 1411420,
       "name": "Ordeal"
     },
@@ -193448,6 +193448,10 @@
     {
       "appid": 1476230,
       "name": "Elmarion: the Lost Temple"
+    },
+    {
+      "appid": 1476260,
+      "name": "Iron & Valor - Rhodesian Bush War"
     },
     {
       "appid": 1476330,
@@ -267538,10 +267542,6 @@
       "name": "VPet"
     },
     {
-      "appid": 1921040,
-      "name": "Wizard of Hunting Life"
-    },
-    {
       "appid": 1921090,
       "name": "Tokyo Cop"
     },
@@ -274776,6 +274776,10 @@
     {
       "appid": 1963950,
       "name": "Gasnator"
+    },
+    {
+      "appid": 1963960,
+      "name": "Blocko"
     },
     {
       "appid": 1963990,
@@ -321154,6 +321158,10 @@
       "name": "Maze / Break"
     },
     {
+      "appid": 2268180,
+      "name": "Croquis City"
+    },
+    {
       "appid": 2268200,
       "name": "WakaVR"
     },
@@ -325906,6 +325914,10 @@
       "name": "Valravn"
     },
     {
+      "appid": 2297520,
+      "name": "Titans of Time"
+    },
+    {
       "appid": 2297530,
       "name": "Gabenwood 3: 99 Hidden Yen"
     },
@@ -327944,6 +327956,10 @@
     {
       "appid": 2310500,
       "name": "Ortheo's Interdimensional Jam Session"
+    },
+    {
+      "appid": 2310540,
+      "name": "Balalaika"
     },
     {
       "appid": 2310550,
@@ -359092,6 +359108,10 @@
     {
       "appid": 2495040,
       "name": "Electation"
+    },
+    {
+      "appid": 2495050,
+      "name": "Merge Adventure: Magic Dragons"
     },
     {
       "appid": 2495080,
@@ -416318,6 +416338,10 @@
       "name": "Become the Moon"
     },
     {
+      "appid": 2862910,
+      "name": "POTION BAZAAR"
+    },
+    {
       "appid": 2862960,
       "name": "Scary Stories"
     },
@@ -433082,10 +433106,6 @@
       "name": "Priest With a Gun"
     },
     {
-      "appid": 2967210,
-      "name": "Wild Harmony"
-    },
-    {
       "appid": 2967220,
       "name": "Parasomnia"
     },
@@ -441246,6 +441266,10 @@
       "name": "Neon City Hacker"
     },
     {
+      "appid": 3020080,
+      "name": "Celestial Tower"
+    },
+    {
       "appid": 3020100,
       "name": "Quentin Playtime"
     },
@@ -447568,6 +447592,10 @@
     {
       "appid": 3059850,
       "name": "Skibi's Castle TD 2"
+    },
+    {
+      "appid": 3060060,
+      "name": "Titanium Nephilim"
     },
     {
       "appid": 3060080,
@@ -459724,6 +459752,10 @@
     {
       "appid": 3134140,
       "name": "Small Maze"
+    },
+    {
+      "appid": 3134190,
+      "name": "Way Out"
     },
     {
       "appid": 3134280,
@@ -479306,6 +479338,10 @@
       "name": "Your Story: Games with Death"
     },
     {
+      "appid": 3257790,
+      "name": "Farked"
+    },
+    {
       "appid": 3257860,
       "name": "The Backrooms: Final Destination"
     },
@@ -496476,6 +496512,10 @@
     {
       "appid": 3368940,
       "name": "Someone is behind you"
+    },
+    {
+      "appid": 3368950,
+      "name": "Syco Realm Survival"
     },
     {
       "appid": 3368980,
@@ -533487,7 +533527,7 @@
     },
     {
       "appid": 3610120,
-      "name": "Mead & Glory"
+      "name": "Final Pint"
     },
     {
       "appid": 3610130,
@@ -552763,7 +552803,7 @@
     },
     {
       "appid": 3734940,
-      "name": "Hextalia"
+      "name": "Hextalia: Tower Defense"
     },
     {
       "appid": 3734980,
@@ -569536,6 +569576,10 @@
     {
       "appid": 3848270,
       "name": "Yacht Dice Family"
+    },
+    {
+      "appid": 3848310,
+      "name": "Typosss"
     },
     {
       "appid": 3848320,
@@ -586435,7 +586479,7 @@
     },
     {
       "appid": 3951320,
-      "name": "Sellsword Tales"
+      "name": "Sellsword Tales: Act I"
     },
     {
       "appid": 3951330,
@@ -593566,6 +593610,10 @@
       "name": "FerryMan"
     },
     {
+      "appid": 3995870,
+      "name": "STOP!"
+    },
+    {
       "appid": 3995900,
       "name": "Pro League Golf Simulator"
     },
@@ -598812,10 +598860,6 @@
     {
       "appid": 4032360,
       "name": "The C0RE"
-    },
-    {
-      "appid": 4032410,
-      "name": "OnlySins"
     },
     {
       "appid": 4032480,
@@ -615502,6 +615546,10 @@
       "name": "山卡拉Shankala"
     },
     {
+      "appid": 4145710,
+      "name": "Move It Bro"
+    },
+    {
       "appid": 4145740,
       "name": "Dybbuk"
     },
@@ -628390,6 +628438,10 @@
       "name": "Fourteen Years of Flames"
     },
     {
+      "appid": 4228840,
+      "name": "Gaksu: Crafting Woodblock Prints"
+    },
+    {
       "appid": 4228860,
       "name": "MagusiaN"
     },
@@ -632072,6 +632124,10 @@
     {
       "appid": 4252410,
       "name": "Gravity Station"
+    },
+    {
+      "appid": 4252420,
+      "name": "Succubus Inc."
     },
     {
       "appid": 4252430,
@@ -635836,10 +635892,6 @@
     {
       "appid": 4275550,
       "name": "OMEA"
-    },
-    {
-      "appid": 4275560,
-      "name": "Apu's frenlyquest"
     },
     {
       "appid": 4275570,
@@ -641332,10 +641384,6 @@
     {
       "appid": 4307830,
       "name": "爆走!!おそうじカート"
-    },
-    {
-      "appid": 4307870,
-      "name": "Lovu Lovu Pizza Pig"
     },
     {
       "appid": 4307920,
@@ -647756,6 +647804,10 @@
     {
       "appid": 4355010,
       "name": "Hovertron"
+    },
+    {
+      "appid": 4355040,
+      "name": "The Darkening"
     },
     {
       "appid": 4355070,
@@ -656624,6 +656676,10 @@
     {
       "appid": 4418770,
       "name": "Snack Smasher"
+    },
+    {
+      "appid": 4418800,
+      "name": "Nether Wallop"
     },
     {
       "appid": 4418860,
@@ -665638,6 +665694,10 @@
       "name": "Flattop Fury"
     },
     {
+      "appid": 4485250,
+      "name": "PARADOX"
+    },
+    {
       "appid": 4485320,
       "name": "Blazing Strike: R.Evolution"
     },
@@ -668606,6 +668666,10 @@
       "name": "Dinosaurium"
     },
     {
+      "appid": 4508810,
+      "name": "Bardwynn"
+    },
+    {
       "appid": 4508820,
       "name": "Telenovela Simulator"
     },
@@ -669324,10 +669388,6 @@
     {
       "appid": 4513980,
       "name": "OWGameKit: The Game"
-    },
-    {
-      "appid": 4514030,
-      "name": "Wonderking WD"
     },
     {
       "appid": 4514040,
@@ -675064,6 +675124,10 @@
     {
       "appid": 4548510,
       "name": "Shiki Tea House"
+    },
+    {
+      "appid": 4548520,
+      "name": "Neon Syntax"
     },
     {
       "appid": 4548550,
@@ -692263,7 +692327,7 @@
     },
     {
       "appid": 4662250,
-      "name": "Resurgis: Rise of the Dead"
+      "name": "Resurgis"
     },
     {
       "appid": 4662260,
@@ -693598,6 +693662,10 @@
       "name": "Armu's Sokoban Adventure"
     },
     {
+      "appid": 4671500,
+      "name": "Demons Play Fetch Too!!"
+    },
+    {
       "appid": 4671560,
       "name": "PicoBellum"
     },
@@ -693984,10 +694052,6 @@
     {
       "appid": 4674010,
       "name": "TORR"
-    },
-    {
-      "appid": 4674020,
-      "name": "VMateGO"
     },
     {
       "appid": 4674030,
@@ -700142,6 +700206,10 @@
       "name": "Pinguino"
     },
     {
+      "appid": 4717970,
+      "name": "Swords of the Savage Coast"
+    },
+    {
       "appid": 4717990,
       "name": "Fantasy to Kill"
     },
@@ -701476,6 +701544,10 @@
     {
       "appid": 4729520,
       "name": "Apestin Explorer"
+    },
+    {
+      "appid": 4729530,
+      "name": "Coin Woned"
     },
     {
       "appid": 4729550,
@@ -711862,6 +711934,10 @@
       "name": "Almost There"
     },
     {
+      "appid": 4804980,
+      "name": "Guns & Zombies"
+    },
+    {
       "appid": 4804990,
       "name": "Totally Safe Delivery NOT"
     },
@@ -714358,6 +714434,10 @@
       "name": "Chumacho Jones"
     },
     {
+      "appid": 4823190,
+      "name": "Fourcast"
+    },
+    {
       "appid": 4823240,
       "name": "WashMate"
     },
@@ -715911,7 +715991,7 @@
     },
     {
       "appid": 4832880,
-      "name": "Selubra"
+      "name": "Karree Yuvello"
     },
     {
       "appid": 4832890,
@@ -722650,10 +722730,6 @@
       "name": "The Tower Of The Mad Wizard"
     },
     {
-      "appid": 4878480,
-      "name": "BordQ"
-    },
-    {
       "appid": 4878520,
       "name": "Lady Legal Officer's Submission Training"
     },
@@ -723536,6 +723612,10 @@
     {
       "appid": 4884540,
       "name": "The Thrill of the Fight 2"
+    },
+    {
+      "appid": 4884550,
+      "name": "Kins"
     },
     {
       "appid": 4884560,
@@ -726538,6 +726618,10 @@
       "name": "Railflow"
     },
     {
+      "appid": 4903140,
+      "name": "Hunker Down Dude!"
+    },
+    {
       "appid": 4903150,
       "name": "Puck's Seamlessifier + Ripper"
     },
@@ -726692,6 +726776,10 @@
     {
       "appid": 4904060,
       "name": "Roll and Die"
+    },
+    {
+      "appid": 4904070,
+      "name": "YumYum Dungeon: Dinner Fights Back!?"
     },
     {
       "appid": 4904080,
@@ -737886,6 +737974,10 @@
       "name": "Photo Booth Pro"
     },
     {
+      "appid": 4971680,
+      "name": "月依花恋"
+    },
+    {
       "appid": 4971690,
       "name": "Heartwood Incremental"
     },
@@ -738100,6 +738192,10 @@
     {
       "appid": 4973070,
       "name": "Hollowtone"
+    },
+    {
+      "appid": 4973090,
+      "name": "Forgotten Shop: Dust Off & Tidy Up"
     },
     {
       "appid": 4973120,
@@ -739056,6 +739152,10 @@
     {
       "appid": 4980280,
       "name": "Farmer and Ghost"
+    },
+    {
+      "appid": 4980300,
+      "name": "Solenoid"
     },
     {
       "appid": 4980310,
@@ -743202,6 +743302,10 @@
       "name": "Wasteland Future"
     },
     {
+      "appid": 5006930,
+      "name": "Margaret's Computer"
+    },
+    {
       "appid": 5006950,
       "name": "Witch's Wish"
     },
@@ -743988,6 +744092,10 @@
     {
       "appid": 5012130,
       "name": "Pill & Chill"
+    },
+    {
+      "appid": 5012150,
+      "name": "ZANSHIN"
     },
     {
       "appid": 5012170,
@@ -748046,6 +748154,10 @@
       "name": "PLACER-1"
     },
     {
+      "appid": 5038710,
+      "name": "Choom: Survivors"
+    },
+    {
       "appid": 5038720,
       "name": "Iron Void : Silent Space"
     },
@@ -749422,6 +749534,10 @@
       "name": "Rally Point: 3030"
     },
     {
+      "appid": 5046810,
+      "name": "Action Physics Land"
+    },
+    {
       "appid": 5046820,
       "name": "Ultimate Racing Simulator 1"
     },
@@ -750784,6 +750900,10 @@
     {
       "appid": 5055110,
       "name": "Closed-In"
+    },
+    {
+      "appid": 5055120,
+      "name": "Fate Rift"
     },
     {
       "appid": 5055130,
@@ -752730,10 +752850,6 @@
       "name": "Minefield: Rupture"
     },
     {
-      "appid": 5067900,
-      "name": "The Killing Shift"
-    },
-    {
       "appid": 5067930,
       "name": "PooDaddy"
     },
@@ -754630,6 +754746,10 @@
       "name": "Grim Wanderings Reborn"
     },
     {
+      "appid": 5079720,
+      "name": "The Evertree Must Live"
+    },
+    {
       "appid": 5079730,
       "name": "Long Watch"
     },
@@ -755540,6 +755660,14 @@
     {
       "appid": 5085900,
       "name": "Pupmancer"
+    },
+    {
+      "appid": 5085930,
+      "name": "Whale Pack"
+    },
+    {
+      "appid": 5085940,
+      "name": "Blood, Paws & Spears"
     },
     {
       "appid": 5085990,
@@ -761570,6 +761698,10 @@
       "name": "Русь: исток"
     },
     {
+      "appid": 5125920,
+      "name": "CRUSH SQUAD"
+    },
+    {
       "appid": 5125930,
       "name": "Clawstral"
     },
@@ -763664,6 +763796,10 @@
     {
       "appid": 5140030,
       "name": "You Should Consider Making a Burger EX"
+    },
+    {
+      "appid": 5140080,
+      "name": "Bike Friendzy"
     },
     {
       "appid": 5140100,
@@ -767614,6 +767750,10 @@
       "name": "The Haunted Archives"
     },
     {
+      "appid": 5169660,
+      "name": "Never Die Again"
+    },
+    {
       "appid": 5169690,
       "name": "Dystopia"
     },
@@ -768182,6 +768322,10 @@
       "name": "Honey, Can You Take Out the Trash?"
     },
     {
+      "appid": 5173580,
+      "name": "Darwin & Doug"
+    },
+    {
       "appid": 5173610,
       "name": "Arboreal Hotel"
     },
@@ -768500,6 +768644,10 @@
     {
       "appid": 5175310,
       "name": "Worst Class Ever"
+    },
+    {
+      "appid": 5175360,
+      "name": "Carnastra"
     },
     {
       "appid": 5175420,
@@ -771346,6 +771494,10 @@
       "name": "LUCID"
     },
     {
+      "appid": 5194820,
+      "name": "太上老君的炼丹炉"
+    },
+    {
       "appid": 5194840,
       "name": "JUST PRESS SPACE"
     },
@@ -772392,6 +772544,10 @@
     {
       "appid": 5202890,
       "name": "Ol' Bud"
+    },
+    {
+      "appid": 5202930,
+      "name": "MorphologyNightward"
     },
     {
       "appid": 5202940,
@@ -776122,6 +776278,10 @@
       "name": "Axiom of Stars"
     },
     {
+      "appid": 5231510,
+      "name": "SCRAP THE GIANT"
+    },
+    {
       "appid": 5231520,
       "name": "Your Fortune Teller"
     },
@@ -776500,6 +776660,10 @@
     {
       "appid": 5234530,
       "name": "Sweet Saviour"
+    },
+    {
+      "appid": 5234560,
+      "name": "Bastion Grid: Tactical Defense Command"
     },
     {
       "appid": 5234650,
@@ -777651,7 +777815,7 @@
     },
     {
       "appid": 5243880,
-      "name": "Redundant Witness Protocol"
+      "name": "Redundant Witness Protocol: Two-Player Horror"
     },
     {
       "appid": 5243920,
@@ -778738,10 +778902,6 @@
       "name": "Phantasia: Lost Shells"
     },
     {
-      "appid": 5251790,
-      "name": "Hovermate"
-    },
-    {
       "appid": 5251800,
       "name": "Z-Defender"
     },
@@ -778988,10 +779148,6 @@
     {
       "appid": 5253740,
       "name": "Frost 2 - Survival Roguelike Deckbuilder"
-    },
-    {
-      "appid": 5253750,
-      "name": "MUSE Agency"
     },
     {
       "appid": 5253780,
@@ -780694,6 +780850,10 @@
       "name": "Market Resolve: Trading Survival"
     },
     {
+      "appid": 5267680,
+      "name": "Creamy Ice Creams"
+    },
+    {
       "appid": 5267690,
       "name": "Accompanied"
     },
@@ -781434,10 +781594,6 @@
       "name": "Ecos de Valdrenne"
     },
     {
-      "appid": 5273580,
-      "name": "VORIX"
-    },
-    {
       "appid": 5273650,
       "name": "Cannonwake Clash"
     },
@@ -781452,6 +781608,10 @@
     {
       "appid": 5273700,
       "name": "Kira the Fox: Crystals of Harmony"
+    },
+    {
+      "appid": 5273710,
+      "name": "Loom Studio"
     },
     {
       "appid": 5273880,
@@ -782940,6 +783100,10 @@
     {
       "appid": 5285860,
       "name": "Peexel Casino"
+    },
+    {
+      "appid": 5285870,
+      "name": "Arkham Horror: The Card Game"
     },
     {
       "appid": 5285880,
@@ -787446,6 +787610,10 @@
       "name": "Emberquiver"
     },
     {
+      "appid": 5322550,
+      "name": "Big Tower"
+    },
+    {
       "appid": 5322590,
       "name": "Railwright"
     },
@@ -790494,10 +790662,6 @@
       "name": "Queen's Pact"
     },
     {
-      "appid": 5346070,
-      "name": "Romantic Roommate"
-    },
-    {
       "appid": 5346150,
       "name": "Indian Truck Simulator"
     },
@@ -791160,6 +791324,10 @@
     {
       "appid": 5351830,
       "name": "CHARNEL"
+    },
+    {
+      "appid": 5351840,
+      "name": "Floorball League 2"
     },
     {
       "appid": 5351850,
@@ -792078,6 +792246,10 @@
       "name": "MMA Promoter"
     },
     {
+      "appid": 5358380,
+      "name": "SHOT UNBOUND"
+    },
+    {
       "appid": 5358400,
       "name": "Idle Cultivator: Ascend Together"
     },
@@ -792484,6 +792656,10 @@
     {
       "appid": 5361370,
       "name": "The Theory of Humanity"
+    },
+    {
+      "appid": 5361380,
+      "name": "The Castle in the Sky"
     },
     {
       "appid": 5361400,
@@ -792952,6 +793128,10 @@
     {
       "appid": 5364730,
       "name": "Apex Armada"
+    },
+    {
+      "appid": 5364740,
+      "name": "Big Giant Skateboard"
     },
     {
       "appid": 5364770,
@@ -795178,10 +795358,6 @@
       "name": "Space Beads - The Sphincter"
     },
     {
-      "appid": 5381230,
-      "name": "Route Ranger"
-    },
-    {
       "appid": 5381250,
       "name": "Grim Guild"
     },
@@ -795396,6 +795572,10 @@
     {
       "appid": 5382480,
       "name": "Mining Days"
+    },
+    {
+      "appid": 5382550,
+      "name": "Trust No Fruit"
     },
     {
       "appid": 5382560,
@@ -795800,10 +795980,6 @@
     {
       "appid": 5385420,
       "name": "Wizard Survivor: The Long Hunt"
-    },
-    {
-      "appid": 5385440,
-      "name": "Obsession"
     },
     {
       "appid": 5385490,
@@ -797239,7 +797415,7 @@
     },
     {
       "appid": 5395930,
-      "name": "Hello Triangle: Build a GPU"
+      "name": "Hello Triangle"
     },
     {
       "appid": 5395940,
@@ -798460,6 +798636,10 @@
     {
       "appid": 5405550,
       "name": "Multipolar"
+    },
+    {
+      "appid": 5405560,
+      "name": "ROUTE"
     },
     {
       "appid": 5405590,
@@ -800582,6 +800762,10 @@
       "name": "One More Siege"
     },
     {
+      "appid": 5421860,
+      "name": "Oekaki Utopia"
+    },
+    {
       "appid": 5421890,
       "name": "Dark Fever"
     },
@@ -800748,6 +800932,10 @@
     {
       "appid": 5422920,
       "name": "World of Two Worlds"
+    },
+    {
+      "appid": 5422940,
+      "name": "Zombied"
     },
     {
       "appid": 5422950,
@@ -802283,7 +802471,7 @@
     },
     {
       "appid": 5433740,
-      "name": "Ringward"
+      "name": "Wizard's Table: Idle Castle Defense"
     },
     {
       "appid": 5433750,
@@ -803150,6 +803338,10 @@
       "name": "The Stolen Dawn"
     },
     {
+      "appid": 5439850,
+      "name": "Cotton plantation"
+    },
+    {
       "appid": 5439870,
       "name": "TANK BRAWL ROYALE ARENA"
     },
@@ -803499,7 +803691,7 @@
     },
     {
       "appid": 5442500,
-      "name": "中国式二游"
+      "name": "Chinese-Style Gacha Company"
     },
     {
       "appid": 5442520,
@@ -803908,6 +804100,10 @@
     {
       "appid": 5445850,
       "name": "Commander's Dilemma"
+    },
+    {
+      "appid": 5445860,
+      "name": "RECURUSH"
     },
     {
       "appid": 5445870,
@@ -804443,7 +804639,7 @@
     },
     {
       "appid": 5449630,
-      "name": "Driftholm"
+      "name": "Welkinstead"
     },
     {
       "appid": 5449650,
@@ -806062,6 +806258,10 @@
       "name": "Voltform"
     },
     {
+      "appid": 5461910,
+      "name": "LOTTO LOTTO PANIC"
+    },
+    {
       "appid": 5461930,
       "name": "Just One More Catch"
     },
@@ -806180,6 +806380,10 @@
     {
       "appid": 5462530,
       "name": "Nebulon Colony"
+    },
+    {
+      "appid": 5462550,
+      "name": "末日供应商"
     },
     {
       "appid": 5462560,
@@ -806582,6 +806786,10 @@
       "name": "Midnight Skull Boutique"
     },
     {
+      "appid": 5465510,
+      "name": "Pivotal"
+    },
+    {
       "appid": 5465530,
       "name": "Death By Robot"
     },
@@ -806940,6 +807148,10 @@
     {
       "appid": 5467970,
       "name": "Town By Truck"
+    },
+    {
+      "appid": 5467990,
+      "name": "ドカ食い！ぱくぱくデストロイ"
     },
     {
       "appid": 5468020,
@@ -807328,6 +807540,10 @@
     {
       "appid": 5471340,
       "name": "Ottocup: Illustrated Street Football"
+    },
+    {
+      "appid": 5471360,
+      "name": "Last Element"
     },
     {
       "appid": 5471370,
@@ -809046,6 +809262,10 @@
       "name": "WOOJOO"
     },
     {
+      "appid": 5484670,
+      "name": "Needle In A Haystack Together"
+    },
+    {
       "appid": 5484730,
       "name": "Hentai Milf Desire"
     },
@@ -809635,7 +809855,7 @@
     },
     {
       "appid": 5489700,
-      "name": "Tapal"
+      "name": "Tapal: AI Desktop Companion"
     },
     {
       "appid": 5489720,
@@ -810142,6 +810362,10 @@
       "name": "Splash Bash: Hot Springs Party"
     },
     {
+      "appid": 5494290,
+      "name": "Baron Nebula"
+    },
+    {
       "appid": 5494340,
       "name": "Totally Not Gaming"
     },
@@ -810562,6 +810786,10 @@
       "name": "Uncatalogued"
     },
     {
+      "appid": 5497210,
+      "name": "Leaf Sorter Revolution"
+    },
+    {
       "appid": 5497220,
       "name": "Juchetopia"
     },
@@ -810584,6 +810812,10 @@
     {
       "appid": 5497380,
       "name": "Refund Me TD 2"
+    },
+    {
+      "appid": 5497410,
+      "name": "Clogfather"
     },
     {
       "appid": 5497470,
@@ -810616,10 +810848,6 @@
     {
       "appid": 5497610,
       "name": "SJM - Ski Jumping Manager"
-    },
-    {
-      "appid": 5497620,
-      "name": "KohiRVC"
     },
     {
       "appid": 5497660,
@@ -810720,6 +810948,10 @@
     {
       "appid": 5498640,
       "name": "Terra Alpina"
+    },
+    {
+      "appid": 5498650,
+      "name": "Claimed Sky"
     },
     {
       "appid": 5498660,
@@ -811012,6 +811244,10 @@
     {
       "appid": 5500750,
       "name": "BENEATH PARADISE"
+    },
+    {
+      "appid": 5500820,
+      "name": "Learn German: Flashcard Memory Match (Vocab Trainer)"
     },
     {
       "appid": 5500910,
@@ -811598,6 +811834,10 @@
       "name": "Thirsty Girls: A Magical Sugar Café"
     },
     {
+      "appid": 5506020,
+      "name": "ANOTHER SACRIFICE... GOOD..."
+    },
+    {
       "appid": 5506030,
       "name": "挖哦 WOoOW"
     },
@@ -811708,6 +811948,10 @@
     {
       "appid": 5507320,
       "name": "Ancient Moves: Hnefatafl (Viking Chess)"
+    },
+    {
+      "appid": 5507360,
+      "name": "Pro Court 27"
     },
     {
       "appid": 5507390,
@@ -812370,6 +812614,10 @@
       "name": "The King's Command"
     },
     {
+      "appid": 5513280,
+      "name": "MotPop"
+    },
+    {
       "appid": 5513290,
       "name": "Majority"
     },
@@ -812522,6 +812770,10 @@
       "name": "The Last Marshmallow"
     },
     {
+      "appid": 5514380,
+      "name": "American Mail Service"
+    },
+    {
       "appid": 5514410,
       "name": "Jamo Baduk"
     },
@@ -812572,6 +812824,10 @@
     {
       "appid": 5514750,
       "name": "CRUSHMINO"
+    },
+    {
+      "appid": 5514780,
+      "name": "Red Hail: Northern Republic"
     },
     {
       "appid": 5514810,
@@ -812640,6 +812896,10 @@
     {
       "appid": 5515350,
       "name": "Re: The Adventures of Dreik and Xit"
+    },
+    {
+      "appid": 5515370,
+      "name": "Vaxter"
     },
     {
       "appid": 5515410,
@@ -813202,6 +813462,10 @@
       "name": "By the Coast"
     },
     {
+      "appid": 5519960,
+      "name": "Driver Manager"
+    },
+    {
       "appid": 5520020,
       "name": "Echoes of Enora"
     },
@@ -813220,6 +813484,10 @@
     {
       "appid": 5520100,
       "name": "Warithmetic"
+    },
+    {
+      "appid": 5520180,
+      "name": "Critterlight"
     },
     {
       "appid": 5520240,
@@ -813488,6 +813756,10 @@
     {
       "appid": 5522400,
       "name": "Moon Zero"
+    },
+    {
+      "appid": 5522410,
+      "name": "Downhill Dummies"
     },
     {
       "appid": 5522420,
@@ -814238,6 +814510,10 @@
       "name": "Blind Chess"
     },
     {
+      "appid": 5529100,
+      "name": "Korean Army Simulator"
+    },
+    {
       "appid": 5529120,
       "name": "Forkbound"
     },
@@ -814274,6 +814550,10 @@
       "name": "Temple of Patience: [ 1xSCREEN//0xRNG ]"
     },
     {
+      "appid": 5529430,
+      "name": "Notorious"
+    },
+    {
       "appid": 5529470,
       "name": "Cabbie Chaos"
     },
@@ -814288,6 +814568,10 @@
     {
       "appid": 5529500,
       "name": "Prison Archive: Detective Files"
+    },
+    {
+      "appid": 5529520,
+      "name": "Earth's Vanguard"
     },
     {
       "appid": 5529550,
@@ -815028,6 +815312,10 @@
     {
       "appid": 5535800,
       "name": "Arkhanium"
+    },
+    {
+      "appid": 5535820,
+      "name": "Little Cooks"
     },
     {
       "appid": 5535830,
@@ -815842,6 +816130,10 @@
       "name": "Mend"
     },
     {
+      "appid": 5542240,
+      "name": "Art, Apparently"
+    },
+    {
       "appid": 5542290,
       "name": "Cinder Scav: 2381"
     },
@@ -816112,10 +816404,6 @@
     {
       "appid": 5544090,
       "name": "REM-KILL"
-    },
-    {
-      "appid": 5544110,
-      "name": "N-LOG"
     },
     {
       "appid": 5544120,
@@ -816526,10 +816814,6 @@
       "name": "Mondrian Puzzle"
     },
     {
-      "appid": 5547320,
-      "name": "Double-Life With Busty Thief & Busty Knight"
-    },
-    {
       "appid": 5547360,
       "name": "Revival Journey"
     },
@@ -816738,8 +817022,8 @@
       "name": "Pro Lens"
     },
     {
-      "appid": 5549130,
-      "name": "CCTV NVR"
+      "appid": 5549000,
+      "name": "Unknown User"
     },
     {
       "appid": 5549240,
@@ -816760,6 +817044,10 @@
     {
       "appid": 5549300,
       "name": "SOVOK: Battle Royale"
+    },
+    {
+      "appid": 5549310,
+      "name": "It Was All Yellow"
     },
     {
       "appid": 5549320,
@@ -817706,6 +817994,10 @@
       "name": "Crude Intention"
     },
     {
+      "appid": 5557910,
+      "name": "Night Archivar"
+    },
+    {
       "appid": 5557920,
       "name": "XenoTrax"
     },
@@ -818186,6 +818478,10 @@
       "name": "RollForParty"
     },
     {
+      "appid": 5563070,
+      "name": "Found by Sound"
+    },
+    {
       "appid": 5563080,
       "name": "Bulge: The Battle for the Ardennes"
     },
@@ -818276,10 +818572,6 @@
     {
       "appid": 5563840,
       "name": "Unfolding Memories"
-    },
-    {
-      "appid": 5563870,
-      "name": "EMP_Forward! Ed's Massage Parlor!"
     },
     {
       "appid": 5563880,
@@ -818618,6 +818910,10 @@
       "name": "The Hearth That Waits"
     },
     {
+      "appid": 5567160,
+      "name": "Tumble Isle"
+    },
+    {
       "appid": 5567200,
       "name": "1000 Milliarden Dollar - Kohle und Stahl"
     },
@@ -818720,6 +819016,10 @@
     {
       "appid": 5568360,
       "name": "Rome"
+    },
+    {
+      "appid": 5568540,
+      "name": "Rise Little Primitive"
     },
     {
       "appid": 5568580,
@@ -818999,7 +819299,7 @@
     },
     {
       "appid": 5571380,
-      "name": "Epic Loads: A Hero's Wish"
+      "name": "Epic Loads: Hiro's Wish"
     },
     {
       "appid": 5571410,
@@ -819290,6 +819590,10 @@
       "name": "Fly Raid"
     },
     {
+      "appid": 5573860,
+      "name": "Rune Storm"
+    },
+    {
       "appid": 5573920,
       "name": "Witches & Fairy Tails 2"
     },
@@ -819439,7 +819743,7 @@
     },
     {
       "appid": 5575540,
-      "name": "Fantasy Guild Manager"
+      "name": "GuildLord: Fantasy Adventure Manager"
     },
     {
       "appid": 5575560,
@@ -819610,6 +819914,10 @@
       "name": "TOTALLY NOT A VIRUS"
     },
     {
+      "appid": 5576890,
+      "name": "Nordstreife"
+    },
+    {
       "appid": 5576930,
       "name": "Crawlers"
     },
@@ -819724,6 +820032,10 @@
     {
       "appid": 5577590,
       "name": "Layernet Note"
+    },
+    {
+      "appid": 5577620,
+      "name": "VisoDyne Battery Monitor"
     },
     {
       "appid": 5577630,
@@ -819860,6 +820172,10 @@
     {
       "appid": 5578600,
       "name": "Scrapbash Royale"
+    },
+    {
+      "appid": 5578630,
+      "name": "Potpourri"
     },
     {
       "appid": 5578650,
@@ -820052,6 +820368,10 @@
     {
       "appid": 5580090,
       "name": "Monolith Zero - An Incremental Odyssey"
+    },
+    {
+      "appid": 5580120,
+      "name": "Don't Spill it!"
     },
     {
       "appid": 5580130,
@@ -820296,6 +820616,10 @@
     {
       "appid": 5582000,
       "name": "Long Walk Home"
+    },
+    {
+      "appid": 5582040,
+      "name": "FPV Teams"
     },
     {
       "appid": 5582080,
@@ -820732,6 +821056,10 @@
     {
       "appid": 5585740,
       "name": "Doorbuster"
+    },
+    {
+      "appid": 5585750,
+      "name": "星途之外Star Beyond"
     },
     {
       "appid": 5585760,
@@ -821334,6 +821662,10 @@
       "name": "CHAIN OF PULSES"
     },
     {
+      "appid": 5591800,
+      "name": "Reaper's Bureau: Files of Life and Death"
+    },
+    {
       "appid": 5591810,
       "name": "Blackthorn: The Unquiet"
     },
@@ -821458,6 +821790,10 @@
       "name": "MWL Clash"
     },
     {
+      "appid": 5593630,
+      "name": "Defiant against Seoul"
+    },
+    {
       "appid": 5593660,
       "name": "Dean Archer Stories: Escape the Rusty Bell"
     },
@@ -821496,6 +821832,10 @@
     {
       "appid": 5594030,
       "name": "SQUISH N POPS"
+    },
+    {
+      "appid": 5594170,
+      "name": "Loot Not Found"
     },
     {
       "appid": 5594190,
@@ -821694,8 +822034,16 @@
       "name": "Pinball Bonanza Live"
     },
     {
+      "appid": 5595970,
+      "name": "HouseJack"
+    },
+    {
       "appid": 5596070,
       "name": "One More Jackpot!"
+    },
+    {
+      "appid": 5596090,
+      "name": "Geneva Vice"
     },
     {
       "appid": 5596110,
@@ -821780,6 +822128,10 @@
     {
       "appid": 5597230,
       "name": "The Perfect Fight"
+    },
+    {
+      "appid": 5597250,
+      "name": "The Witch Is Out"
     },
     {
       "appid": 5597270,
@@ -821912,6 +822264,10 @@
     {
       "appid": 5598740,
       "name": "Blind Dial"
+    },
+    {
+      "appid": 5598870,
+      "name": "Taxi Company Tycoon"
     },
     {
       "appid": 5598880,
@@ -822258,6 +822614,10 @@
       "name": "Zoo Life Tycoon"
     },
     {
+      "appid": 5603530,
+      "name": "Voxel Farm Tycoon"
+    },
+    {
       "appid": 5603580,
       "name": "Landlord Empire"
     },
@@ -822320,6 +822680,10 @@
     {
       "appid": 5604090,
       "name": "Corner Club"
+    },
+    {
+      "appid": 5604110,
+      "name": "战无止境"
     },
     {
       "appid": 5604160,
@@ -822396,6 +822760,10 @@
     {
       "appid": 5604880,
       "name": "Angel City"
+    },
+    {
+      "appid": 5604910,
+      "name": "Sports In Motion"
     },
     {
       "appid": 5604930,
@@ -822614,6 +822982,10 @@
       "name": "We Have a Robot Problem"
     },
     {
+      "appid": 5606990,
+      "name": "BLOCKWERK"
+    },
+    {
       "appid": 5607020,
       "name": "Mini Golf Shop Simulator"
     },
@@ -822652,6 +823024,10 @@
     {
       "appid": 5607310,
       "name": "魔法少女雪琉璃"
+    },
+    {
+      "appid": 5607410,
+      "name": "CRACK TOSS!™"
     },
     {
       "appid": 5607420,
@@ -822712,6 +823088,10 @@
     {
       "appid": 5607740,
       "name": "raster.ctl"
+    },
+    {
+      "appid": 5607780,
+      "name": "Old Man vs Mountain"
     },
     {
       "appid": 5607810,
@@ -822834,6 +823214,10 @@
       "name": "Pixel Pushers"
     },
     {
+      "appid": 5608800,
+      "name": "Gloamdelve"
+    },
+    {
       "appid": 5608820,
       "name": "River of Desire"
     },
@@ -822938,6 +823322,10 @@
       "name": "The Lantern Fox: Educational Puzzles for Kids"
     },
     {
+      "appid": 5609770,
+      "name": "大明王朝1768"
+    },
+    {
       "appid": 5609790,
       "name": "PAW PARADISE Strip Memory"
     },
@@ -822952,6 +823340,10 @@
     {
       "appid": 5610110,
       "name": "Dog Soup"
+    },
+    {
+      "appid": 5610120,
+      "name": "Press For A Smile"
     },
     {
       "appid": 5610150,
@@ -822978,6 +823370,10 @@
       "name": "Lords of Ruin"
     },
     {
+      "appid": 5610450,
+      "name": "Homeport"
+    },
+    {
       "appid": 5610550,
       "name": "돌깨"
     },
@@ -822994,6 +823390,10 @@
       "name": "精灵星球：任务栏大冒险"
     },
     {
+      "appid": 5610850,
+      "name": "仙门 Immortal Sect"
+    },
+    {
       "appid": 5610880,
       "name": "烘焙方块"
     },
@@ -823004,6 +823404,10 @@
     {
       "appid": 5610940,
       "name": "SkillHouse: Football Circus"
+    },
+    {
+      "appid": 5611050,
+      "name": "BONEBOX"
     },
     {
       "appid": 5611200,
@@ -823042,6 +823446,10 @@
       "name": "Royal Pawn Chess"
     },
     {
+      "appid": 5611830,
+      "name": "Twoops"
+    },
+    {
       "appid": 5611840,
       "name": "The Aronian Truth"
     },
@@ -823064,6 +823472,10 @@
     {
       "appid": 5612000,
       "name": "Beware the Wolf!"
+    },
+    {
+      "appid": 5612020,
+      "name": "Of Mountains and Beasts"
     },
     {
       "appid": 5612030,
@@ -823122,6 +823534,10 @@
       "name": "Orb Immortal"
     },
     {
+      "appid": 5612850,
+      "name": "Has Anyone Seen the Code?"
+    },
+    {
       "appid": 5612880,
       "name": "Steal de Janeiro"
     },
@@ -823132,6 +823548,10 @@
     {
       "appid": 5613040,
       "name": "Apolune 1K"
+    },
+    {
+      "appid": 5613050,
+      "name": "Last Orbit"
     },
     {
       "appid": 5613090,
@@ -823230,6 +823650,10 @@
       "name": "Words Come True"
     },
     {
+      "appid": 5614420,
+      "name": "Nightmarch: The Wandering Tower"
+    },
+    {
       "appid": 5614450,
       "name": "Rocco’s Card Shop"
     },
@@ -823308,6 +823732,10 @@
     {
       "appid": 5615060,
       "name": "Cartel Cargo Simulator: Open World Tycoon"
+    },
+    {
+      "appid": 5615070,
+      "name": "Who's Aller"
     },
     {
       "appid": 5615130,
@@ -823402,8 +823830,16 @@
       "name": "Santa's Sweatshop"
     },
     {
+      "appid": 5616500,
+      "name": "Northern Snow"
+    },
+    {
       "appid": 5616510,
       "name": "Stellar Mage"
+    },
+    {
+      "appid": 5616580,
+      "name": "Planet Cells - 4x Grand strategy Game"
     },
     {
       "appid": 5616730,
@@ -823570,6 +824006,10 @@
       "name": "Voices from the Vase"
     },
     {
+      "appid": 5618570,
+      "name": "Roswell Machines"
+    },
+    {
       "appid": 5618610,
       "name": "SwapBay"
     },
@@ -823634,6 +824074,10 @@
       "name": "Debt Demolition"
     },
     {
+      "appid": 5619300,
+      "name": "Crazy Warehouse"
+    },
+    {
       "appid": 5619310,
       "name": "We the Gamblers"
     },
@@ -823654,8 +824098,20 @@
       "name": "Kubb: Viking Throwing Game"
     },
     {
+      "appid": 5619600,
+      "name": "Die Neue Krone – Aufstieg zum Kaiser"
+    },
+    {
+      "appid": 5619690,
+      "name": "Stop the XOID! REBOOTED"
+    },
+    {
       "appid": 5619770,
       "name": "Rio Paulo 2099"
+    },
+    {
+      "appid": 5619840,
+      "name": "Inner Sky"
     },
     {
       "appid": 5619950,
@@ -823774,6 +824230,10 @@
       "name": "SiegeLine"
     },
     {
+      "appid": 5622180,
+      "name": "Whooshy Legends"
+    },
+    {
       "appid": 5622200,
       "name": "Sorting Waifu Figures!"
     },
@@ -823843,7 +824303,7 @@
     },
     {
       "appid": 5622790,
-      "name": "Trust Me, It's a Shortcut!"
+      "name": "Shortcut"
     },
     {
       "appid": 5622850,
@@ -824078,6 +824538,10 @@
       "name": "Accordspire"
     },
     {
+      "appid": 5624370,
+      "name": "Voidborne"
+    },
+    {
       "appid": 5624380,
       "name": "KillPoint"
     },
@@ -824132,6 +824596,10 @@
     {
       "appid": 5624880,
       "name": "Blindsens"
+    },
+    {
+      "appid": 5624910,
+      "name": "Hexponential"
     },
     {
       "appid": 5624960,
@@ -824210,8 +824678,16 @@
       "name": "Highway Service Station"
     },
     {
+      "appid": 5625630,
+      "name": "Operator 18"
+    },
+    {
       "appid": 5625640,
       "name": "Even Clocks Lie"
+    },
+    {
+      "appid": 5625660,
+      "name": "Hollow Barrage"
     },
     {
       "appid": 5625700,
@@ -824276,6 +824752,10 @@
     {
       "appid": 5626230,
       "name": "Lust & Lead"
+    },
+    {
+      "appid": 5626280,
+      "name": "Slime Verse"
     },
     {
       "appid": 5626340,
@@ -824450,6 +824930,10 @@
       "name": "Basketball Manager 2027"
     },
     {
+      "appid": 5628440,
+      "name": "PINK PINK FURY"
+    },
+    {
       "appid": 5628460,
       "name": "TerraLife: Craft, Terraform, Survive"
     },
@@ -824480,6 +824964,10 @@
     {
       "appid": 5628720,
       "name": "Melt the North Pole"
+    },
+    {
+      "appid": 5628760,
+      "name": "Cafe Seduction"
     },
     {
       "appid": 5628850,
@@ -824544,6 +825032,10 @@
     {
       "appid": 5629890,
       "name": "Othria"
+    },
+    {
+      "appid": 5629950,
+      "name": "The Endgame is ME"
     },
     {
       "appid": 5630000,
@@ -824678,6 +825170,10 @@
       "name": "Záhoří nad Vlárou"
     },
     {
+      "appid": 5631550,
+      "name": "Mash Up Mania"
+    },
+    {
       "appid": 5631570,
       "name": "Quiet Please"
     },
@@ -824704,6 +825200,10 @@
     {
       "appid": 5631910,
       "name": "Take the Cards"
+    },
+    {
+      "appid": 5631920,
+      "name": "Wild Isle: Seasons of Adventure"
     },
     {
       "appid": 5631950,
@@ -824830,6 +825330,10 @@
       "name": "MANBIKI MAYHEM"
     },
     {
+      "appid": 5633770,
+      "name": "修仙塔防"
+    },
+    {
       "appid": 5633830,
       "name": "Cook Up a Fight"
     },
@@ -824884,6 +825388,10 @@
     {
       "appid": 5634550,
       "name": "Tide Table - A Coastal Sandbox"
+    },
+    {
+      "appid": 5634570,
+      "name": "Seabed Salvage: Idle"
     },
     {
       "appid": 5634640,
@@ -825062,6 +825570,10 @@
       "name": "Architraps"
     },
     {
+      "appid": 5636500,
+      "name": "GunMix"
+    },
+    {
       "appid": 5636510,
       "name": "Trillion-Dollar Apple"
     },
@@ -825222,6 +825734,10 @@
       "name": "Desktop Trickshot"
     },
     {
+      "appid": 5638580,
+      "name": "Dog's Soup"
+    },
+    {
       "appid": 5638680,
       "name": "Posterized"
     },
@@ -825298,6 +825814,10 @@
       "name": "Pirates vs Aliens"
     },
     {
+      "appid": 5639400,
+      "name": "The Lost Counter"
+    },
+    {
       "appid": 5639470,
       "name": "Pressure Crew"
     },
@@ -825312,6 +825832,10 @@
     {
       "appid": 5639570,
       "name": "Fell & Flourish"
+    },
+    {
+      "appid": 5639640,
+      "name": "Ghost Gate"
     },
     {
       "appid": 5639750,
@@ -825360,6 +825884,10 @@
     {
       "appid": 5640210,
       "name": "Mushrooms: Quiet Hunt"
+    },
+    {
+      "appid": 5640230,
+      "name": "Royal Risk"
     },
     {
       "appid": 5640270,
@@ -825534,6 +826062,10 @@
       "name": "Border Trail"
     },
     {
+      "appid": 5642040,
+      "name": "BIDTOWN: The Tycoon Board Game"
+    },
+    {
       "appid": 5642130,
       "name": "GLOWDEAD: The Long Road Home"
     },
@@ -825634,6 +826166,10 @@
       "name": "客人，這個力道可以嗎？"
     },
     {
+      "appid": 5643650,
+      "name": "Klocki 2"
+    },
+    {
       "appid": 5643670,
       "name": "A Matter of Distance"
     },
@@ -825678,6 +826214,10 @@
       "name": "Clairbourg"
     },
     {
+      "appid": 5644110,
+      "name": "AI Dev Tycoon"
+    },
+    {
       "appid": 5644140,
       "name": "Chimeralike"
     },
@@ -825702,8 +826242,16 @@
       "name": "Genuine Article: Roadside Shop Sim"
     },
     {
+      "appid": 5644300,
+      "name": "One More Legion"
+    },
+    {
       "appid": 5644330,
       "name": "Sale a Devolver"
+    },
+    {
+      "appid": 5644480,
+      "name": "Kray Sveta: The Events at the Edge of the World"
     },
     {
       "appid": 5644590,
@@ -825734,12 +826282,24 @@
       "name": "GAZEARC"
     },
     {
+      "appid": 5644940,
+      "name": "Swarmtide"
+    },
+    {
+      "appid": 5644950,
+      "name": "Nom Nom Dungeon"
+    },
+    {
       "appid": 5644970,
       "name": "Snakepit!"
     },
     {
       "appid": 5645030,
       "name": "Ragnarøkkr Unbound"
+    },
+    {
+      "appid": 5645050,
+      "name": "教練，這個姿勢對嗎？"
     },
     {
       "appid": 5645060,
@@ -825762,12 +826322,20 @@
       "name": "Godshift"
     },
     {
+      "appid": 5645220,
+      "name": "Draw Until Dead"
+    },
+    {
       "appid": 5645260,
       "name": "DORSAL"
     },
     {
       "appid": 5645390,
       "name": "Golem Paradox"
+    },
+    {
+      "appid": 5645460,
+      "name": "3 Little Pigs: Wolf Siege"
     },
     {
       "appid": 5645490,
@@ -825804,6 +826372,10 @@
     {
       "appid": 5645950,
       "name": "Slotline: Slot Car Incremental"
+    },
+    {
+      "appid": 5645970,
+      "name": "WakeFall"
     },
     {
       "appid": 5646010,
@@ -825864,6 +826436,10 @@
     {
       "appid": 5646890,
       "name": "Desert Wheel: Last Stop"
+    },
+    {
+      "appid": 5646930,
+      "name": "Dakka Rogue"
     },
     {
       "appid": 5647010,
@@ -826010,6 +826586,10 @@
       "name": "Primal Surge"
     },
     {
+      "appid": 5650290,
+      "name": "A Meadow for Two"
+    },
+    {
       "appid": 5650360,
       "name": "101 Cats: Merry Christmas!"
     },
@@ -826066,6 +826646,10 @@
       "name": "Eightfold Depth's"
     },
     {
+      "appid": 5650880,
+      "name": "Mutant Clash"
+    },
+    {
       "appid": 5650910,
       "name": "삼국지 장군전"
     },
@@ -826088,6 +826672,10 @@
     {
       "appid": 5651150,
       "name": "KILL PROTOCOL"
+    },
+    {
+      "appid": 5651330,
+      "name": "Shapes in Shapes"
     },
     {
       "appid": 5651360,
@@ -826150,6 +826738,10 @@
       "name": "Arcane Caravan"
     },
     {
+      "appid": 5652120,
+      "name": "Theresa and the Black Mist"
+    },
+    {
       "appid": 5652280,
       "name": "HIGH PRIOR"
     },
@@ -826206,8 +826798,20 @@
       "name": "Life in the Fast Lane"
     },
     {
+      "appid": 5653570,
+      "name": "Nail Soccer '89"
+    },
+    {
+      "appid": 5653620,
+      "name": "World of pleasure"
+    },
+    {
       "appid": 5653630,
       "name": "Horde and Harvest"
+    },
+    {
+      "appid": 5653640,
+      "name": "Peculiar Pieces - Jigsaw Puzzles"
     },
     {
       "appid": 5653670,
@@ -826238,12 +826842,20 @@
       "name": "Age of the Dead"
     },
     {
+      "appid": 5654040,
+      "name": "Curseweaver Vaults"
+    },
+    {
       "appid": 5654170,
       "name": "Constantinople 1230 — Father of History"
     },
     {
       "appid": 5654220,
       "name": "Idle a Brainrot"
+    },
+    {
+      "appid": 5654250,
+      "name": "Grimoire Publishing Co."
     },
     {
       "appid": 5654260,
@@ -826258,6 +826870,10 @@
       "name": "Switch Jump"
     },
     {
+      "appid": 5654420,
+      "name": "Volume Zero"
+    },
+    {
       "appid": 5654470,
       "name": "Scolopendra"
     },
@@ -826268,6 +826884,14 @@
     {
       "appid": 5654580,
       "name": "King of Windows"
+    },
+    {
+      "appid": 5654620,
+      "name": "SHITU"
+    },
+    {
+      "appid": 5654690,
+      "name": "DeepFry County"
     },
     {
       "appid": 5654840,
@@ -826292,6 +826916,14 @@
     {
       "appid": 5655010,
       "name": "Dodge Me"
+    },
+    {
+      "appid": 5655130,
+      "name": "Tinselwood: The 12 Days of Digging"
+    },
+    {
+      "appid": 5655220,
+      "name": "Matchnight Football Simulator"
     },
     {
       "appid": 5655230,
@@ -826354,6 +826986,14 @@
       "name": "Void Bounty"
     },
     {
+      "appid": 5656020,
+      "name": "EMA: Showdown"
+    },
+    {
+      "appid": 5656080,
+      "name": "Salvage Wars"
+    },
+    {
       "appid": 5656090,
       "name": "Bush Slayer"
     },
@@ -826390,6 +827030,14 @@
       "name": "METACENTRE"
     },
     {
+      "appid": 5656900,
+      "name": "Purgatory"
+    },
+    {
+      "appid": 5656940,
+      "name": "Bankrupt all Billionaires"
+    },
+    {
       "appid": 5656960,
       "name": "Sort Them Bears"
     },
@@ -826402,12 +827050,24 @@
       "name": "Just Football"
     },
     {
+      "appid": 5657180,
+      "name": "Bovine Podiatrist: Hoof Trimming Simulator"
+    },
+    {
       "appid": 5657380,
       "name": "Delivery Inc"
     },
     {
       "appid": 5657410,
       "name": "SoundBound"
+    },
+    {
+      "appid": 5657450,
+      "name": "Tree-mendous Xmas"
+    },
+    {
+      "appid": 5657500,
+      "name": "Spare Change for Spirits"
     },
     {
       "appid": 5657520,
@@ -826430,12 +827090,24 @@
       "name": "Edenmore"
     },
     {
+      "appid": 5657820,
+      "name": "101 Dogs Hidden in Cancun"
+    },
+    {
+      "appid": 5657860,
+      "name": "Wreckcycle"
+    },
+    {
       "appid": 5657950,
       "name": "Cosmic Catastrophe"
     },
     {
       "appid": 5657980,
       "name": "Warm Front"
+    },
+    {
+      "appid": 5658030,
+      "name": "Projekt Failsafe: Survivor Terminal"
     },
     {
       "appid": 5658200,
@@ -826446,6 +827118,10 @@
       "name": "山寺：问卦与祈福"
     },
     {
+      "appid": 5658460,
+      "name": "Not Sunk Yet!"
+    },
+    {
       "appid": 5658550,
       "name": "Survivors of Sol"
     },
@@ -826454,12 +827130,20 @@
       "name": "Jackpot Knight"
     },
     {
+      "appid": 5658750,
+      "name": "Hellharrow"
+    },
+    {
       "appid": 5658760,
       "name": "Area 51 Tidy Up"
     },
     {
       "appid": 5658960,
       "name": "Frontier Citadel"
+    },
+    {
+      "appid": 5659000,
+      "name": "Desktop Stray Cats: Café Days"
     },
     {
       "appid": 5659020,
@@ -826494,8 +827178,16 @@
       "name": "ABYSSAL OVERLOAD"
     },
     {
+      "appid": 5659450,
+      "name": "満潮の日の灯台"
+    },
+    {
       "appid": 5659520,
       "name": "Blue Ground"
+    },
+    {
+      "appid": 5659600,
+      "name": "REASON OF STATE"
     },
     {
       "appid": 5659610,
@@ -826506,12 +827198,28 @@
       "name": "384,400km"
     },
     {
+      "appid": 5659820,
+      "name": "Golemental"
+    },
+    {
       "appid": 5659840,
       "name": "100 Bullets to Die"
     },
     {
+      "appid": 5660000,
+      "name": "KYIV 2027"
+    },
+    {
+      "appid": 5660030,
+      "name": "STILL HERE"
+    },
+    {
       "appid": 5660140,
       "name": "RIM: Rendered Image Metadata"
+    },
+    {
+      "appid": 5660200,
+      "name": "Brush Hour: Tidy up the art shop!"
     },
     {
       "appid": 5660230,
@@ -826520,6 +827228,10 @@
     {
       "appid": 5660240,
       "name": "EverWake"
+    },
+    {
+      "appid": 5660270,
+      "name": "Breadly's Grandma Rescue: Rebake edition"
     },
     {
       "appid": 5660390,
@@ -826554,6 +827266,10 @@
       "name": "Mercenary Seeks Wife"
     },
     {
+      "appid": 5661150,
+      "name": "独裁者"
+    },
+    {
       "appid": 5661310,
       "name": "Dungeonator 3000"
     },
@@ -826566,8 +827282,16 @@
       "name": "Screaming Jimmy"
     },
     {
+      "appid": 5661400,
+      "name": "My name is J"
+    },
+    {
       "appid": 5661530,
       "name": "Xi-7 Colony"
+    },
+    {
+      "appid": 5661550,
+      "name": "Taskbar Manor"
     },
     {
       "appid": 5661770,
@@ -826582,8 +827306,16 @@
       "name": "Play Nice: A Toy Store Sim"
     },
     {
+      "appid": 5662100,
+      "name": "Dispatch Nord"
+    },
+    {
       "appid": 5662290,
       "name": "Typhoon Rush"
+    },
+    {
+      "appid": 5662320,
+      "name": "Slimetale"
     },
     {
       "appid": 5662340,
@@ -826598,12 +827330,28 @@
       "name": "PonyWheel"
     },
     {
+      "appid": 5662470,
+      "name": "Department of Small Repairs: Final Work Order"
+    },
+    {
+      "appid": 5662490,
+      "name": "Dreamstitch"
+    },
+    {
       "appid": 5662540,
       "name": "Penis Bird: The Peckered Flag"
     },
     {
+      "appid": 5662650,
+      "name": "Claw Royale"
+    },
+    {
       "appid": 5662790,
       "name": "K-POP 티켓팅 시뮬레이터"
+    },
+    {
+      "appid": 5662850,
+      "name": "Blood Moon: Ragnarok"
     },
     {
       "appid": 5662890,
@@ -826634,20 +827382,88 @@
       "name": "The Array"
     },
     {
+      "appid": 5663280,
+      "name": "Driving Home for Christmas"
+    },
+    {
+      "appid": 5663290,
+      "name": "GymVally"
+    },
+    {
       "appid": 5663350,
       "name": "ABYSS"
+    },
+    {
+      "appid": 5663460,
+      "name": "STALKFALL"
     },
     {
       "appid": 5663500,
       "name": "Neon Afterfall"
     },
     {
+      "appid": 5663570,
+      "name": "Jungle & Tunnels"
+    },
+    {
       "appid": 5663600,
       "name": "Zombie Elevator Together"
     },
     {
+      "appid": 5663650,
+      "name": "Idle World: Trucks"
+    },
+    {
+      "appid": 5663680,
+      "name": "Grovebound"
+    },
+    {
+      "appid": 5663740,
+      "name": "I HATE MONDAYS"
+    },
+    {
+      "appid": 5663800,
+      "name": "GIGAH|RUSH 2"
+    },
+    {
+      "appid": 5664000,
+      "name": "Off-ice Hockey"
+    },
+    {
+      "appid": 5664050,
+      "name": "Short Fuse"
+    },
+    {
+      "appid": 5664110,
+      "name": "Threnvast"
+    },
+    {
       "appid": 5664180,
       "name": "Simply Shapes"
+    },
+    {
+      "appid": 5664310,
+      "name": "Super Galaxy Defenders"
+    },
+    {
+      "appid": 5664980,
+      "name": "The Eshima Chronicle"
+    },
+    {
+      "appid": 5665000,
+      "name": "Condor Squadron: Air War 2031"
+    },
+    {
+      "appid": 5665160,
+      "name": "PixelPod"
+    },
+    {
+      "appid": 5665180,
+      "name": "HellGrid"
+    },
+    {
+      "appid": 5665240,
+      "name": "With Anger"
     },
     {
       "appid": 5665330,
@@ -826666,12 +827482,52 @@
       "name": "After Party: Clean Up!"
     },
     {
+      "appid": 5665510,
+      "name": "Createmetry"
+    },
+    {
       "appid": 5665610,
       "name": "SO HOT: Cheaters' Island"
     },
     {
+      "appid": 5665810,
+      "name": "Kitchen Crew: Seoul"
+    },
+    {
       "appid": 5665880,
       "name": "Gamblelike"
+    },
+    {
+      "appid": 5666030,
+      "name": "Diyu: The Torturer"
+    },
+    {
+      "appid": 5666160,
+      "name": "One Million Tomatoes: Sun-Dried Harvest"
+    },
+    {
+      "appid": 5666200,
+      "name": "Hybrid Harvest"
+    },
+    {
+      "appid": 5666410,
+      "name": "Marked Waters"
+    },
+    {
+      "appid": 5666510,
+      "name": "Detrita Armada"
+    },
+    {
+      "appid": 5666970,
+      "name": "抱朴：丹房志"
+    },
+    {
+      "appid": 5666980,
+      "name": "Music Store: Tidy Up!"
+    },
+    {
+      "appid": 5667000,
+      "name": "Pillow Dungeon"
     },
     {
       "appid": 5667100,
@@ -826682,8 +827538,28 @@
       "name": "Lumendra"
     },
     {
+      "appid": 5667170,
+      "name": "Käpt’n Krabbenkopp Eine Handvoll Seemannsgarn"
+    },
+    {
       "appid": 5667230,
       "name": "2021remake"
+    },
+    {
+      "appid": 5667570,
+      "name": "Block Bash"
+    },
+    {
+      "appid": 5667580,
+      "name": "Pop Everything!"
+    },
+    {
+      "appid": 5667660,
+      "name": "Gravity Recycler"
+    },
+    {
+      "appid": 5667770,
+      "name": "Moonbase Makers: Brick by Brick"
     },
     {
       "appid": 5667780,
@@ -826694,20 +827570,176 @@
       "name": "Soulless: The forgotten Realm"
     },
     {
+      "appid": 5668000,
+      "name": "Love Daily 2077"
+    },
+    {
+      "appid": 5668070,
+      "name": "Feierabend"
+    },
+    {
+      "appid": 5668110,
+      "name": "Idle Island"
+    },
+    {
       "appid": 5668130,
       "name": "The Ninth Lantern"
+    },
+    {
+      "appid": 5668360,
+      "name": "Pong Tactics"
     },
     {
       "appid": 5668510,
       "name": "Suzy Says!"
     },
     {
+      "appid": 5668670,
+      "name": "Cook or Cooked"
+    },
+    {
+      "appid": 5668680,
+      "name": "Watch Your Dragon Hatch"
+    },
+    {
+      "appid": 5668740,
+      "name": "Asteroid Company"
+    },
+    {
+      "appid": 5669060,
+      "name": "Dragon Gold"
+    },
+    {
+      "appid": 5669190,
+      "name": "Dicelord"
+    },
+    {
+      "appid": 5669290,
+      "name": "Sinfall"
+    },
+    {
+      "appid": 5669330,
+      "name": "Hentai PromisedLand"
+    },
+    {
       "appid": 5669360,
       "name": "Zombie Rapture Blue"
     },
     {
+      "appid": 5669620,
+      "name": "Scrap Happens"
+    },
+    {
+      "appid": 5669630,
+      "name": "Kingpin of the Strip"
+    },
+    {
+      "appid": 5669740,
+      "name": "The Last Builder"
+    },
+    {
+      "appid": 5670140,
+      "name": "One Long Peel"
+    },
+    {
+      "appid": 5670190,
+      "name": "Hatchback Havoc"
+    },
+    {
+      "appid": 5670480,
+      "name": "Voxel Sprite Studio"
+    },
+    {
+      "appid": 5670490,
+      "name": "The Battle of Santa Claus"
+    },
+    {
+      "appid": 5670550,
+      "name": "Matter Lab"
+    },
+    {
+      "appid": 5670680,
+      "name": "THE FOREST IS ON FIRE!"
+    },
+    {
+      "appid": 5670690,
+      "name": "Hyped Squeak"
+    },
+    {
+      "appid": 5671030,
+      "name": "Baseball Story"
+    },
+    {
+      "appid": 5671230,
+      "name": "Pipe Dreams of Kepler"
+    },
+    {
+      "appid": 5671500,
+      "name": "Luxury Dealer"
+    },
+    {
+      "appid": 5671510,
+      "name": "Brawlmancer"
+    },
+    {
+      "appid": 5671660,
+      "name": "Salient"
+    },
+    {
+      "appid": 5671680,
+      "name": "Honk! Truck & Factory"
+    },
+    {
+      "appid": 5671950,
+      "name": "Broom Racing Manager: Skyborne"
+    },
+    {
+      "appid": 5672120,
+      "name": "Way"
+    },
+    {
+      "appid": 5672210,
+      "name": "Dig Through a Mountain"
+    },
+    {
+      "appid": 5672430,
+      "name": "Drift Together"
+    },
+    {
+      "appid": 5672530,
+      "name": "Odyssey Beat: Twenty Years Off-Beat"
+    },
+    {
+      "appid": 5673050,
+      "name": "AROIN"
+    },
+    {
+      "appid": 5673310,
+      "name": "Hallmoot: Manage Your Fief"
+    },
+    {
+      "appid": 5673360,
+      "name": "Chess Lore"
+    },
+    {
+      "appid": 5673570,
+      "name": "이과의 문과침공"
+    },
+    {
+      "appid": 5673600,
+      "name": "1,000,000 Zombies"
+    },
+    {
+      "appid": 5673720,
+      "name": "A WEEK TO REMEMBER"
+    },
+    {
       "appid": 5673730,
       "name": "Hentai Age Forest"
+    },
+    {
+      "appid": 5673950,
+      "name": "Ho Ho Oh No!"
     },
     {
       "appid": 5674140,
@@ -826718,6 +827750,26 @@
       "name": "Turbulence"
     },
     {
+      "appid": 5675140,
+      "name": "周天"
+    },
+    {
+      "appid": 5675340,
+      "name": "SWARMTIDE"
+    },
+    {
+      "appid": 5676470,
+      "name": "Latchkey Heroes"
+    },
+    {
+      "appid": 5677180,
+      "name": "Vylune"
+    },
+    {
+      "appid": 5677630,
+      "name": "RookTalk"
+    },
+    {
       "appid": 5678420,
       "name": "Hold for the Carry"
     },
@@ -826726,12 +827778,32 @@
       "name": "Around the World with Seoha"
     },
     {
+      "appid": 5678720,
+      "name": "魔境王"
+    },
+    {
       "appid": 5679220,
       "name": "Crown of Dice"
     },
     {
+      "appid": 5679430,
+      "name": "Butcher's Delight!"
+    },
+    {
+      "appid": 5680230,
+      "name": "Pupil of Y"
+    },
+    {
       "appid": 5682110,
       "name": "Archimedes III: Done with the Wind "
+    },
+    {
+      "appid": 5683570,
+      "name": "Fangchenggang Pegasus Statue"
+    },
+    {
+      "appid": 5684060,
+      "name": "Common Man"
     },
     {
       "appid": 5684160,
@@ -826744,6 +827816,10 @@
     {
       "appid": 5686590,
       "name": "Don't Shut Down! My Desktop Is Raiding"
+    },
+    {
+      "appid": 5687590,
+      "name": "101 Dogs Hidden in Mumbai"
     },
     {
       "appid": 5691360,
@@ -826838,6 +827914,10 @@
       "name": "Grunt Work"
     },
     {
+      "appid": 5737240,
+      "name": "Sort & Serve"
+    },
+    {
       "appid": 5737330,
       "name": "Shove L Inc."
     },
@@ -826860,6 +827940,14 @@
     {
       "appid": 5766120,
       "name": "Operation: White Whale"
+    },
+    {
+      "appid": 5766870,
+      "name": "Symphony Kill Chord"
+    },
+    {
+      "appid": 5766910,
+      "name": "Theatre of Steel"
     },
     {
       "appid": 5767180,
@@ -826888,6 +827976,26 @@
     {
       "appid": 5771400,
       "name": "슬롯 포지 (Slot Forge)"
+    },
+    {
+      "appid": 5774450,
+      "name": "New Home: Tidy Up Together"
+    },
+    {
+      "appid": 5774770,
+      "name": "Taskbar Town"
+    },
+    {
+      "appid": 5775060,
+      "name": "Line & Lure: The Highlands"
+    },
+    {
+      "appid": 5776810,
+      "name": "Little Creeks"
+    },
+    {
+      "appid": 5781890,
+      "name": "Lost Faith"
     }
   ]
 }
