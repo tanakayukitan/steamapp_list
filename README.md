@@ -15,8 +15,8 @@ Both files contain a `total` count and an `apps` array. DLC, videos, and hardwar
 
 GitHub Actions fetches the list daily at 00:00 UTC (07:00 WIB) and commits changes automatically.
 
-Steam apps: **214,059**
+Steam apps: **214,220**
 
-Last successful fetch: **2026-12-25 03:53:15 UTC**
+Last successful fetch: **2026-12-26 03:51:28 UTC**
 
 You can also trigger an update manually from the [Actions tab](../../actions/workflows/update-steam-games.yml).
