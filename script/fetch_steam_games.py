@@ -177,6 +177,17 @@ def build_poster_path(item):
     return None
 
 
+def build_poster_override(appid, poster):
+    if not poster:
+        return None
+    path = poster.split("?", 1)[0]
+    prefix = f"steam/apps/{appid}/"
+    suffix = path[len(prefix):] if path.startswith(prefix) else path
+    if suffix == "library_600x900.jpg":
+        return None
+    return suffix
+
+
 def load_existing_metadata():
     full_path = ROOT / "steamapp_list_full.json"
     if not full_path.exists():
@@ -299,6 +310,7 @@ def main():
 
     compact_apps = []
     full_apps = []
+    poster_overrides = {}
     for appid, name, poster, tag_ids in game_records:
         compact_app = {"i": appid, "n": name}
         if not poster:
@@ -310,13 +322,20 @@ def main():
         full_app = {"appid": appid, "name": name, "poster": poster, "tag_ids": tag_ids}
         full_apps.append(full_app)
 
+        override = build_poster_override(appid, poster)
+        if override:
+            poster_overrides[str(appid)] = override
+
     compact_output = {"total": len(games), "tags": compact_tags, "apps": compact_apps}
     full_output = {"total": len(games), "tags": full_tags, "apps": full_apps}
+    posters_output = {"apps": poster_overrides}
 
     compact_path = ROOT / "steamapp_list.json"
     full_path = ROOT / "steamapp_list_full.json"
+    posters_path = ROOT / "steamapp_posters.json"
     compact_temp = compact_path.with_suffix(".json.tmp")
     full_temp = full_path.with_suffix(".json.tmp")
+    posters_temp = posters_path.with_suffix(".json.tmp")
 
     try:
         compact_temp.write_text(
@@ -327,15 +346,21 @@ def main():
             json.dumps(full_output, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
+        posters_temp.write_text(
+            json.dumps(posters_output, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8",
+        )
         compact_temp.replace(compact_path)
         full_temp.replace(full_path)
+        posters_temp.replace(posters_path)
     finally:
         compact_temp.unlink(missing_ok=True)
         full_temp.unlink(missing_ok=True)
+        posters_temp.unlink(missing_ok=True)
 
     print(
-        f"\nDone! Total {len(games)} games | poster: {poster_count} | tags: {tagged_count} "
-        f"| unique tags: {len(compact_tags)} | failed batches: {failed_batches} "
+        f"\nDone! Total {len(games)} games | poster: {poster_count} | poster overrides: {len(poster_overrides)} "
+        f"| tags: {tagged_count} | unique tags: {len(compact_tags)} | failed batches: {failed_batches} "
         f"| failed apps: {len(failed_appids)}"
     )
 

@@ -38,13 +38,13 @@ jobs:
 
       - name: Commit updated game list
         run: |
-          if git diff --quiet -- README.md steamapp_list.json steamapp_list_full.json; then
+          if git diff --quiet -- README.md steamapp_list.json steamapp_posters.json steamapp_list_full.json; then
             echo "Repository data is already up to date."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md steamapp_list.json steamapp_list_full.json
+          git add README.md steamapp_list.json steamapp_posters.json steamapp_list_full.json
           git commit -m "chore: update Steam game list"
           git push
