@@ -1,5 +1,5 @@
 {
-  "total": 215587,
+  "total": 215845,
   "tags": {
     "9": "Strategy",
     "19": "Action",
@@ -86378,6 +86378,23 @@
       ]
     },
     {
+      "appid": 371480,
+      "name": "Burshi: The Dawnsong Saga",
+      "poster": "steam/apps/371480/a961a8d0dea4dfce20dd815131cb249c7140adee/library_capsule.jpg?t=1798807918",
+      "tag_ids": [
+        19,
+        21,
+        1695,
+        1742,
+        492,
+        1684,
+        4106,
+        1664,
+        3834,
+        1646
+      ]
+    },
+    {
       "appid": 371510,
       "name": "Gunnheim: Remastered",
       "poster": "steam/apps/371510/92898eb2389c315542d0c7917530a07759575c2b/library_capsule.jpg?t=1791968956",
@@ -115924,7 +115941,7 @@
     },
     {
       "appid": 432390,
-      "name": "Weekend Drive",
+      "name": "Kaiju Drive",
       "poster": "steam/apps/432390/2767eaba6cd121ec18118bd375954b6f3b1399ed/library_capsule.jpg?t=1798782551",
       "tag_ids": [
         3843,
@@ -525267,6 +525284,23 @@
       ]
     },
     {
+      "appid": 1188350,
+      "name": "Mothlight",
+      "poster": "steam/apps/1188350/426b62893a7f0e774462f13bcaec07da3bcc31b3/library_capsule.jpg?t=1798835979",
+      "tag_ids": [
+        42804,
+        5547,
+        14139,
+        4885,
+        1646,
+        597,
+        4637,
+        3959,
+        1084988,
+        9564
+      ]
+    },
+    {
       "appid": 1188380,
       "name": "赤马",
       "poster": "steam/apps/1188380/0ab542422f9db9a9768ab7b5f413d714287fb8ea/library_capsule.jpg?t=1787295575",
@@ -792773,6 +792807,23 @@
       ]
     },
     {
+      "appid": 1582370,
+      "name": "LootGoblinMMO",
+      "poster": "steam/apps/1582370/1de104e26d60b46c24613c5d03c087671066005f/library_capsule.jpg?t=1798849928",
+      "tag_ids": [
+        122,
+        1646,
+        19,
+        1754,
+        4231,
+        128,
+        4975,
+        113,
+        1684,
+        4236
+      ]
+    },
+    {
       "appid": 1582380,
       "name": "Midautumn",
       "poster": "steam/apps/1582380/library_600x900.jpg?t=1726764681",
@@ -846961,6 +847012,23 @@
         3834,
         9204,
         4191
+      ]
+    },
+    {
+      "appid": 1662320,
+      "name": "Witherveil",
+      "poster": "steam/apps/1662320/45e586be2f482222a255c955bdc07fbd5a05ba2b/library_capsule.jpg?t=1798856638",
+      "tag_ids": [
+        3834,
+        353880,
+        1663,
+        122,
+        3810,
+        6730,
+        1774,
+        4231,
+        4106,
+        4747
       ]
     },
     {
@@ -916541,23 +916609,6 @@
       ]
     },
     {
-      "appid": 1763510,
-      "name": "X8",
-      "poster": "steam/apps/1763510/library_600x900.jpg?t=1741727250",
-      "tag_ids": [
-        21978,
-        620519,
-        1775,
-        1774,
-        5055,
-        1663,
-        1708,
-        19,
-        3859,
-        4777
-      ]
-    },
-    {
       "appid": 1763520,
       "name": "Dot's Home",
       "poster": "steam/apps/1763520/library_600x900.jpg?t=1762876867",
@@ -927959,7 +928010,7 @@
     },
     {
       "appid": 1781140,
-      "name": "Sing Together",
+      "name": "SingRoom - Social Karaoke",
       "poster": "steam/apps/1781140/library_600x900.jpg?t=1798807215",
       "tag_ids": [
         1621,
@@ -1034302,6 +1034353,23 @@
       ]
     },
     {
+      "appid": 1932200,
+      "name": "Rawr! Monster Mayor",
+      "poster": "steam/apps/1932200/3906678b72927af4fa6f0ba5b990e0f705f35574/library_capsule.jpg?t=1798834846",
+      "tag_ids": [
+        597,
+        1773,
+        1220528,
+        35079,
+        7178,
+        1664,
+        5395,
+        5537,
+        4191,
+        9626
+      ]
+    },
+    {
       "appid": 1932210,
       "name": "Takara Cards",
       "poster": "steam/apps/1932210/8b41891a4d2b5817ef0ccc968ecca841e1053425/library_600x900.jpg?t=1798039393",
@@ -1049976,7 +1050044,7 @@
     },
     {
       "appid": 1954420,
-      "name": "『麻雀一番街』×『赌博默示录 破戒录篇』 联动决定！",
+      "name": "『麻雀一番街』×『莉可丽丝』 复刻联动决定！",
       "poster": "steam/apps/1954420/library_600x900.jpg?t=1798790899",
       "tag_ids": [
         12095,
@@ -1232217,6 +1232285,23 @@
       ]
     },
     {
+      "appid": 2240880,
+      "name": "Into The Flames 2 : Working Alarm",
+      "poster": "steam/apps/2240880/94aead847286084f24fc9efc20590970a7f7fc64/library_capsule.jpg?t=1798842860",
+      "tag_ids": [
+        599,
+        4106,
+        10235,
+        3810,
+        9204,
+        4175,
+        21978,
+        5673,
+        1695,
+        19
+      ]
+    },
+    {
       "appid": 2240890,
       "name": "the Dwarf",
       "poster": "steam/apps/2240890/library_600x900.jpg?t=1713699789",
@@ -1232769,6 +1232854,23 @@
         4136,
         7208,
         4726
+      ]
+    },
+    {
+      "appid": 2241640,
+      "name": "Farmer Kink",
+      "poster": "steam/apps/2241640/ed89ec11f6c2d0356df19cb35fb95e8d7094b99b/library_capsule.jpg?t=1798830270",
+      "tag_ids": [
+        11014,
+        597,
+        3799,
+        3871,
+        1654,
+        6426,
+        1742,
+        4085,
+        1684,
+        4057
       ]
     },
     {
@@ -1251561,6 +1251663,23 @@
         1742,
         4085,
         4947
+      ]
+    },
+    {
+      "appid": 2268350,
+      "name": "All Together Now",
+      "poster": "steam/apps/2268350/9922e661d5c200df81bb1a04bd44d03ef50fe49e/library_capsule.jpg?t=1798860480",
+      "tag_ids": [
+        3843,
+        19,
+        1667,
+        1685,
+        4136,
+        6730,
+        4106,
+        3810,
+        3834,
+        9204
       ]
     },
     {
@@ -1333187,6 +1333306,23 @@
         9,
         4598,
         44868
+      ]
+    },
+    {
+      "appid": 2383330,
+      "name": "Crosshair HUD",
+      "poster": "steam/apps/2383330/540641b6dad20f9f437f561652562975bc7a25cd/library_capsule.jpg?t=1798857971",
+      "tag_ids": [
+        599,
+        9,
+        19,
+        87,
+        1663,
+        1708,
+        1774,
+        3839,
+        3993,
+        4175
       ]
     },
     {
@@ -1565520,23 +1565656,6 @@
       ]
     },
     {
-      "appid": 2731150,
-      "name": "Mugger Party",
-      "poster": "steam/apps/2731150/library_600x900.jpg?t=1719835848",
-      "tag_ids": [
-        1667,
-        4166,
-        1721,
-        6971,
-        21,
-        4182,
-        5716,
-        42152,
-        3839,
-        4175
-      ]
-    },
-    {
       "appid": 2731160,
       "name": "Supersonic Bridge Racing",
       "poster": "steam/apps/2731160/89b31788eeaf845e892767a1d2f59a237002bfd7/library_capsule.jpg?t=1774538826",
@@ -1790325,6 +1790444,23 @@
       ]
     },
     {
+      "appid": 3067830,
+      "name": "SCP: Containment Breach X",
+      "poster": "steam/apps/3067830/c82a1573b8703bc7a05c3a520fe67c3a6f2a5974/library_capsule.jpg?t=1798853148",
+      "tag_ids": [
+        1721,
+        3843,
+        3859,
+        21,
+        4166,
+        1759,
+        3854,
+        6276,
+        1702,
+        1664
+      ]
+    },
+    {
       "appid": 3067840,
       "name": "3°C: Sand Puzzle",
       "poster": "steam/apps/3067840/library_600x900.jpg?t=1740102095",
@@ -1811801,6 +1811937,23 @@
         5350,
         4004,
         21
+      ]
+    },
+    {
+      "appid": 3098740,
+      "name": "Chaosector",
+      "poster": "steam/apps/3098740/b8bfbff5e863f4149049f844145c8cb0be69432e/library_capsule.jpg?t=1798813880",
+      "tag_ids": [
+        19,
+        122,
+        3843,
+        3959,
+        1773,
+        1662,
+        5547,
+        1646,
+        4791,
+        3871
       ]
     },
     {
@@ -1897041,6 +1897194,23 @@
         4325,
         492,
         4182
+      ]
+    },
+    {
+      "appid": 3223250,
+      "name": "Bunker: Last Shelter",
+      "poster": "steam/apps/3223250/e9a1b32d0818f34c8582bf747f2fb11b6370b8b8/library_capsule.jpg?t=1798848429",
+      "tag_ids": [
+        745697,
+        7108,
+        17389,
+        1666,
+        6310,
+        6426,
+        42152,
+        1662,
+        1775,
+        3859
       ]
     },
     {
@@ -2005875,6 +2006045,23 @@
       ]
     },
     {
+      "appid": 3391680,
+      "name": "Zwergennacht",
+      "poster": "steam/apps/3391680/3e31d452ccc243559ec9e0cf6c720fb3c2eddd11/library_capsule.jpg?t=1798816290",
+      "tag_ids": [
+        492,
+        597,
+        4191,
+        7481,
+        4182,
+        9,
+        1645,
+        560542,
+        4562,
+        4726
+      ]
+    },
+    {
       "appid": 3391690,
       "name": "LRUD",
       "poster": "steam/apps/3391690/d7d7b75eefbec62701c9c6cdc32ece157e375cbe/library_600x900.jpg?t=1742962959",
@@ -2105842,6 +2106029,23 @@
         615955,
         4726,
         7208
+      ]
+    },
+    {
+      "appid": 3548620,
+      "name": "Mayaventure",
+      "poster": "steam/apps/3548620/313b0cd649d2d93e88002fe063fbfde34314c423/library_capsule.jpg?t=1798826303",
+      "tag_ids": [
+        3834,
+        15045,
+        3810,
+        1644,
+        6730,
+        4106,
+        3839,
+        4191,
+        11104,
+        7332
       ]
     },
     {
@@ -2218402,6 +2218606,23 @@
       ]
     },
     {
+      "appid": 3720080,
+      "name": "The Flower",
+      "poster": "steam/apps/3720080/46e9b797c6dbca547ffaf3acb354ff1f06e73ac3/library_capsule.jpg?t=1798856404",
+      "tag_ids": [
+        1320952,
+        1654,
+        30358,
+        97376,
+        599,
+        597,
+        4726,
+        492,
+        8093,
+        552282
+      ]
+    },
+    {
       "appid": 3720110,
       "name": "PULLBACK RACERS",
       "poster": "steam/apps/3720110/e288130983c81ab65012b1c1cec2f082a1d420d9/library_600x900.jpg?t=1751304136",
@@ -2303153,7 +2303374,7 @@
     },
     {
       "appid": 3853440,
-      "name": "Astra: Your Virtual Assistant",
+      "name": "Astra: Desktop Companion",
       "poster": "steam/apps/3853440/65ca300fc0af591bf0804c8bf3aa24535c23177a/library_capsule.jpg?t=1798816521",
       "tag_ids": [
         87,
@@ -2315886,7 +2316107,7 @@
     },
     {
       "appid": 3871080,
-      "name": "Ashen Wilds",
+      "name": "Orivaryn",
       "poster": "steam/apps/3871080/e7846e0ccd2c74ff46e199d7d7a8b932ae9a5826/library_600x900.jpg?t=1794145636",
       "tag_ids": [
         6730,
@@ -2442997,6 +2443218,23 @@
       ]
     },
     {
+      "appid": 4065730,
+      "name": "Flipping yesterday",
+      "poster": "steam/apps/4065730/f59667b59a03ef683faa92cca2ad154c3e3d5a5a/library_capsule.jpg?t=1798804805",
+      "tag_ids": [
+        21,
+        3799,
+        11014,
+        3834,
+        3871,
+        6815,
+        5613,
+        4057,
+        3854,
+        5186
+      ]
+    },
+    {
       "appid": 4065740,
       "name": "Express Rider Simulator",
       "poster": "steam/apps/4065740/c480539321a89894aa4c5d53fe44b73427837f14/library_capsule.jpg?t=1797257429",
@@ -2492855,6 +2493093,23 @@
       ]
     },
     {
+      "appid": 4144330,
+      "name": "Backroads",
+      "poster": "steam/apps/4144330/2bf7ef37ddb895a80564671a74248203e993ca03/library_capsule.jpg?t=1798840605",
+      "tag_ids": [
+        21,
+        699,
+        599,
+        4106,
+        1100687,
+        701,
+        4102,
+        8666,
+        3834,
+        4191
+      ]
+    },
+    {
       "appid": 4144360,
       "name": "Daemon: The Wolf, The Witch, and the Labyrinth",
       "poster": "steam/apps/4144360/16452ae5f62932a432a0a875dbeb72b57801c721/library_capsule.jpg?t=1774630777",
@@ -2512953,6 +2513208,23 @@
       ]
     },
     {
+      "appid": 4174740,
+      "name": "Contact Front, Danger Close!",
+      "poster": "steam/apps/4174740/eaaa44995ec24128d3eea42695fd66c2883eff7e/library_capsule.jpg?t=1798830739",
+      "tag_ids": [
+        1663,
+        4684,
+        1775,
+        19,
+        4168,
+        7423,
+        1678,
+        1774,
+        3839,
+        5711
+      ]
+    },
+    {
       "appid": 4174770,
       "name": "Shroomwalker",
       "poster": "steam/apps/4174770/dac7668cc8274592c974a7c553d65cd0c2b8d3d6/library_capsule.jpg?t=1763152340",
@@ -2515948,6 +2516220,23 @@
       ]
     },
     {
+      "appid": 4178870,
+      "name": "Boot Coin Kaiju",
+      "poster": "steam/apps/4178870/81b1026acc8c0eb33ebcca5f9313fb70de2eb1e3/library_capsule.jpg?t=1798797707",
+      "tag_ids": [
+        14139,
+        9,
+        11095,
+        1716,
+        492,
+        1708,
+        5851,
+        1741,
+        4325,
+        4182
+      ]
+    },
+    {
       "appid": 4178880,
       "name": "Type Planting",
       "poster": "steam/apps/4178880/86c9b66c25f24137b9db8b4df56b2747853a0518/library_capsule.jpg?t=1765965161",
@@ -2517066,6 +2517355,23 @@
         599,
         4562,
         4182
+      ]
+    },
+    {
+      "appid": 4180420,
+      "name": "Paw Expedition: Crystal guild",
+      "poster": "steam/apps/4180420/ebe68ff1d748baa249a483ca9cc2c286e7c9a586/library_capsule.jpg?t=1798848998",
+      "tag_ids": [
+        21,
+        597,
+        4182,
+        3799,
+        3871,
+        6276,
+        4085,
+        1684,
+        4172,
+        8945
       ]
     },
     {
@@ -2714372,6 +2714678,23 @@
       ]
     },
     {
+      "appid": 4501250,
+      "name": "Link",
+      "poster": "steam/apps/4501250/86000a686e220598fa686d53076beb0f455dd610/library_capsule.jpg?t=1798809905",
+      "tag_ids": [
+        1667,
+        3978,
+        1721,
+        3839,
+        4166,
+        1664,
+        3834,
+        1742,
+        5716,
+        4342
+      ]
+    },
+    {
       "appid": 4501310,
       "name": "8 Ball Pro Online",
       "poster": "steam/apps/4501310/c225e5147dded89a1574eb97585cf046957459d5/library_capsule.jpg?t=1795802975",
@@ -2769329,6 +2769652,23 @@
       ]
     },
     {
+      "appid": 4582820,
+      "name": "Flip the Coin",
+      "poster": "steam/apps/4582820/a12097aea3add954139cc5de5436888d5d026e18/library_capsule.jpg?t=1798853934",
+      "tag_ids": [
+        597,
+        16250,
+        599,
+        560542,
+        615955,
+        1773,
+        3871,
+        4695,
+        12472,
+        9
+      ]
+    },
+    {
       "appid": 4582850,
       "name": "DOO DOO VILLAGE",
       "poster": "steam/apps/4582850/386095dbbe57ade49b31cc25278a2bc69d1bc37d/library_capsule.jpg?t=1782435313",
@@ -2774343,6 +2774683,23 @@
       ]
     },
     {
+      "appid": 4591110,
+      "name": "I See You (ICU)",
+      "poster": "steam/apps/4591110/fa72f7750e6f37c95e59fa07cda21e055073e504/library_capsule.jpg?t=1798861145",
+      "tag_ids": [
+        599,
+        9,
+        1676,
+        1776,
+        3959,
+        3871,
+        4191,
+        4094,
+        31275,
+        4791
+      ]
+    },
+    {
       "appid": 4591120,
       "name": "Bio Fail",
       "poster": "steam/apps/4591120/5c1ffeb55488592e7474151ce356da60883831d5/library_capsule.jpg?t=1784819746",
@@ -2775563,6 +2775920,21 @@
         3871,
         4085,
         4726
+      ]
+    },
+    {
+      "appid": 4593130,
+      "name": "Glyphspire",
+      "poster": "steam/apps/4593130/90bae0c670fc22e660865efe0709f32d5cc90512/library_capsule.jpg?t=1798802626",
+      "tag_ids": [
+        9,
+        1645,
+        1716,
+        3871,
+        6815,
+        4604,
+        4182,
+        1723
       ]
     },
     {
@@ -2831636,6 +2832008,23 @@
       ]
     },
     {
+      "appid": 4683220,
+      "name": "Shovel The Town",
+      "poster": "steam/apps/4683220/80dd73ce4d5d143cd5c41ad0ef58c942bcd34ded/library_capsule.jpg?t=1798833372",
+      "tag_ids": [
+        597,
+        599,
+        35079,
+        3810,
+        9204,
+        560542,
+        4191,
+        4305,
+        4726,
+        4252
+      ]
+    },
+    {
       "appid": 4683240,
       "name": "Modern Artillery Strike",
       "poster": "steam/apps/4683240/e3e47f5cabb9f1e569a4ba32c58ca35b0d67e9ba/library_capsule.jpg?t=1779175061",
@@ -2886499,6 +2886888,23 @@
       ]
     },
     {
+      "appid": 4776070,
+      "name": "Everstead",
+      "poster": "steam/apps/4776070/2942597993cc1c9013f06bf6d2fd9f5d477c50f4/library_capsule.jpg?t=1798857568",
+      "tag_ids": [
+        87918,
+        916648,
+        97376,
+        10235,
+        3810,
+        12472,
+        1695,
+        7332,
+        3834,
+        9626
+      ]
+    },
+    {
       "appid": 4776090,
       "name": "がんばれ！チアリズム",
       "poster": "steam/apps/4776090/66c6601621c0015ee0ae563450c9a5a674c0e200/library_capsule.jpg?t=1798384336",
@@ -2927808,6 +2928214,21 @@
       ]
     },
     {
+      "appid": 4843930,
+      "name": "千葉ポート饅頭",
+      "poster": "steam/apps/4843930/6b9070a5ec1a6cd28dd1f6b772f8781834ec3261/library_capsule.jpg?t=1798849680",
+      "tag_ids": [
+        597,
+        1664,
+        37376,
+        5154,
+        4726,
+        1654,
+        4182,
+        3968
+      ]
+    },
+    {
       "appid": 4843960,
       "name": "BORE to the CORE",
       "poster": "steam/apps/4843960/45c807e65872f1ca6c30d8bd72f9d18593e5d45d/library_capsule.jpg?t=1797415994",
@@ -2947932,6 +2948353,23 @@
         7622,
         552282,
         4064
+      ]
+    },
+    {
+      "appid": 4876000,
+      "name": "Leave No Coin",
+      "poster": "steam/apps/4876000/125ec62e86981d085c2f1bb3bf5419027696535f/library_capsule.jpg?t=1798797361",
+      "tag_ids": [
+        597,
+        599,
+        3810,
+        35079,
+        615955,
+        560542,
+        3834,
+        4191,
+        492,
+        3839
       ]
     },
     {
@@ -2968171,6 +2968609,23 @@
       ]
     },
     {
+      "appid": 4905880,
+      "name": "神豪野球拳",
+      "poster": "steam/apps/4905880/bc4483b432b38258527fcb5f109c29d300320a1c/library_capsule.jpg?t=1798818112",
+      "tag_ids": [
+        597,
+        9551,
+        1663,
+        4191,
+        18594,
+        4085,
+        1654,
+        4166,
+        6650,
+        492
+      ]
+    },
+    {
       "appid": 4905890,
       "name": "Noctheron: The Eclipse Bringer",
       "poster": "steam/apps/4905890/bf9475ae58a247d1f4d91ac7501f3b4a0900b61b/library_capsule.jpg?t=1795280676",
@@ -2968385,6 +2968840,23 @@
         4175,
         1654,
         113
+      ]
+    },
+    {
+      "appid": 4906260,
+      "name": "Unscheduled",
+      "poster": "steam/apps/4906260/ce2afed52e835ed64ad5ec5ecb308b5545e17e3b/library_capsule.jpg?t=1798846339",
+      "tag_ids": [
+        8013,
+        599,
+        1698,
+        615955,
+        4726,
+        4094,
+        97376,
+        3859,
+        492,
+        493
       ]
     },
     {
@@ -2976487,6 +2976959,23 @@
         5716,
         4137,
         3993
+      ]
+    },
+    {
+      "appid": 4917540,
+      "name": "Shattered Reaches",
+      "poster": "steam/apps/4917540/6d8814dec6387b93823c615b830c2e31c52d96e1/library_capsule.jpg?t=1798861132",
+      "tag_ids": [
+        14139,
+        9,
+        1755,
+        1741,
+        3942,
+        1717,
+        1775,
+        3859,
+        1708,
+        4325
       ]
     },
     {
@@ -3037560,6 +3038049,23 @@
       ]
     },
     {
+      "appid": 5006750,
+      "name": "Stareye Cat",
+      "poster": "steam/apps/5006750/7b8a8a333416e50659a8b2b83eec1c9e930c7eec/library_capsule.jpg?t=1798861708",
+      "tag_ids": [
+        3834,
+        3798,
+        5537,
+        1625,
+        19,
+        4106,
+        4975,
+        4726,
+        21,
+        97376
+      ]
+    },
+    {
       "appid": 5006760,
       "name": "03:17",
       "poster": "steam/apps/5006760/4a653e215f1fab04e1c450164a197bb6e74ed18e/library_capsule.jpg?t=1793912988",
@@ -3045450,6 +3045956,23 @@
         1708,
         17770,
         4182
+      ]
+    },
+    {
+      "appid": 5019210,
+      "name": "Corepol",
+      "poster": "steam/apps/5019210/61ccefdbf39a88ed80c3c225a7778ae07bb9a290/library_capsule.jpg?t=1798840218",
+      "tag_ids": [
+        3859,
+        19,
+        597,
+        1775,
+        3968,
+        4747,
+        3942,
+        3993,
+        1773,
+        4136
       ]
     },
     {
@@ -3067024,6 +3067547,23 @@
       ]
     },
     {
+      "appid": 5050170,
+      "name": "Seek Then Hide",
+      "poster": "steam/apps/5050170/34b1b82d1eebdf8f17ac770c52f96a363f2f75dd/library_capsule.jpg?t=1798837179",
+      "tag_ids": [
+        597,
+        3859,
+        19,
+        7178,
+        3843,
+        1738,
+        1773,
+        3834,
+        1664,
+        3839
+      ]
+    },
+    {
       "appid": 5050200,
       "name": "Gold Seller",
       "poster": "steam/apps/5050200/163d5acde9ea4827d1d642c13c6f571a308c879d/library_capsule.jpg?t=1798611807",
@@ -3083521,6 +3084061,23 @@
         97376,
         1773,
         1697
+      ]
+    },
+    {
+      "appid": 5074490,
+      "name": "Terra Tour",
+      "poster": "steam/apps/5074490/02473a6898f0752f8058ffba5ae791d9c13172bf/library_capsule.jpg?t=1798840862",
+      "tag_ids": [
+        19,
+        21,
+        1773,
+        4305,
+        13276,
+        11104,
+        4106,
+        1774,
+        5395,
+        4885
       ]
     },
     {
@@ -3148638,6 +3149195,23 @@
       ]
     },
     {
+      "appid": 5177340,
+      "name": "Arcane Arena TD",
+      "poster": "steam/apps/5177340/8a9add9ff3a7a8684a53dcfdbd3eb074d3167f50/library_capsule.jpg?t=1798788172",
+      "tag_ids": [
+        9,
+        1645,
+        3813,
+        1084988,
+        6730,
+        3871,
+        4791,
+        32322,
+        4305,
+        1684
+      ]
+    },
+    {
       "appid": 5177390,
       "name": "EMBERDEEP",
       "poster": "steam/apps/5177390/d7b21579eaada604df64ccbe2246f69343b647d3/library_capsule.jpg?t=1788421389",
@@ -3155143,6 +3155717,23 @@
         3839,
         4342,
         5613
+      ]
+    },
+    {
+      "appid": 5187570,
+      "name": "Misfortune P.I.",
+      "poster": "steam/apps/5187570/7d3d80172d24875a23bee9c644a9736539ecf0c8/library_capsule.jpg?t=1798839966",
+      "tag_ids": [
+        21,
+        597,
+        11014,
+        3799,
+        4191,
+        4085,
+        31275,
+        1697,
+        5372,
+        6378
       ]
     },
     {
@@ -3179688,6 +3180279,23 @@
       ]
     },
     {
+      "appid": 5229630,
+      "name": "Flag Carrier",
+      "poster": "steam/apps/5229630/de3edb95b97d9a24f1cff09186cea842475078ac/library_capsule.jpg?t=1798833691",
+      "tag_ids": [
+        15045,
+        9,
+        3810,
+        12472,
+        599,
+        10383,
+        4695,
+        492,
+        4191,
+        3987
+      ]
+    },
+    {
       "appid": 5229640,
       "name": "Taskbar Miracles: A Little Adventure",
       "poster": "steam/apps/5229640/c8d13a29971ee84120b88968d652436d2bb5476a/library_capsule.jpg?t=1792691497",
@@ -3191321,6 +3191929,23 @@
         5613,
         3839,
         1719
+      ]
+    },
+    {
+      "appid": 5250010,
+      "name": "Farworlds: Homeward",
+      "poster": "steam/apps/5250010/b67cfdc722d63b57ec6ed6d3fdb167cd2d9b9bf7/library_capsule.jpg?t=1798848994",
+      "tag_ids": [
+        3834,
+        916648,
+        7332,
+        21,
+        1702,
+        3942,
+        97376,
+        1697,
+        4726,
+        7208
       ]
     },
     {
@@ -3227350,6 +3227975,23 @@
       ]
     },
     {
+      "appid": 5315620,
+      "name": "Too Close!",
+      "poster": "steam/apps/5315620/af8b016adb253df1f041baccc3a3917bb5b2cf9a/library_capsule.jpg?t=1798824141",
+      "tag_ids": [
+        9,
+        4158,
+        19,
+        597,
+        1773,
+        1743,
+        3871,
+        4136,
+        4182,
+        4026
+      ]
+    },
+    {
       "appid": 5315630,
       "name": "ボンドセレクション",
       "poster": "steam/apps/5315630/5084229e35645019ce8de55be5602855e8c66003/library_capsule.jpg?t=1793292484",
@@ -3230212,6 +3230854,23 @@
         4726,
         5711,
         3859
+      ]
+    },
+    {
+      "appid": 5321160,
+      "name": "Kortonum",
+      "poster": "steam/apps/5321160/ad3111d2401738f2e617efd823b8908a8445a610/library_capsule.jpg?t=1798819166",
+      "tag_ids": [
+        19,
+        21,
+        597,
+        122,
+        4231,
+        4158,
+        7178,
+        1716,
+        5547,
+        4255
       ]
     },
     {
@@ -3234093,6 +3234752,23 @@
         10235,
         4191,
         3839
+      ]
+    },
+    {
+      "appid": 5327950,
+      "name": "Thug Trail",
+      "poster": "steam/apps/5327950/6fc898462c17d4b26b0250f1806d4d53d91d4e26/library_capsule.jpg?t=1798843391",
+      "tag_ids": [
+        3968,
+        4345,
+        4136,
+        7178,
+        7368,
+        3859,
+        8093,
+        3964,
+        3959,
+        4667
       ]
     },
     {
@@ -3269023,6 +3269699,23 @@
       ]
     },
     {
+      "appid": 5386570,
+      "name": "Chibibara",
+      "poster": "steam/apps/5386570/c5985ad37dca4abc59a9b52fd567cc09ce1c39e1/library_capsule.jpg?t=1798815583",
+      "tag_ids": [
+        597,
+        1352486,
+        4845,
+        1320952,
+        615955,
+        4726,
+        3964,
+        3871,
+        1702,
+        4305
+      ]
+    },
+    {
       "appid": 5386640,
       "name": "Spaceship Evolution",
       "poster": "steam/apps/5386640/bf1e9a8b18b6323724b736f351d2c522ea5012ea/library_capsule.jpg?t=1793933312",
@@ -3271541,6 +3272234,23 @@
         560542,
         12472,
         1684
+      ]
+    },
+    {
+      "appid": 5390940,
+      "name": "Sort Them Toys Together",
+      "poster": "steam/apps/5390940/7bffc329cc036b5b6679383b4b1e6a056b62430d/library_capsule.jpg?t=1798842541",
+      "tag_ids": [
+        599,
+        597,
+        1239876,
+        35079,
+        5652,
+        23491,
+        4191,
+        3839,
+        4182,
+        4252
       ]
     },
     {
@@ -3277549,6 +3278259,23 @@
         7208,
         3871,
         21
+      ]
+    },
+    {
+      "appid": 5401400,
+      "name": "COGNISIGNMENT",
+      "poster": "steam/apps/5401400/80cc70f7345b1303d464f627635359b030b4f271/library_capsule.jpg?t=1798781105",
+      "tag_ids": [
+        599,
+        12472,
+        255534,
+        9,
+        560542,
+        4695,
+        3834,
+        3839,
+        1695,
+        8945
       ]
     },
     {
@@ -3338288,6 +3339015,22 @@
       ]
     },
     {
+      "appid": 5501820,
+      "name": "0.0000000731% Dopa",
+      "poster": "steam/apps/5501820/7a7ff5417ff54d9a1912d2e24c5da05acb03338b/library_capsule.jpg?t=1798790608",
+      "tag_ids": [
+        597,
+        16250,
+        4182,
+        492,
+        1716,
+        769306,
+        4191,
+        4094,
+        5154
+      ]
+    },
+    {
       "appid": 5501850,
       "name": "Hello Doctor",
       "poster": "steam/apps/5501850/41cdb40b4bf24d4d9de6307886e3f6dc1eaa535b/library_capsule.jpg?t=1797647941",
@@ -3338727,6 +3339470,23 @@
         1220528,
         615955,
         597
+      ]
+    },
+    {
+      "appid": 5502550,
+      "name": "Galaxy Hunters",
+      "poster": "steam/apps/5502550/536e86530ac75d1e1ca73eb1543cd7d104b8bf51/library_capsule.jpg?t=1798859949",
+      "tag_ids": [
+        1663,
+        3843,
+        353880,
+        560542,
+        5765,
+        1734,
+        5547,
+        19,
+        6730,
+        1685
       ]
     },
     {
@@ -3343305,6 +3344065,23 @@
         4136,
         4747,
         3993
+      ]
+    },
+    {
+      "appid": 5511050,
+      "name": "Fork This Shift",
+      "poster": "steam/apps/5511050/9a33bee810a1fa627e6d6b264d90318a7f827606/library_capsule.jpg?t=1798819149",
+      "tag_ids": [
+        599,
+        3843,
+        1685,
+        597,
+        4136,
+        19,
+        1719,
+        3968,
+        3839,
+        1644
       ]
     },
     {
@@ -3350132,6 +3350909,23 @@
       ]
     },
     {
+      "appid": 5522860,
+      "name": "Tamevale",
+      "poster": "steam/apps/5522860/c0376b569dfe8a56a76bce6fc291719252ee1479/library_capsule.jpg?t=1798823094",
+      "tag_ids": [
+        1754,
+        122,
+        1685,
+        3843,
+        4085,
+        3834,
+        4747,
+        492,
+        21,
+        4726
+      ]
+    },
+    {
       "appid": 5522900,
       "name": "SpaceTD",
       "poster": "steam/apps/5522900/d0304065e0c018e3d5773d75d3a7a8d755b9ac64/library_capsule.jpg?t=1798575321",
@@ -3353976,6 +3354770,23 @@
       ]
     },
     {
+      "appid": 5529970,
+      "name": "柏青哥海沟",
+      "poster": "steam/apps/5529970/f1262b6821b6870ba3adf6b4e2bacbcbc7416e95/library_capsule.jpg?t=1798823831",
+      "tag_ids": [
+        597,
+        9,
+        1770,
+        1773,
+        6835,
+        3834,
+        916648,
+        3871,
+        4791,
+        4305
+      ]
+    },
+    {
       "appid": 5530000,
       "name": "Ice Cream Maker",
       "poster": "steam/apps/5530000/328c173e84e5c6832f2d64f0685d740524fef285/library_capsule.jpg?t=1796839993",
@@ -3354851,6 +3355662,23 @@
       ]
     },
     {
+      "appid": 5531540,
+      "name": "X More Minutes",
+      "poster": "steam/apps/5531540/59a8cca6e7261af76d3ce1821f81932f574cc6d0/library_capsule.jpg?t=1798829931",
+      "tag_ids": [
+        19,
+        42804,
+        1716,
+        1774,
+        4885,
+        1663,
+        3959,
+        4191,
+        3839,
+        4252
+      ]
+    },
+    {
       "appid": 5531550,
       "name": "Entropy - The Struggle Of Fate",
       "poster": "steam/apps/5531550/c18882ebd9f0877b863b3c537911c19d3a83a8ed/library_capsule.jpg?t=1793679213",
@@ -3355067,6 +3355895,23 @@
         5765,
         255534,
         3942
+      ]
+    },
+    {
+      "appid": 5531830,
+      "name": "Light 'Em Up: Blackout",
+      "poster": "steam/apps/5531830/a0cd5c7c1d8ddd1ceabe77dc4a8fd58320b07273/library_capsule.jpg?t=1798784695",
+      "tag_ids": [
+        19,
+        21,
+        4106,
+        1774,
+        353880,
+        4255,
+        4637,
+        4191,
+        6730,
+        6276
       ]
     },
     {
@@ -3356009,6 +3356854,23 @@
         3813,
         4975,
         1716
+      ]
+    },
+    {
+      "appid": 5533410,
+      "name": "Wrath of Mages",
+      "poster": "steam/apps/5533410/773912826b7e81d58aa48b1cfa06460ab0f0c037/library_capsule.jpg?t=1798804373",
+      "tag_ids": [
+        122,
+        9,
+        10695,
+        1676,
+        3813,
+        4191,
+        5851,
+        4604,
+        4057,
+        4182
       ]
     },
     {
@@ -3360274,6 +3361136,23 @@
         599,
         5363,
         1651
+      ]
+    },
+    {
+      "appid": 5540490,
+      "name": "Abyss Card Hunt",
+      "poster": "steam/apps/5540490/11d36ef97f3c2e75a8d440ba4bb180d23c94226c/library_capsule.jpg?t=1798801972",
+      "tag_ids": [
+        791774,
+        9,
+        615955,
+        9564,
+        19,
+        1666,
+        1774,
+        3871,
+        9157,
+        4325
       ]
     },
     {
@@ -3364958,6 +3365837,23 @@
       ]
     },
     {
+      "appid": 5547630,
+      "name": "代号：诡笼",
+      "poster": "steam/apps/5547630/723840995955a52c0c087e62a8f96feb6291decf/library_capsule.jpg?t=1798815654",
+      "tag_ids": [
+        597,
+        21,
+        599,
+        4106,
+        5395,
+        4195,
+        3835,
+        3993,
+        19,
+        492
+      ]
+    },
+    {
       "appid": 5547640,
       "name": "投資家になろう",
       "poster": "steam/apps/5547640/d980048238900b2917a545eaa7b5a1682e95fe01/library_capsule.jpg?t=1796217537",
@@ -3366438,6 +3367334,23 @@
       ]
     },
     {
+      "appid": 5550240,
+      "name": "Anomaly Hospital",
+      "poster": "steam/apps/5550240/e43f1e6e62f55b4b0eb8ca361c422af28e4d6c74/library_capsule.jpg?t=1798827509",
+      "tag_ids": [
+        1738,
+        769306,
+        4064,
+        16689,
+        5537,
+        9204,
+        1664,
+        4191,
+        597,
+        3839
+      ]
+    },
+    {
       "appid": 5550300,
       "name": "Shear Debt",
       "poster": "steam/apps/5550300/9bda919a7a9fb9aa688cc7c8e96878ab52dcc792/library_capsule.jpg?t=1796051164",
@@ -3367768,6 +3368681,23 @@
         21725,
         3871,
         1684
+      ]
+    },
+    {
+      "appid": 5552550,
+      "name": "Milky Way Mining",
+      "poster": "steam/apps/5552550/efe1df3549c899e1ba0fa6ac404d22a6c80ed635/library_capsule.jpg?t=1798812109",
+      "tag_ids": [
+        597,
+        560542,
+        5981,
+        4726,
+        3920,
+        91114,
+        3964,
+        3871,
+        552282,
+        4845
       ]
     },
     {
@@ -3377160,6 +3378090,23 @@
       ]
     },
     {
+      "appid": 5570060,
+      "name": "Plants vs. CLI",
+      "poster": "steam/apps/5570060/98412f2a3c3cc41c382200003f940c2e116e3e16/library_capsule.jpg?t=1798782464",
+      "tag_ids": [
+        9,
+        1674,
+        1645,
+        6730,
+        4161,
+        5851,
+        7250,
+        5432,
+        255534,
+        12472
+      ]
+    },
+    {
       "appid": 5570090,
       "name": "Last Crew Out",
       "poster": "steam/apps/5570090/565a96c494655da1c2300a7df5b78e7c773abbe1/library_capsule.jpg?t=1796153475",
@@ -3380199,6 +3381146,23 @@
         1738,
         5652,
         4885
+      ]
+    },
+    {
+      "appid": 5575240,
+      "name": "Ducks Never Bluff",
+      "poster": "steam/apps/5575240/fb3beaed311c608e7666b7165ec48350a802104b/library_capsule.jpg?t=1798858630",
+      "tag_ids": [
+        597,
+        9,
+        1770,
+        1666,
+        599,
+        6835,
+        4191,
+        4562,
+        3839,
+        5186
       ]
     },
     {
@@ -3383877,6 +3384841,23 @@
         3839,
         492,
         17894
+      ]
+    },
+    {
+      "appid": 5580410,
+      "name": "GREAT WAR: Trench & Steel",
+      "poster": "steam/apps/5580410/0ce54707a7952b9c783a2c411f3dec99ca95aa3e/library_capsule.jpg?t=1798859926",
+      "tag_ids": [
+        1666,
+        9,
+        5382,
+        791774,
+        1741,
+        3987,
+        32322,
+        1775,
+        4684,
+        4168
       ]
     },
     {
@@ -3395502,6 +3396483,23 @@
       ]
     },
     {
+      "appid": 5601490,
+      "name": "Scribble Brawl",
+      "poster": "steam/apps/5601490/8e9e9ddbf64c155b723be0a072c89ded3287d6c0/library_capsule.jpg?t=1798850762",
+      "tag_ids": [
+        7178,
+        8093,
+        6815,
+        597,
+        3859,
+        1775,
+        3878,
+        4747,
+        3871,
+        492
+      ]
+    },
+    {
       "appid": 5601500,
       "name": "Order・Order",
       "poster": "steam/apps/5601500/2a960a6422105ef12c8bef898b6236b3979c925f/library_capsule.jpg?t=1798166713",
@@ -3403304,7 +3404302,7 @@
     },
     {
       "appid": 5616100,
-      "name": "如厕模拟器：纸有一卷",
+      "name": "厕所派对：纸有一卷",
       "poster": "steam/apps/5616100/8376d27c88cc95aa0aade5c449db03d58b94ce5a/library_capsule.jpg?t=1798623623",
       "tag_ids": [
         597,
@@ -3403793,6 +3404791,23 @@
         19,
         1742,
         1716
+      ]
+    },
+    {
+      "appid": 5617080,
+      "name": "Cut It All",
+      "poster": "steam/apps/5617080/6d11c40c103bbc1b0ca0a3231b6bcbf7161374b2/library_capsule.jpg?t=1798829282",
+      "tag_ids": [
+        560542,
+        5363,
+        3843,
+        3839,
+        255534,
+        599,
+        3968,
+        19,
+        4821,
+        5752
       ]
     },
     {
@@ -3405679,6 +3406694,23 @@
         1676,
         5055,
         9
+      ]
+    },
+    {
+      "appid": 5620360,
+      "name": "Steampunk Survivors",
+      "poster": "steam/apps/5620360/a0bd8156597c243db751b1456ae44bb13be1510b/library_capsule.jpg?t=1798841789",
+      "tag_ids": [
+        42804,
+        723991,
+        1777,
+        19,
+        4637,
+        3843,
+        597,
+        5752,
+        4598,
+        4342
       ]
     },
     {
@@ -3418342,6 +3419374,23 @@
       ]
     },
     {
+      "appid": 5640630,
+      "name": "Transport Architect",
+      "poster": "steam/apps/5640630/6894f0b6675326330d5d74e432a2e69bac9ca0b0/library_capsule.jpg?t=1798836295",
+      "tag_ids": [
+        599,
+        10383,
+        9,
+        1616,
+        12472,
+        4695,
+        4328,
+        1643,
+        3810,
+        4191
+      ]
+    },
+    {
       "appid": 5640650,
       "name": "Snooker Career Manager",
       "poster": "steam/apps/5640650/85150e29141f6c5fa283c320ee8823918ee48095/library_capsule.jpg?t=1798662620",
@@ -3419320,6 +3420369,20 @@
         7332,
         599,
         220585
+      ]
+    },
+    {
+      "appid": 5642090,
+      "name": "9 LIVES: RPG",
+      "poster": "steam/apps/5642090/44579ee45600836c7c7128324ccb3327ebac8c12/library_capsule.jpg?t=1798847210",
+      "tag_ids": [
+        122,
+        14139,
+        4434,
+        3964,
+        4342,
+        4182,
+        492
       ]
     },
     {
@@ -3423530,6 +3424593,19 @@
         21006,
         3843,
         3834
+      ]
+    },
+    {
+      "appid": 5649380,
+      "name": "Gap Cast",
+      "poster": "steam/apps/5649380/891fb45bb2949141ff3e45ac6c60ea3d417684e6/library_capsule.jpg?t=1798842014",
+      "tag_ids": [
+        87,
+        784,
+        809,
+        1027,
+        8013,
+        84
       ]
     },
     {
@@ -3428840,6 +3429916,23 @@
         597,
         4191,
         4182
+      ]
+    },
+    {
+      "appid": 5658310,
+      "name": "千夜纱织女",
+      "poster": "steam/apps/5658310/cb56e4ec55998750fbfccaa2fbf18ab6a8704acb/library_capsule.jpg?t=1798860137",
+      "tag_ids": [
+        122,
+        7208,
+        4747,
+        9,
+        3871,
+        4726,
+        1697,
+        597,
+        5851,
+        31579
       ]
     },
     {
@@ -3438952,6 +3440045,23 @@
       ]
     },
     {
+      "appid": 5675500,
+      "name": "Halfvolley",
+      "poster": "steam/apps/5675500/0293be3a69df15ecb807b674746a1df567cec051/library_capsule.jpg?t=1798838456",
+      "tag_ids": [
+        701,
+        1254546,
+        19,
+        3839,
+        3859,
+        492,
+        1775,
+        493,
+        3878,
+        5711
+      ]
+    },
+    {
       "appid": 5675560,
       "name": "GOLODETS",
       "poster": "steam/apps/5675560/a10816706d9e03813c80e00eb009cc2a18d9e348/library_capsule.jpg?t=1796543019",
@@ -3439356,6 +3440466,23 @@
         1738,
         3871,
         4726,
+        4252
+      ]
+    },
+    {
+      "appid": 5676290,
+      "name": "Pitch & Power: Football Club Owner",
+      "poster": "steam/apps/5676290/a355ba918c99214914c2bcddb3fea5723ac61eae/library_capsule.jpg?t=1798812184",
+      "tag_ids": [
+        599,
+        701,
+        9,
+        1254546,
+        12472,
+        4695,
+        4191,
+        493,
+        492,
         4252
       ]
     },
@@ -3442231,6 +3443358,23 @@
       ]
     },
     {
+      "appid": 5681280,
+      "name": "Influencer Agency Tycoon",
+      "poster": "steam/apps/5681280/22a21175488e25260b9169d4427f91dba7d54d6c/library_capsule.jpg?t=1798804586",
+      "tag_ids": [
+        599,
+        9,
+        35079,
+        4191,
+        4305,
+        492,
+        889937,
+        4695,
+        1651,
+        4845
+      ]
+    },
+    {
       "appid": 5681290,
       "name": "Marble Impact",
       "poster": "steam/apps/5681290/ef1a4a7404b8437f05c56c39dafb4f08ed94936a/library_capsule.jpg?t=1798660894",
@@ -3443060,6 +3444204,23 @@
         4166,
         4094,
         5125
+      ]
+    },
+    {
+      "appid": 5683490,
+      "name": "Moondrop Meadows",
+      "poster": "steam/apps/5683490/d679ac191194d59ce8ea8645ffe8aae533fdd172/library_capsule.jpg?t=1798837303",
+      "tag_ids": [
+        122,
+        87918,
+        599,
+        4520,
+        97376,
+        597,
+        9204,
+        4191,
+        3839,
+        4252
       ]
     },
     {
@@ -3445542,6 +3446703,23 @@
         4136,
         4172,
         492
+      ]
+    },
+    {
+      "appid": 5689020,
+      "name": "Aquascape Simulator",
+      "poster": "steam/apps/5689020/20da246a72ff70be8ba3145cb4b25871b511e0bc/library_capsule.jpg?t=1798810926",
+      "tag_ids": [
+        599,
+        1220528,
+        1654,
+        97376,
+        9157,
+        1643,
+        597,
+        889937,
+        10235,
+        12472
       ]
     },
     {
@@ -3448063,6 +3449241,23 @@
       ]
     },
     {
+      "appid": 5696080,
+      "name": "MECHAMANCY",
+      "poster": "steam/apps/5696080/6422876f53c02d48f0ff91d30292123c39ed7f0e/library_capsule.jpg?t=1798828252",
+      "tag_ids": [
+        597,
+        3859,
+        9,
+        492,
+        3843,
+        4136,
+        7108,
+        1666,
+        4004,
+        4342
+      ]
+    },
+    {
       "appid": 5696120,
       "name": "便当刚刚好",
       "poster": "steam/apps/5696120/6c081f5d2639050396ba2d272eb4b2489bca3076/library_capsule.jpg?t=1797843875",
@@ -3448094,6 +3449289,22 @@
         4726,
         3839,
         1654
+      ]
+    },
+    {
+      "appid": 5696370,
+      "name": "Suit & Sigil",
+      "poster": "steam/apps/5696370/89dff1c868cc205efdacf0bfdcf0ce89a5944e37/library_capsule.jpg?t=1798816203",
+      "tag_ids": [
+        9,
+        13070,
+        1664,
+        1666,
+        32322,
+        3964,
+        1684,
+        4172,
+        4182
       ]
     },
     {
@@ -3450824,6 +3452035,23 @@
         21,
         4166,
         492
+      ]
+    },
+    {
+      "appid": 5706940,
+      "name": "Squawk 7700: Plane Crash Simulator",
+      "poster": "steam/apps/5706940/d5274993488226d27167491c925de43d159dfa3d/library_capsule.jpg?t=1798843373",
+      "tag_ids": [
+        599,
+        15045,
+        4175,
+        19,
+        5363,
+        3968,
+        3810,
+        1695,
+        9204,
+        3834
       ]
     },
     {
@@ -3454383,6 +3455611,23 @@
       ]
     },
     {
+      "appid": 5724430,
+      "name": "Coinfish",
+      "poster": "steam/apps/5724430/e7dbe9e8eedf813063f47d8bb5957dea052096ff/library_capsule.jpg?t=1798838257",
+      "tag_ids": [
+        15564,
+        9,
+        597,
+        3959,
+        1091588,
+        3964,
+        97376,
+        1654,
+        4726,
+        4711
+      ]
+    },
+    {
       "appid": 5724500,
       "name": "Catpet",
       "poster": "steam/apps/5724500/d80ff861f7991696068330d33cb03af0da2744b3/library_capsule.jpg?t=1798676125",
@@ -3455463,6 +3456708,23 @@
         4791,
         5363,
         8945
+      ]
+    },
+    {
+      "appid": 5732830,
+      "name": "The Backwoods: Park Management",
+      "poster": "steam/apps/5732830/7cfa7f6ace6c8beb05e9efba7b308f6175cbc573/library_capsule.jpg?t=1798831602",
+      "tag_ids": [
+        599,
+        9,
+        12472,
+        4328,
+        3810,
+        1643,
+        4695,
+        30358,
+        7332,
+        552282
       ]
     },
     {
@@ -3462002,6 +3463264,21 @@
       ]
     },
     {
+      "appid": 5767940,
+      "name": "Tanksaster",
+      "poster": "steam/apps/5767940/84d03919c6f96f17baed9c5d6a8db510e16901c6/library_capsule.jpg?t=1798802854",
+      "tag_ids": [
+        19,
+        597,
+        1773,
+        5547,
+        3871,
+        7368,
+        492,
+        4182
+      ]
+    },
+    {
       "appid": 5767970,
       "name": "Burgfried",
       "poster": "steam/apps/5767970/cc83385375a8180312eb633f4c23113d7e4bc722/library_capsule.jpg?t=1798826221",
@@ -3462965,6 +3464242,20 @@
         4345,
         4667,
         492
+      ]
+    },
+    {
+      "appid": 5769920,
+      "name": "転生したら服だけ溶かすスライムだった件",
+      "poster": "steam/apps/5769920/e2a7d0c5293214739bfd31f00db901f016ca09d7/library_capsule.jpg?t=1798792675",
+      "tag_ids": [
+        597,
+        4191,
+        4085,
+        1684,
+        4182,
+        12095,
+        599
       ]
     },
     {
@@ -3467269,6 +3468560,23 @@
       ]
     },
     {
+      "appid": 5778440,
+      "name": "Iron Kings",
+      "poster": "steam/apps/5778440/45619fbad182ac54e5fb774822044bae511ae07c/library_capsule.jpg?t=1798821192",
+      "tag_ids": [
+        9,
+        599,
+        4695,
+        12472,
+        4168,
+        8945,
+        122,
+        492,
+        4182,
+        4667
+      ]
+    },
+    {
       "appid": 5778450,
       "name": "Cure Me Doctor",
       "poster": "steam/apps/5778450/03fd46a580d05f42633982773d5bd90b7030f6a1/library_capsule.jpg?t=1798639523",
@@ -3467419,6 +3468727,23 @@
         5379,
         454187,
         1646
+      ]
+    },
+    {
+      "appid": 5778930,
+      "name": "Nandelion",
+      "poster": "steam/apps/5778930/841a7ebf43c50b70328b3b04f745fc44c5ac5d6a/library_capsule.jpg?t=1798848031",
+      "tag_ids": [
+        21,
+        5923,
+        1719,
+        1742,
+        4106,
+        4191,
+        9626,
+        5673,
+        1721,
+        1684
       ]
     },
     {
@@ -3468895,6 +3470220,23 @@
       ]
     },
     {
+      "appid": 5782020,
+      "name": "The Lord’s Due",
+      "poster": "steam/apps/5782020/fea33369ce2108f20d3e567be80f11a6897bf630/library_capsule.jpg?t=1798832154",
+      "tag_ids": [
+        9,
+        1676,
+        4172,
+        4791,
+        4684,
+        4695,
+        8945,
+        3987,
+        5125,
+        4328
+      ]
+    },
+    {
       "appid": 5782090,
       "name": "Star Shepherd",
       "poster": "steam/apps/5782090/ff002badb604c9e23196f56dd1e3aa749d9507d4/library_capsule.jpg?t=1797979751",
@@ -3469264,6 +3470606,23 @@
         44868,
         4085,
         4726
+      ]
+    },
+    {
+      "appid": 5783040,
+      "name": "Kemofuda",
+      "poster": "steam/apps/5783040/3d0192ee98cd5f2786468fd8f423b9d8abcf9e6e/library_capsule.jpg?t=1798817894",
+      "tag_ids": [
+        1666,
+        791774,
+        1091588,
+        17389,
+        1770,
+        14139,
+        1775,
+        9626,
+        4726,
+        32322
       ]
     },
     {
@@ -3477500,6 +3478859,23 @@
       ]
     },
     {
+      "appid": 5799770,
+      "name": "Bad Conductors",
+      "poster": "steam/apps/5799770/c3981ff51c0035fb5e26bb1e17816dda471865f8/library_capsule.jpg?t=1798822570",
+      "tag_ids": [
+        19,
+        1716,
+        35079,
+        3959,
+        4191,
+        1755,
+        4136,
+        5711,
+        4667,
+        5125
+      ]
+    },
+    {
       "appid": 5799800,
       "name": "Cresset Blue",
       "poster": "steam/apps/5799800/dc6522bb26de8f10f3f9590d86c8657c4d5cb275/library_capsule.jpg?t=1798760333",
@@ -3480718,6 +3482094,23 @@
       ]
     },
     {
+      "appid": 5807250,
+      "name": "ScribScrab",
+      "poster": "steam/apps/5807250/e89191cd238ff0d536a8b46f5d94783ebb4dd29f/library_capsule.jpg?t=1798778836",
+      "tag_ids": [
+        597,
+        24003,
+        8122,
+        3859,
+        5350,
+        1775,
+        4236,
+        4202,
+        6276,
+        71389
+      ]
+    },
+    {
       "appid": 5807260,
       "name": "Robo Depot: Cozy Desktop Warehouse Idle",
       "poster": "steam/apps/5807260/2bbb541aa89157baa30d0da90bcbc9b8a3715c5d/library_capsule.jpg?t=1797935104",
@@ -3481697,6 +3483090,23 @@
       ]
     },
     {
+      "appid": 5809440,
+      "name": "Big Click Energy",
+      "poster": "steam/apps/5809440/a18def3a9a7a39effda2110f194819a7941eea7c/library_capsule.jpg?t=1798828917",
+      "tag_ids": [
+        597,
+        9551,
+        560542,
+        3959,
+        3871,
+        4085,
+        4305,
+        4726,
+        1719,
+        493
+      ]
+    },
+    {
       "appid": 5809540,
       "name": "Le Petit General",
       "poster": "steam/apps/5809540/4329a4f0aa8f59a431c172b3d61a0643da4e1799/library_capsule.jpg?t=1798492121",
@@ -3482265,6 +3483675,23 @@
         3843,
         4136,
         17305
+      ]
+    },
+    {
+      "appid": 5810970,
+      "name": "Farming Limits",
+      "poster": "steam/apps/5810970/b0c00ddf67efb3d256b66d31ddfc7dec06c0256d/library_capsule.jpg?t=1798862023",
+      "tag_ids": [
+        599,
+        87918,
+        22602,
+        4175,
+        4520,
+        4695,
+        12472,
+        8945,
+        1695,
+        3810
       ]
     },
     {
@@ -3483009,6 +3484436,23 @@
         599,
         7332,
         4191
+      ]
+    },
+    {
+      "appid": 5813520,
+      "name": "Overtime for the Dead",
+      "poster": "steam/apps/5813520/6c3fb23a56d70fed36653708594ec9105cb751e1/library_capsule.jpg?t=1798811357",
+      "tag_ids": [
+        3799,
+        31579,
+        5613,
+        4947,
+        5716,
+        8369,
+        6426,
+        1742,
+        21,
+        6971
       ]
     },
     {
@@ -3484921,6 +3486365,23 @@
       ]
     },
     {
+      "appid": 5817800,
+      "name": "The Rigged Dealer: Blackjack",
+      "poster": "steam/apps/5817800/39e6c8c75cfddb2e6d02bdb2ca101884b3dc1481/library_capsule.jpg?t=1798862264",
+      "tag_ids": [
+        9,
+        1666,
+        1091588,
+        3959,
+        599,
+        17389,
+        4342,
+        4115,
+        5186,
+        3839
+      ]
+    },
+    {
       "appid": 5817830,
       "name": "No Veg",
       "poster": "steam/apps/5817830/b29b386a7bf27430ce53f0b85432a9be1e0edc37/library_capsule.jpg?t=1798168345",
@@ -3485533,6 +3486994,23 @@
       ]
     },
     {
+      "appid": 5818880,
+      "name": "Your People Are Few",
+      "poster": "steam/apps/5818880/befa7e4b720d24b2157e4cadbe6580bca4ca3a9b/library_capsule.jpg?t=1798830872",
+      "tag_ids": [
+        9,
+        1084988,
+        4328,
+        1716,
+        1741,
+        3834,
+        3959,
+        4684,
+        16689,
+        3871
+      ]
+    },
+    {
       "appid": 5818910,
       "name": "PIVDENMASH",
       "poster": "steam/apps/5818910/020bb50122c63eca6c5d015b440fd0f88f278850/library_capsule.jpg?t=1798671962",
@@ -3485912,6 +3487390,23 @@
         6054,
         4604,
         11333
+      ]
+    },
+    {
+      "appid": 5819640,
+      "name": "Mars Before Dark",
+      "poster": "steam/apps/5819640/77ca93691d8b7ba50a9ae6994bd41447e55d2740/library_capsule.jpg?t=1798827582",
+      "tag_ids": [
+        42804,
+        19,
+        1773,
+        3959,
+        597,
+        1616,
+        1644,
+        4711,
+        3942,
+        1755
       ]
     },
     {
@@ -3490170,6 +3491665,23 @@
       ]
     },
     {
+      "appid": 5828380,
+      "name": "Mega Crate Smash",
+      "poster": "steam/apps/5828380/35647e577bd4f360d67f1ffde3b302e9e749e217/library_capsule.jpg?t=1798848595",
+      "tag_ids": [
+        560542,
+        19,
+        597,
+        3959,
+        1773,
+        4191,
+        1697,
+        492,
+        4195,
+        4305
+      ]
+    },
+    {
       "appid": 5828420,
       "name": "Paranormal Detective: Escape from the 80's - Desktop Edition",
       "poster": "steam/apps/5828420/bd038a12cef4491f4ed34f67da37a13d4551c185/library_capsule.jpg?t=1797914819",
@@ -3491305,6 +3492817,23 @@
       ]
     },
     {
+      "appid": 5831130,
+      "name": "Pimplegeddon",
+      "poster": "steam/apps/5831130/f4c286d3612bc067bf4459b9fd0922c72ebade0f/library_capsule.jpg?t=1798820229",
+      "tag_ids": [
+        597,
+        599,
+        35079,
+        1220528,
+        4191,
+        3839,
+        1654,
+        23491,
+        492,
+        3968
+      ]
+    },
+    {
       "appid": 5831150,
       "name": "Rattle the Bucket",
       "poster": "steam/apps/5831150/c46bcaea694b3b593c302574c436a6703bb4779f/library_capsule.jpg?t=1797804816",
@@ -3491976,6 +3493505,23 @@
         4182,
         3839,
         19995
+      ]
+    },
+    {
+      "appid": 5832890,
+      "name": "The Ashmaker",
+      "poster": "steam/apps/5832890/874a55e0b91a8446cd7bbba07b5ca6112c40ba90/library_capsule.jpg?t=1798837206",
+      "tag_ids": [
+        4231,
+        21,
+        1695,
+        122,
+        3854,
+        1742,
+        15277,
+        19,
+        3835,
+        1684
       ]
     },
     {
@@ -3494672,6 +3496218,23 @@
         3834,
         19,
         4191
+      ]
+    },
+    {
+      "appid": 5839420,
+      "name": "Nothing Grave About It",
+      "poster": "steam/apps/5839420/b295eded1e7d6f6b7cd3bd23ab04af9baf9a06f0/library_capsule.jpg?t=1798815731",
+      "tag_ids": [
+        3843,
+        597,
+        19,
+        1667,
+        3839,
+        3964,
+        3834,
+        3952,
+        3859,
+        4106
       ]
     },
     {
@@ -3498176,6 +3499739,23 @@
       ]
     },
     {
+      "appid": 5847830,
+      "name": "Raccoonauts",
+      "poster": "steam/apps/5847830/0c625192647e19a8e3c19c8567f3104631adce0a/library_capsule.jpg?t=1798793669",
+      "tag_ids": [
+        599,
+        3810,
+        16598,
+        3834,
+        4191,
+        4562,
+        4305,
+        4726,
+        4252,
+        1697
+      ]
+    },
+    {
       "appid": 5847930,
       "name": "Nightwall Zombie",
       "poster": "steam/apps/5847930/c648b9140a8fb8a7c389eef7904972e5ddf02d1c/library_capsule.jpg?t=1798647963",
@@ -3498291,6 +3499871,23 @@
         5652,
         8093,
         5923
+      ]
+    },
+    {
+      "appid": 5848210,
+      "name": "Stop Invading Earth!",
+      "poster": "steam/apps/5848210/c73561d86ed82fa8350531caa8f9a14b629b7edc/library_capsule.jpg?t=1798831981",
+      "tag_ids": [
+        4255,
+        19,
+        597,
+        560542,
+        1755,
+        1773,
+        3871,
+        492,
+        4305,
+        4094
       ]
     },
     {
@@ -3498816,6 +3500413,23 @@
       ]
     },
     {
+      "appid": 5849790,
+      "name": "Ports & Pirates: Island Defense",
+      "poster": "steam/apps/5849790/8b8e2304fc3c3a7f6c0c220e20cc5ba56e7e8ab3/library_capsule.jpg?t=1798809631",
+      "tag_ids": [
+        1645,
+        4328,
+        1681,
+        7332,
+        8945,
+        4994,
+        4695,
+        9,
+        12472,
+        3964
+      ]
+    },
+    {
       "appid": 5849840,
       "name": "ASSEMBDLE",
       "poster": "steam/apps/5849840/77740909ab9d4cd36d69145f6700ef2a31182712/library_capsule.jpg?t=1798469496",
@@ -3499016,6 +3500630,23 @@
         9,
         3854,
         1742
+      ]
+    },
+    {
+      "appid": 5850200,
+      "name": "ビジネスホテルで遭難",
+      "poster": "steam/apps/5850200/43b8db4b862a6f91aa817078bfe45cdb0e134fd2/library_capsule.jpg?t=1798803415",
+      "tag_ids": [
+        21,
+        1664,
+        5395,
+        1663,
+        4191,
+        1662,
+        3978,
+        7481,
+        492,
+        4182
       ]
     },
     {
@@ -3499440,6 +3501071,23 @@
         3968,
         4182,
         3859
+      ]
+    },
+    {
+      "appid": 5851740,
+      "name": "Fanstruction",
+      "poster": "steam/apps/5851740/d96dfca9a3ec7518182a19d70b000a15b5df4bc2/library_capsule.jpg?t=1798824478",
+      "tag_ids": [
+        597,
+        97376,
+        1643,
+        1654,
+        3839,
+        599,
+        3968,
+        1685,
+        3843,
+        4166
       ]
     },
     {
@@ -3501584,6 +3503232,23 @@
       ]
     },
     {
+      "appid": 5858330,
+      "name": "Sheep & Co.",
+      "poster": "steam/apps/5858330/b3c0ef74568d5cca58575002526125b51f58d918/library_capsule.jpg?t=1798805132",
+      "tag_ids": [
+        255534,
+        97376,
+        597,
+        87918,
+        599,
+        4520,
+        4726,
+        12472,
+        492,
+        9
+      ]
+    },
+    {
       "appid": 5858360,
       "name": "From Spoon To Core",
       "poster": "steam/apps/5858360/64dd37b5c3f7ddd17b781ea9c6993f36c70cfaf9/library_capsule.jpg?t=1798390840",
@@ -3503546,6 +3505211,23 @@
       ]
     },
     {
+      "appid": 5863510,
+      "name": "Slot Guardians: Tower Defense Roguelite",
+      "poster": "steam/apps/5863510/6c6a9a7a0036f400f070ab28de4bc36ed3a61f29/library_capsule.jpg?t=1798816479",
+      "tag_ids": [
+        9,
+        1645,
+        3959,
+        1084988,
+        3843,
+        16250,
+        3813,
+        8945,
+        3964,
+        6426
+      ]
+    },
+    {
       "appid": 5863520,
       "name": "Junk To Joules",
       "poster": "steam/apps/5863520/92897cf02dd4ffee22c64df9b428cda58b6833fe/library_capsule.jpg?t=1798062440",
@@ -3503894,6 +3505576,23 @@
       ]
     },
     {
+      "appid": 5864190,
+      "name": "Badminton Buddies",
+      "poster": "steam/apps/5864190/e2c0823a82a2fce98661356eb631c832c7c9648c/library_capsule.jpg?t=1798862653",
+      "tag_ids": [
+        701,
+        597,
+        3859,
+        4726,
+        4136,
+        4747,
+        19,
+        1773,
+        492,
+        7178
+      ]
+    },
+    {
       "appid": 5864200,
       "name": "The Maze Rogue",
       "poster": "steam/apps/5864200/7a335ccc4ec87506ccce03c1c6604c9f897d6354/library_capsule.jpg?t=1798779692",
@@ -3504044,6 +3505743,23 @@
         4364,
         1770,
         4168
+      ]
+    },
+    {
+      "appid": 5864330,
+      "name": "SHINIGAMI Soulkeeper Agency: Complete Edition",
+      "poster": "steam/apps/5864330/da4b75a76bf7f928fc0ee2375eaf59906fa5b484/library_capsule.jpg?t=1798836503",
+      "tag_ids": [
+        599,
+        21,
+        9551,
+        4486,
+        3871,
+        4085,
+        1684,
+        6971,
+        4182,
+        4947
       ]
     },
     {
@@ -3504717,6 +3506433,23 @@
         3871,
         492,
         4791
+      ]
+    },
+    {
+      "appid": 5865720,
+      "name": "Atokata",
+      "poster": "steam/apps/5865720/305c580a6c0a5c5e8ed5a7db8bd20269b339e3bf/library_capsule.jpg?t=1798861541",
+      "tag_ids": [
+        5716,
+        1664,
+        5613,
+        597,
+        8369,
+        6129,
+        21,
+        492,
+        1742,
+        4726
       ]
     },
     {
@@ -3505824,6 +3507557,23 @@
       ]
     },
     {
+      "appid": 5868120,
+      "name": "Candelabra: Story of a Dead Man",
+      "poster": "steam/apps/5868120/e23c51c1be301a3e9a92a6a3cf9f4f76136af856/library_capsule.jpg?t=1798843133",
+      "tag_ids": [
+        19,
+        9,
+        1676,
+        1723,
+        3813,
+        4191,
+        4791,
+        4252,
+        5372,
+        6378
+      ]
+    },
+    {
       "appid": 5868130,
       "name": "1 Billion Cows",
       "poster": "steam/apps/5868130/88e8eedc1da4f9b146374382258d58042b4942f5/library_capsule.jpg?t=1798278176",
@@ -3506055,6 +3507805,23 @@
         4094,
         4305,
         5350
+      ]
+    },
+    {
+      "appid": 5868600,
+      "name": "BECOME THE HOUSE",
+      "poster": "steam/apps/5868600/47e43e1a0f4e237f02e767d257b39e27ce467946/library_capsule.jpg?t=1798827129",
+      "tag_ids": [
+        9,
+        91114,
+        3959,
+        9271,
+        1666,
+        4695,
+        4085,
+        599,
+        35079,
+        5652
       ]
     },
     {
@@ -3506446,6 +3508213,23 @@
         4291,
         4182,
         12472
+      ]
+    },
+    {
+      "appid": 5869740,
+      "name": "Three Kingdoms: Castle Guard",
+      "poster": "steam/apps/5869740/50f3245de901897c2a4c1cbd699c1538aea0c0d5/library_capsule.jpg?t=1798803612",
+      "tag_ids": [
+        9,
+        1645,
+        3959,
+        1084988,
+        3813,
+        492,
+        4191,
+        4195,
+        4305,
+        3987
       ]
     },
     {
@@ -3507902,6 +3509686,23 @@
       ]
     },
     {
+      "appid": 5873190,
+      "name": "Last Drag",
+      "poster": "steam/apps/5873190/216d502f3a351be5aca19fcd2eee4627e4c0b209/library_capsule.jpg?t=1798781225",
+      "tag_ids": [
+        19,
+        5547,
+        4191,
+        3839,
+        4172,
+        3993,
+        3859,
+        9,
+        128,
+        492
+      ]
+    },
+    {
       "appid": 5873210,
       "name": "Element 118: Atomic Factory",
       "poster": "steam/apps/5873210/a6bb70aebf5680e03154e10a1a820c636b451bb2/library_capsule.jpg?t=1797646773",
@@ -3508188,6 +3509989,23 @@
         1254546,
         4136,
         4747
+      ]
+    },
+    {
+      "appid": 5873710,
+      "name": "Wool Please",
+      "poster": "steam/apps/5873710/dd4787cdf0fc1fb9a7ab74a17c73ee0cb387047d/library_capsule.jpg?t=1798840865",
+      "tag_ids": [
+        35079,
+        1654,
+        255534,
+        1644,
+        599,
+        9626,
+        1100687,
+        4747,
+        4191,
+        4726
       ]
     },
     {
@@ -3508494,6 +3510312,23 @@
         6971,
         4166,
         1664
+      ]
+    },
+    {
+      "appid": 5874400,
+      "name": "FogHook",
+      "poster": "steam/apps/5874400/78b0895683242e584a93c191a6bfe383fe6053f5/library_capsule.jpg?t=1798815371",
+      "tag_ids": [
+        3834,
+        3810,
+        1685,
+        3843,
+        15564,
+        6910,
+        1662,
+        19,
+        597,
+        1643
       ]
     },
     {
@@ -3508970,6 +3510805,23 @@
         1697,
         1673,
         1684
+      ]
+    },
+    {
+      "appid": 5876120,
+      "name": "The Night of Chriso's Mum",
+      "poster": "steam/apps/5876120/eaa18dc84101bdb84a6daf433c1065daa27968fb/library_capsule.jpg?t=1798799642",
+      "tag_ids": [
+        19,
+        1645,
+        3814,
+        3843,
+        1659,
+        9,
+        1685,
+        6730,
+        1667,
+        1719
       ]
     },
     {
@@ -3510081,6 +3511933,23 @@
       ]
     },
     {
+      "appid": 5879280,
+      "name": "Whisperdeep",
+      "poster": "steam/apps/5879280/9f9935f217445c5dff106fc0e6707fd7d62d4a81/library_capsule.jpg?t=1798796933",
+      "tag_ids": [
+        42804,
+        3839,
+        1720,
+        4604,
+        5125,
+        4166,
+        1687,
+        21,
+        4057,
+        19
+      ]
+    },
+    {
       "appid": 5879330,
       "name": "Chinatown",
       "poster": "steam/apps/5879330/20203cb999e7db8f8e0a1f6aa57ee2aa722bcf51/library_capsule.jpg?t=1798557894",
@@ -3510793,6 +3512662,23 @@
       ]
     },
     {
+      "appid": 5880830,
+      "name": "SCP-1281: Harbinger",
+      "poster": "steam/apps/5880830/2909362c0e8bc6f1df1ac66c2c4b6b4a01eea3ff/library_capsule.jpg?t=1798857911",
+      "tag_ids": [
+        35079,
+        11014,
+        1664,
+        5502,
+        8369,
+        1755,
+        599,
+        4106,
+        3942,
+        1667
+      ]
+    },
+    {
       "appid": 5880960,
       "name": "The Hollow Bell",
       "poster": "steam/apps/5880960/775660f1f4b0a61c7244c968435280eadd95435e/library_capsule.jpg?t=1798469643",
@@ -3510894,6 +3512780,23 @@
       ]
     },
     {
+      "appid": 5881220,
+      "name": "Orc Rapids",
+      "poster": "steam/apps/5881220/59591dbe6f50339825565d0ac5f47fa9f8429bd9/library_capsule.jpg?t=1798835530",
+      "tag_ids": [
+        701,
+        699,
+        21,
+        597,
+        1773,
+        492,
+        4182,
+        3968,
+        4747,
+        4252
+      ]
+    },
+    {
       "appid": 5881240,
       "name": "Mayday Passengers: No Pilot",
       "poster": "steam/apps/5881240/cd68283f2df2c0cbfa919e499d2993611dc45367/library_capsule.jpg?t=1797974747",
@@ -3510925,6 +3512828,23 @@
         4168,
         17305,
         4364
+      ]
+    },
+    {
+      "appid": 5881280,
+      "name": "Corrupt",
+      "poster": "steam/apps/5881280/53260e8103afb1ad04eafa9257bce5decaaf7164/library_capsule.jpg?t=1798835598",
+      "tag_ids": [
+        19,
+        42804,
+        1646,
+        4191,
+        1697,
+        1684,
+        11095,
+        6730,
+        5125,
+        1685
       ]
     },
     {
@@ -3511030,6 +3512950,23 @@
       ]
     },
     {
+      "appid": 5881470,
+      "name": "Bush League Baseball",
+      "poster": "steam/apps/5881470/ae8f3fc85f7bdb040dfb9cc34bfbb2a2625a5d54/library_capsule.jpg?t=1798833591",
+      "tag_ids": [
+        701,
+        5727,
+        9,
+        1741,
+        3964,
+        4136,
+        14139,
+        3871,
+        4305,
+        4252
+      ]
+    },
+    {
       "appid": 5881490,
       "name": "Secret Word",
       "poster": "steam/apps/5881490/17901967d15176e6353cee047df1e0c681163fba/library_capsule.jpg?t=1798660124",
@@ -3511095,6 +3513032,23 @@
         4975,
         3987,
         6426
+      ]
+    },
+    {
+      "appid": 5881840,
+      "name": "Zoogrounds",
+      "poster": "steam/apps/5881840/bc7a72897832b7fd983572701e109ac6baa2bc65/library_capsule.jpg?t=1798791508",
+      "tag_ids": [
+        599,
+        46348,
+        9,
+        12472,
+        1643,
+        3810,
+        4328,
+        9626,
+        597,
+        4695
       ]
     },
     {
@@ -3511282,6 +3513236,23 @@
         323922,
         4791,
         492
+      ]
+    },
+    {
+      "appid": 5882800,
+      "name": "CAROUSE: Bassline Brawl",
+      "poster": "steam/apps/5882800/32b8022834fa6f9081e2833b77f0bb8e3a4905b3/library_capsule.jpg?t=1798840445",
+      "tag_ids": [
+        9,
+        1666,
+        1681,
+        3964,
+        3959,
+        4182,
+        6869,
+        1759,
+        492,
+        493
       ]
     },
     {
@@ -3512025,6 +3513996,23 @@
       ]
     },
     {
+      "appid": 5884970,
+      "name": "Hollow Under",
+      "poster": "steam/apps/5884970/eb514d2dd690b7973e2b26fbf5b144fb2563464d/library_capsule.jpg?t=1798796956",
+      "tag_ids": [
+        1720,
+        791774,
+        10695,
+        4604,
+        3839,
+        122,
+        4325,
+        32322,
+        3964,
+        21
+      ]
+    },
+    {
       "appid": 5885100,
       "name": "Chrysabliss",
       "poster": "steam/apps/5885100/7c835bd2d01f332ae91264e55745fdd05cee4ca7/library_capsule.jpg?t=1798434734",
@@ -3512195,6 +3514183,23 @@
       ]
     },
     {
+      "appid": 5885830,
+      "name": "TRUCK OFF",
+      "poster": "steam/apps/5885830/4494b519b825a389be7b8ef0c7c162a64b840391/library_capsule.jpg?t=1798779450",
+      "tag_ids": [
+        3959,
+        19,
+        560542,
+        597,
+        42804,
+        1773,
+        3839,
+        4136,
+        4182,
+        4191
+      ]
+    },
+    {
       "appid": 5885840,
       "name": "Chess & Gems: Chess Academy · Reversi · Checkers",
       "poster": "steam/apps/5885840/faf4cc9bd668571ac9278bf2a6c10e84a12d59fb/library_capsule.jpg?t=1798434581",
@@ -3512209,6 +3514214,23 @@
         1741,
         3871,
         4191
+      ]
+    },
+    {
+      "appid": 5885890,
+      "name": "Rip n Loot",
+      "poster": "steam/apps/5885890/41747cebe1df9245f21985c34b93ed31d34e2c66/library_capsule.jpg?t=1798847616",
+      "tag_ids": [
+        615955,
+        560542,
+        122,
+        1084988,
+        1645,
+        1666,
+        9,
+        723991,
+        8093,
+        3964
       ]
     },
     {
@@ -3512387,6 +3514409,23 @@
       ]
     },
     {
+      "appid": 5886270,
+      "name": "TideDock",
+      "poster": "steam/apps/5886270/9a01ea19c4f8a9ae3830687eedce8b83f2e2738b/library_capsule.jpg?t=1798859506",
+      "tag_ids": [
+        15564,
+        597,
+        599,
+        615955,
+        97376,
+        1654,
+        3964,
+        1698,
+        3871,
+        4726
+      ]
+    },
+    {
       "appid": 5886290,
       "name": "Incubus Warlord",
       "poster": "steam/apps/5886290/ec8bc44fbb1b30e94a381fc21c2712d0ca57efd3/library_capsule.jpg?t=1797637441",
@@ -3512418,6 +3514457,40 @@
         4695,
         597,
         1685
+      ]
+    },
+    {
+      "appid": 5886510,
+      "name": "It’s Hard Being a Hamster",
+      "poster": "steam/apps/5886510/d87412f357dc8b8b35e95e1031fa02ef0b8e932d/library_capsule.jpg?t=1798781268",
+      "tag_ids": [
+        5613,
+        21,
+        597,
+        8369,
+        4726,
+        4136,
+        5716,
+        4191,
+        492,
+        9
+      ]
+    },
+    {
+      "appid": 5886540,
+      "name": "Pixel Pet:TAP TOGETHER",
+      "poster": "steam/apps/5886540/3b331e744090641e626e79910369e34c9e1c7ce4/library_capsule.jpg?t=1798859481",
+      "tag_ids": [
+        1320952,
+        615955,
+        597,
+        599,
+        4726,
+        3964,
+        1674,
+        4747,
+        916648,
+        97376
       ]
     },
     {
@@ -3512540,6 +3514613,23 @@
       ]
     },
     {
+      "appid": 5886690,
+      "name": "Japan Vending Machine Empire",
+      "poster": "steam/apps/5886690/ae1e109a71e6d38610b926f9610e91d408e1294d/library_capsule.jpg?t=1798857697",
+      "tag_ids": [
+        615955,
+        12472,
+        560542,
+        97376,
+        597,
+        3964,
+        599,
+        1654,
+        91114,
+        255534
+      ]
+    },
+    {
       "appid": 5886740,
       "name": "Lowbell",
       "poster": "steam/apps/5886740/265347e7828a914ec04d8808bf0b1f1c0faff444/library_capsule.jpg?t=1798374323",
@@ -3512654,6 +3514744,23 @@
         35079,
         4252,
         1773,
+        4191,
+        1697
+      ]
+    },
+    {
+      "appid": 5887220,
+      "name": "Mukbang Simulator",
+      "poster": "steam/apps/5887220/876ccc0877bce6f6a1e1719e5a6324caa994ca5d/library_capsule.jpg?t=1798831224",
+      "tag_ids": [
+        35079,
+        560542,
+        12472,
+        7926,
+        597,
+        599,
+        10235,
+        4747,
         4191,
         1697
       ]
@@ -3512959,6 +3515066,23 @@
       ]
     },
     {
+      "appid": 5887840,
+      "name": "Unbox Mart Simulator",
+      "poster": "steam/apps/5887840/44f0f2cb16e0647d11bb66610b3ceed682505466/library_capsule.jpg?t=1798802199",
+      "tag_ids": [
+        35079,
+        91114,
+        560542,
+        4695,
+        255534,
+        597,
+        4845,
+        599,
+        4202,
+        10235
+      ]
+    },
+    {
       "appid": 5887900,
       "name": "奶蛙陪伴时光",
       "poster": "steam/apps/5887900/efd7d1e35abee7f00ee5fb87c376db78dc56dbca/library_capsule.jpg?t=1798076427",
@@ -3513122,6 +3515246,23 @@
         4637,
         4975,
         5851
+      ]
+    },
+    {
+      "appid": 5888600,
+      "name": "Fever Planet: Into the Core",
+      "poster": "steam/apps/5888600/fdfdd7d259996e9247bf61892e8201192346f6c3/library_capsule.jpg?t=1798805166",
+      "tag_ids": [
+        5981,
+        560542,
+        255534,
+        7332,
+        3834,
+        4106,
+        1685,
+        21006,
+        1643,
+        3814
       ]
     },
     {
@@ -3513292,6 +3515433,23 @@
         113,
         1775,
         6730
+      ]
+    },
+    {
+      "appid": 5888850,
+      "name": "RAM Forces",
+      "poster": "steam/apps/5888850/1dd018d7035f500c4d96d640d0053a7ecc01b840/library_capsule.jpg?t=1798830257",
+      "tag_ids": [
+        4758,
+        19,
+        4637,
+        1773,
+        3841,
+        4004,
+        1774,
+        4255,
+        4252,
+        6691
       ]
     },
     {
@@ -3513516,6 +3515674,23 @@
       ]
     },
     {
+      "appid": 5889570,
+      "name": "Nightmop",
+      "poster": "steam/apps/5889570/9d65083dfa0fdc94dbbc7a7924b397a2bd0fb277/library_capsule.jpg?t=1798800140",
+      "tag_ids": [
+        97376,
+        23491,
+        599,
+        3839,
+        1710,
+        597,
+        1654,
+        4166,
+        4136,
+        4726
+      ]
+    },
+    {
       "appid": 5889580,
       "name": "Thread & Thistle",
       "poster": "steam/apps/5889580/eeb894d72256ef830fec66fce76db7ebf7ff6270/library_capsule.jpg?t=1798392468",
@@ -3513530,6 +3515705,23 @@
         1698,
         1702,
         4726
+      ]
+    },
+    {
+      "appid": 5889590,
+      "name": "One Coat",
+      "poster": "steam/apps/5889590/044c8d9bb2efa8028deb4f313d69c7bd4bbce377/library_capsule.jpg?t=1798806059",
+      "tag_ids": [
+        97376,
+        597,
+        599,
+        1654,
+        560542,
+        3839,
+        4305,
+        3834,
+        552282,
+        5350
       ]
     },
     {
@@ -3513703,6 +3515895,23 @@
       ]
     },
     {
+      "appid": 5890250,
+      "name": "Quack Attack",
+      "poster": "steam/apps/5890250/9f265ba9d156cf96f34986eafecb7ab65f1a31c0/library_capsule.jpg?t=1798797059",
+      "tag_ids": [
+        3859,
+        3843,
+        97376,
+        4520,
+        21,
+        1719,
+        1685,
+        1702,
+        3993,
+        4305
+      ]
+    },
+    {
       "appid": 5890290,
       "name": "Remake: Restoration Simulator",
       "poster": "steam/apps/5890290/3be48e70296b7aa5d8b2694588982b34b28b02f7/library_capsule.jpg?t=1798106283",
@@ -3513734,6 +3515943,23 @@
         87,
         7208,
         3871
+      ]
+    },
+    {
+      "appid": 5890370,
+      "name": "Cast Off!",
+      "poster": "steam/apps/5890370/986e0f7c6da5b07dc00f2cbc8b24cbb8212caa46/library_capsule.jpg?t=1798801217",
+      "tag_ids": [
+        599,
+        13577,
+        21,
+        3843,
+        3834,
+        1695,
+        3841,
+        1654,
+        4508,
+        3968
       ]
     },
     {
@@ -3514378,6 +3516604,23 @@
         3871,
         4094,
         1654
+      ]
+    },
+    {
+      "appid": 5892270,
+      "name": "One Signature Left",
+      "poster": "steam/apps/5892270/9842ef7850955f55f5350fc3396ae27f990820c0/library_capsule.jpg?t=1798798666",
+      "tag_ids": [
+        19,
+        597,
+        4106,
+        1773,
+        4191,
+        4305,
+        4195,
+        4791,
+        1651,
+        1719
       ]
     },
     {
@@ -3515285,6 +3517528,23 @@
       ]
     },
     {
+      "appid": 5895960,
+      "name": "A Million Dishes",
+      "poster": "steam/apps/5895960/df680d9b27b0e4be2854888c47621fa23584d998/library_capsule.jpg?t=1798819484",
+      "tag_ids": [
+        599,
+        597,
+        560542,
+        23491,
+        3968,
+        255534,
+        492,
+        35079,
+        8945,
+        1685
+      ]
+    },
+    {
       "appid": 5896000,
       "name": "ASCII Uprising: Virus Purge",
       "poster": "steam/apps/5896000/a205259015a56844fbdd6985be31fdef52a97524/library_capsule.jpg?t=1798297931",
@@ -3515506,6 +3517766,23 @@
       ]
     },
     {
+      "appid": 5896680,
+      "name": "Landing Probe: Journey to Sol",
+      "poster": "steam/apps/5896680/75434d49fe170c114070dc7930bd73af4ba80030/library_capsule.jpg?t=1798822948",
+      "tag_ids": [
+        599,
+        1100687,
+        16598,
+        3834,
+        3877,
+        3871,
+        3964,
+        4252,
+        4166,
+        4291
+      ]
+    },
+    {
       "appid": 5896720,
       "name": "REC0IL: Zero Traction",
       "poster": "steam/apps/5896720/f7f2518af37884f8fb7241e5d7ee8124bb6dd8ab/library_capsule.jpg?t=1798175487",
@@ -3515588,6 +3517865,35 @@
         4191,
         4252,
         1755
+      ]
+    },
+    {
+      "appid": 5897110,
+      "name": "Naked Vocal Training",
+      "poster": "steam/apps/5897110/317a697afde14afc3138ee8d56a2d051361535f7/library_capsule.jpg?t=1798862467",
+      "tag_ids": [
+        87,
+        1027,
+        1036,
+        1621,
+        8013
+      ]
+    },
+    {
+      "appid": 5897170,
+      "name": "Escape from Midnight County",
+      "poster": "steam/apps/5897170/c0f79fe71c0c87f87c1592931e9a2a750e84f858/library_capsule.jpg?t=1798851588",
+      "tag_ids": [
+        1721,
+        4342,
+        5125,
+        3978,
+        1667,
+        4166,
+        8945,
+        10808,
+        1695,
+        3834
       ]
     },
     {
@@ -3515930,6 +3518236,23 @@
       ]
     },
     {
+      "appid": 5898440,
+      "name": "Justicar",
+      "poster": "steam/apps/5898440/45d28c86f4c508d5349cd4745c5555cb43e1dada/library_capsule.jpg?t=1798810533",
+      "tag_ids": [
+        122,
+        9,
+        599,
+        4364,
+        10235,
+        3834,
+        26921,
+        4191,
+        3839,
+        19995
+      ]
+    },
+    {
       "appid": 5898500,
       "name": "Game Night Table",
       "poster": "steam/apps/5898500/646015a075bf77818784ca7f720a59478e9fe26f/library_capsule.jpg?t=1798621505",
@@ -3516028,6 +3518351,23 @@
         4295,
         1710,
         4191
+      ]
+    },
+    {
+      "appid": 5899120,
+      "name": "Offline Since 2007",
+      "poster": "steam/apps/5899120/7c38f04ae71e7be0bdd5f2e5096037568ed2f020/library_capsule.jpg?t=1798793467",
+      "tag_ids": [
+        599,
+        14720,
+        3916,
+        4236,
+        4845,
+        4747,
+        1654,
+        1754,
+        5652,
+        615955
       ]
     },
     {
@@ -3516485,6 +3518825,23 @@
       ]
     },
     {
+      "appid": 5901100,
+      "name": "Dear Crew",
+      "poster": "steam/apps/5901100/432a77110435fd5b5e6376cf56c49bf4dfad6614/library_capsule.jpg?t=1798786645",
+      "tag_ids": [
+        21,
+        599,
+        3968,
+        122,
+        4136,
+        15045,
+        1719,
+        3859,
+        3843,
+        4106
+      ]
+    },
+    {
       "appid": 5901160,
       "name": "Keychain Sorting Simulator",
       "poster": "steam/apps/5901160/e6a75baf7cd17af6367c185b33cb8f5b8dcb84ef/library_capsule.jpg?t=1798731596",
@@ -3516752,6 +3519109,23 @@
       ]
     },
     {
+      "appid": 5902150,
+      "name": "YOU GOT BAITED",
+      "poster": "steam/apps/5902150/0e96cf2b1d48e3ba8307fe8bbfa47ff221e65d63/library_capsule.jpg?t=1798859560",
+      "tag_ids": [
+        615955,
+        15564,
+        9157,
+        597,
+        916648,
+        599,
+        1654,
+        4726,
+        4182,
+        3871
+      ]
+    },
+    {
       "appid": 5902170,
       "name": "The Archive of the Arcana",
       "poster": "steam/apps/5902170/d9baec4b46bb4433b14d59433b50d51be526c00e/library_capsule.jpg?t=1798607846",
@@ -3516902,6 +3519276,23 @@
         4182,
         8945,
         1643
+      ]
+    },
+    {
+      "appid": 5902650,
+      "name": "Isle of Still Winds",
+      "poster": "steam/apps/5902650/d4c176c8b02e08c429bb837a397e2a95922a275e/library_capsule.jpg?t=1798826311",
+      "tag_ids": [
+        599,
+        10235,
+        87918,
+        5900,
+        9204,
+        30358,
+        97376,
+        4166,
+        3839,
+        5395
       ]
     },
     {
@@ -3517310,6 +3519701,23 @@
         492,
         1654,
         4182
+      ]
+    },
+    {
+      "appid": 5904040,
+      "name": "Whisker Brigade",
+      "poster": "steam/apps/5904040/8aba2c2c09ad3b7546ad94b23aa051230622b328/library_capsule.jpg?t=1798857649",
+      "tag_ids": [
+        122,
+        9,
+        597,
+        4236,
+        21,
+        615955,
+        3843,
+        6276,
+        560542,
+        6730
       ]
     },
     {
@@ -3517904,6 +3520312,23 @@
       ]
     },
     {
+      "appid": 5906110,
+      "name": "The Cozy Cauldron: Potion Shop Simulator",
+      "poster": "steam/apps/5906110/42be8256dda84a62a42e2bf218cecdf2eccd1788/library_capsule.jpg?t=1798845436",
+      "tag_ids": [
+        597,
+        599,
+        1220528,
+        35079,
+        10235,
+        3834,
+        91114,
+        4191,
+        4305,
+        4726
+      ]
+    },
+    {
       "appid": 5906140,
       "name": "Slack Pond",
       "poster": "steam/apps/5906140/3dd41e1d247193fcaa97d940c9776f212f6622bd/library_capsule.jpg?t=1798766381",
@@ -3517968,6 +3520393,57 @@
         22602,
         3987,
         4106
+      ]
+    },
+    {
+      "appid": 5906260,
+      "name": "Kanji Drop",
+      "poster": "steam/apps/5906260/854006f9b7fce3836f209e70a4ccde733d4191bb/library_capsule.jpg?t=1798829970",
+      "tag_ids": [
+        597,
+        1036,
+        1664,
+        37376,
+        21635,
+        1674,
+        3871,
+        4305,
+        4726,
+        10816
+      ]
+    },
+    {
+      "appid": 5906270,
+      "name": "Chinese Drop",
+      "poster": "steam/apps/5906270/9f93ee7cc352188794c5ff95a2d15e8a0bdd5f00/library_capsule.jpg?t=1798861139",
+      "tag_ids": [
+        597,
+        1036,
+        1664,
+        37376,
+        21635,
+        1674,
+        3871,
+        4305,
+        4726,
+        10816
+      ]
+    },
+    {
+      "appid": 5906280,
+      "name": "Korean Krunch",
+      "poster": "steam/apps/5906280/e0bf4fed4dab23f5c38d931de5217cf47e912efc/library_capsule.jpg?t=1798830030",
+      "tag_ids": [
+        597,
+        1036,
+        1664,
+        21635,
+        1674,
+        3871,
+        4305,
+        4726,
+        5350,
+        6129
       ]
     },
     {
@@ -3518039,6 +3520515,23 @@
       ]
     },
     {
+      "appid": 5906490,
+      "name": "Sea of Banners",
+      "poster": "steam/apps/5906490/94328a7d0f44221024a76c90aeec7f8aa676c4fc/library_capsule.jpg?t=1798815282",
+      "tag_ids": [
+        9,
+        4364,
+        1676,
+        3813,
+        4191,
+        4305,
+        4252,
+        4791,
+        6910,
+        4172
+      ]
+    },
+    {
       "appid": 5906500,
       "name": "Welcome to Lanternfrost Inn",
       "poster": "steam/apps/5906500/46ef8af35ccdad0595836a6d234d4efb2df0dc48/library_capsule.jpg?t=1798801309",
@@ -3518065,6 +3520558,23 @@
         1100687,
         4191,
         4182
+      ]
+    },
+    {
+      "appid": 5906650,
+      "name": "Planetophagy",
+      "poster": "steam/apps/5906650/5bf809238af67b99b193a9e8f203da10f85a69fd/library_capsule.jpg?t=1798827121",
+      "tag_ids": [
+        597,
+        599,
+        9,
+        16598,
+        615955,
+        560542,
+        4191,
+        1732,
+        1673,
+        4166
       ]
     },
     {
@@ -3518099,6 +3520609,23 @@
         1773,
         492,
         3871
+      ]
+    },
+    {
+      "appid": 5906770,
+      "name": "Ice Crashers",
+      "poster": "steam/apps/5906770/1e0d9efa8c29b86b7e76ad62b1c64996186ab57b/library_capsule.jpg?t=1798853456",
+      "tag_ids": [
+        701,
+        324176,
+        1773,
+        3841,
+        4508,
+        19,
+        5711,
+        3964,
+        597,
+        7178
       ]
     },
     {
@@ -3518235,6 +3520762,23 @@
         15045,
         30358,
         4305
+      ]
+    },
+    {
+      "appid": 5907190,
+      "name": "Terminus 6",
+      "poster": "steam/apps/5907190/dbf48580cf1a881ae30c72a77d24374c76937815/library_capsule.jpg?t=1798817604",
+      "tag_ids": [
+        21,
+        599,
+        11014,
+        4486,
+        4191,
+        3839,
+        4175,
+        4166,
+        4342,
+        1667
       ]
     },
     {
@@ -3518476,6 +3521020,23 @@
       ]
     },
     {
+      "appid": 5907840,
+      "name": "Naraku: Labyrinth of the Abyss",
+      "poster": "steam/apps/5907840/a7f1b2f7b240478393d570047f392edd9086e182/library_capsule.jpg?t=1798804239",
+      "tag_ids": [
+        1720,
+        122,
+        10695,
+        3839,
+        7569,
+        1084988,
+        4604,
+        4747,
+        4155,
+        11095
+      ]
+    },
+    {
       "appid": 5907850,
       "name": "Voxelon",
       "poster": "steam/apps/5907850/1b6334b5c8e096e0740706eea2319bf9e3b2dbbd/library_capsule.jpg?t=1798387978",
@@ -3518612,6 +3521173,23 @@
       ]
     },
     {
+      "appid": 5908230,
+      "name": "Fabled Hand",
+      "poster": "steam/apps/5908230/1ba678c7604406e9497cef5b350f5d01e4268750/library_capsule.jpg?t=1798838809",
+      "tag_ids": [
+        9,
+        32322,
+        1773,
+        597,
+        1716,
+        1084988,
+        3871,
+        1741,
+        3964,
+        791774
+      ]
+    },
+    {
       "appid": 5908270,
       "name": "One More Hop",
       "poster": "steam/apps/5908270/f17adb46e4ebb47fe1950abf87cb46eca1430eb8/library_capsule.jpg?t=1798646391",
@@ -3518694,6 +3521272,38 @@
         4191,
         3839,
         4342
+      ]
+    },
+    {
+      "appid": 5908820,
+      "name": "Roguesweeper 2000: Minesweeper Roguelike",
+      "poster": "steam/apps/5908820/6cdb433f9891e043cba5e1d52d27cc0be1f346ae/library_capsule.jpg?t=1798837335",
+      "tag_ids": [
+        1664,
+        1716,
+        6129,
+        9,
+        4004,
+        597,
+        4711,
+        1662,
+        3964,
+        6691
+      ]
+    },
+    {
+      "appid": 5908830,
+      "name": "Too Many Rabbits!",
+      "poster": "steam/apps/5908830/5bc8af748d2ecefe3b35e9234ea56a3dc20747e2/library_capsule.jpg?t=1798788428",
+      "tag_ids": [
+        9,
+        1664,
+        3871,
+        4195,
+        4791,
+        4136,
+        4182,
+        492
       ]
     },
     {
@@ -3519001,6 +3521611,23 @@
       ]
     },
     {
+      "appid": 5910700,
+      "name": "TSEH",
+      "poster": "steam/apps/5910700/d72f19a00908b96c944c309a3417c5a7b522ef25/library_capsule.jpg?t=1798781477",
+      "tag_ids": [
+        19,
+        1774,
+        5395,
+        5547,
+        1023537,
+        3834,
+        1663,
+        3871,
+        4191,
+        3839
+      ]
+    },
+    {
       "appid": 5910710,
       "name": "Skim the Wild",
       "poster": "steam/apps/5910710/ed944e78b12133b47e720d269102a22c6b1c2ce5/library_capsule.jpg?t=1798768761",
@@ -3519152,6 +3521779,23 @@
       ]
     },
     {
+      "appid": 5911150,
+      "name": "ThreeKingdom TD",
+      "poster": "steam/apps/5911150/8b9c3116978c6d597c22b7aa0a13a3aa1acf94a7/library_capsule.jpg?t=1798810496",
+      "tag_ids": [
+        9,
+        1645,
+        597,
+        19,
+        3871,
+        4791,
+        3987,
+        1646,
+        4598,
+        4252
+      ]
+    },
+    {
       "appid": 5911190,
       "name": "The Sword: Tower of the Hungry Blade",
       "poster": "steam/apps/5911190/dba88553ea2ec9c11fde233dcbca848cdd953bfc/library_capsule.jpg?t=1798679301",
@@ -3519197,6 +3521841,22 @@
         615955,
         3964,
         4182
+      ]
+    },
+    {
+      "appid": 5911590,
+      "name": "Sort & Sweet: Tidy Up the Girls’ Rooms!",
+      "poster": "steam/apps/5911590/ffa398fff928cef89f7cf83fe85cf0a317590748/library_capsule.jpg?t=1798794400",
+      "tag_ids": [
+        599,
+        1239876,
+        597,
+        492,
+        3839,
+        97376,
+        1654,
+        4182,
+        4191
       ]
     },
     {
@@ -3519336,6 +3521996,23 @@
       ]
     },
     {
+      "appid": 5911940,
+      "name": "Just One More Box",
+      "poster": "steam/apps/5911940/6d6d3bdcd307360666abfef32744b89cf327b0b4/library_capsule.jpg?t=1798815931",
+      "tag_ids": [
+        560542,
+        255534,
+        35079,
+        1643,
+        599,
+        8945,
+        597,
+        3839,
+        1654,
+        7332
+      ]
+    },
+    {
       "appid": 5911980,
       "name": "Kablooey",
       "poster": "steam/apps/5911980/b172cec822726781c76d20cf167c4241e2ada596/library_capsule.jpg?t=1798469568",
@@ -3519384,6 +3522061,23 @@
         4747,
         3871,
         4821
+      ]
+    },
+    {
+      "appid": 5912320,
+      "name": "ドパミンダンジョン",
+      "poster": "steam/apps/5912320/33710931134757bdfae6b52564e5b605451e26f2/library_capsule.jpg?t=1798818261",
+      "tag_ids": [
+        122,
+        198631,
+        1716,
+        3871,
+        4726,
+        4085,
+        4305,
+        3964,
+        1719,
+        1684
       ]
     },
     {
@@ -3519574,6 +3522268,23 @@
       ]
     },
     {
+      "appid": 5913010,
+      "name": "LIA: Forge Line",
+      "poster": "steam/apps/5913010/88901158ba53bc261571bf386019fd585495b302/library_capsule.jpg?t=1798811806",
+      "tag_ids": [
+        255534,
+        35079,
+        91114,
+        560542,
+        4328,
+        1643,
+        1702,
+        4695,
+        12472,
+        7332
+      ]
+    },
+    {
       "appid": 5913020,
       "name": "Fussy Little Nuts",
       "poster": "steam/apps/5913020/89b0058726a1941b2578f2ce8c17c619ce68b891/library_capsule.jpg?t=1798708432",
@@ -3519754,6 +3522465,36 @@
       ]
     },
     {
+      "appid": 5913740,
+      "name": "One Wall: NYC Handball",
+      "poster": "steam/apps/5913740/751b15d77ecf17c127ec0ee7147cee37cc0a78e9/library_capsule.jpg?t=1798783826",
+      "tag_ids": [
+        701,
+        492,
+        1773,
+        597,
+        4182,
+        1734,
+        4747,
+        7481,
+        4191,
+        1697
+      ]
+    },
+    {
+      "appid": 5913750,
+      "name": "ToneParse",
+      "poster": "steam/apps/5913750/ec666ef5486c3cc2889f6e9744b84d509020c560/library_capsule.jpg?t=1798786824",
+      "tag_ids": [
+        8013,
+        87,
+        1036,
+        1027,
+        4182,
+        113
+      ]
+    },
+    {
       "appid": 5913780,
       "name": "用情过重♡恋爱审判：我对你（们）绝无二心！",
       "poster": "steam/apps/5913780/065b876e1e8b3336887092b39c1c4304daefe903/library_capsule.jpg?t=1798775469",
@@ -3519907,6 +3522648,23 @@
       ]
     },
     {
+      "appid": 5914320,
+      "name": "Trauma Adventure",
+      "poster": "steam/apps/5914320/79249159a54fd44b946646a2e67580289e69fabd/library_capsule.jpg?t=1798862609",
+      "tag_ids": [
+        1721,
+        3978,
+        3839,
+        1667,
+        4166,
+        19,
+        21,
+        1710,
+        4004,
+        3834
+      ]
+    },
+    {
       "appid": 5914380,
       "name": "No Red Cards",
       "poster": "steam/apps/5914380/73eff9772451fc4f579bd3f626d1a19a88002a99/library_capsule.jpg?t=1798698708",
@@ -3519921,6 +3522679,23 @@
         1254546,
         1685,
         1775
+      ]
+    },
+    {
+      "appid": 5914600,
+      "name": "Poop Strike",
+      "poster": "steam/apps/5914600/a151d078b2b81a0c30a656d3721289ee35eb5f27/library_capsule.jpg?t=1798848198",
+      "tag_ids": [
+        3859,
+        1775,
+        1774,
+        19,
+        4136,
+        597,
+        7178,
+        5711,
+        1663,
+        1719
       ]
     },
     {
@@ -3520021,6 +3522796,23 @@
       ]
     },
     {
+      "appid": 5915430,
+      "name": "Raise the Legions",
+      "poster": "steam/apps/5915430/ff54b62b9d8265cc78fed43462750d9cd57dac38/library_capsule.jpg?t=1798787488",
+      "tag_ids": [
+        9,
+        1084988,
+        3959,
+        1708,
+        3964,
+        6730,
+        3871,
+        1684,
+        492,
+        3993
+      ]
+    },
+    {
       "appid": 5915470,
       "name": "Arcana Obscura",
       "poster": "steam/apps/5915470/8b93926bef3dc4955aa63615f66a40e97887ec17/library_capsule.jpg?t=1798690746",
@@ -3520052,6 +3522844,23 @@
         4726,
         1100687,
         35079
+      ]
+    },
+    {
+      "appid": 5915560,
+      "name": "Puff",
+      "poster": "steam/apps/5915560/df666c7d3310ef9bcdf54b26bbc321b0f6288424/library_capsule.jpg?t=1798803335",
+      "tag_ids": [
+        597,
+        599,
+        560542,
+        3839,
+        4191,
+        1654,
+        4166,
+        30358,
+        97376,
+        4252
       ]
     },
     {
@@ -3520238,6 +3523047,23 @@
       ]
     },
     {
+      "appid": 5916220,
+      "name": "One Minute Farm",
+      "poster": "steam/apps/5916220/4689f168cfaf83a9360f3b2864988422ae62d438/library_capsule.jpg?t=1798857181",
+      "tag_ids": [
+        87918,
+        599,
+        12472,
+        16689,
+        8945,
+        4520,
+        3871,
+        3964,
+        4791,
+        1702
+      ]
+    },
+    {
       "appid": 5916230,
       "name": "Weather Command 2038",
       "poster": "steam/apps/5916230/b30d7de0cc68b148934a61e28cccd1144b3dc0af/library_capsule.jpg?t=1798348455",
@@ -3520269,6 +3523095,40 @@
         1775,
         745697,
         5186
+      ]
+    },
+    {
+      "appid": 5916420,
+      "name": "One Dwarf, One Mountain",
+      "poster": "steam/apps/5916420/d867329b00a6dddcf0678991425d9174d1c0c135/library_capsule.jpg?t=1798854632",
+      "tag_ids": [
+        599,
+        560542,
+        5981,
+        5363,
+        35079,
+        3968,
+        255534,
+        4535,
+        3839,
+        1654
+      ]
+    },
+    {
+      "appid": 5916430,
+      "name": "Tank-Driven Development",
+      "poster": "steam/apps/5916430/d2a52acf32d8bd72d23389c947bb50c4fc92c2ea/library_capsule.jpg?t=1798847501",
+      "tag_ids": [
+        1320952,
+        916648,
+        599,
+        615955,
+        97376,
+        597,
+        3964,
+        1654,
+        889937,
+        9157
       ]
     },
     {
@@ -3520306,6 +3523166,40 @@
       ]
     },
     {
+      "appid": 5916580,
+      "name": "The Softrooms",
+      "poster": "steam/apps/5916580/b3882fd4e4dce58e6deb51126dbf5a5442301074/library_capsule.jpg?t=1798795525",
+      "tag_ids": [
+        19,
+        1721,
+        21,
+        1667,
+        4166,
+        3839,
+        1742,
+        492,
+        4342,
+        3834
+      ]
+    },
+    {
+      "appid": 5916750,
+      "name": "All-In Army",
+      "poster": "steam/apps/5916750/2a03493103f534f44073e3174dd111b83e005b83/library_capsule.jpg?t=1798841591",
+      "tag_ids": [
+        6835,
+        9,
+        3959,
+        597,
+        1084988,
+        1759,
+        1716,
+        4726,
+        4046,
+        5125
+      ]
+    },
+    {
       "appid": 5916790,
       "name": "Rental Hell",
       "poster": "steam/apps/5916790/b29396c41c1bf2ce299084f5bc062cbf5800b0d7/library_capsule.jpg?t=1798813869",
@@ -3520320,6 +3523214,23 @@
         3839,
         1667,
         1721
+      ]
+    },
+    {
+      "appid": 5916830,
+      "name": "The Last Truck",
+      "poster": "steam/apps/5916830/43787ae8c6ddb4a1951361b0d6f7068f826031b3/library_capsule.jpg?t=1798856576",
+      "tag_ids": [
+        1662,
+        3843,
+        3835,
+        7332,
+        1644,
+        1100689,
+        1685,
+        1702,
+        5851,
+        11104
       ]
     },
     {
@@ -3520408,6 +3523319,40 @@
       ]
     },
     {
+      "appid": 5917490,
+      "name": "XENO INFECTION",
+      "poster": "steam/apps/5917490/dc75c1aa8fda51528805a414f22203fc5b5ca360/library_capsule.jpg?t=1798838191",
+      "tag_ids": [
+        1676,
+        3813,
+        1673,
+        3942,
+        9,
+        4791,
+        3964,
+        1708,
+        5363,
+        8945
+      ]
+    },
+    {
+      "appid": 5917740,
+      "name": "Dungeon of a Thousand Treasures",
+      "poster": "steam/apps/5917740/4b33374dc538899e33a74f9a62a8afb850b08864/library_capsule.jpg?t=1798789258",
+      "tag_ids": [
+        122,
+        1646,
+        1084988,
+        615955,
+        560542,
+        3871,
+        21006,
+        4604,
+        1684,
+        492
+      ]
+    },
+    {
       "appid": 5918030,
       "name": "Penguin's Little Island",
       "poster": "steam/apps/5918030/1947e577e39a7c5e7a8df83b69e38cb393e17979/library_capsule.jpg?t=1798302974",
@@ -3520493,6 +3523438,38 @@
       ]
     },
     {
+      "appid": 5918170,
+      "name": "Shrine Maiden’s Fate: Complete Edition",
+      "poster": "steam/apps/5918170/d492b77d24c28f844f914fbe804b2af19d89faa3/library_capsule.jpg?t=1798836521",
+      "tag_ids": [
+        599,
+        21,
+        9551,
+        4486,
+        4085,
+        1684,
+        6971,
+        4182,
+        4947,
+        31579
+      ]
+    },
+    {
+      "appid": 5918240,
+      "name": "Buckshot Saloon",
+      "poster": "steam/apps/5918240/44964e18ecb35cdb040e51a10f63146df914e1fd/library_capsule.jpg?t=1798859080",
+      "tag_ids": [
+        597,
+        1774,
+        1663,
+        4305,
+        4136,
+        1775,
+        4182,
+        3859
+      ]
+    },
+    {
       "appid": 5918370,
       "name": "Spore Cellar",
       "poster": "steam/apps/5918370/685ad84bba76cec03eafe6888a1c1f1a5e931925/library_capsule.jpg?t=1798812664",
@@ -3520507,6 +3523484,23 @@
         597,
         599,
         492
+      ]
+    },
+    {
+      "appid": 5918390,
+      "name": "Farthest Colony",
+      "poster": "steam/apps/5918390/7ce317c3fb0601898c0f0f2578cc4f11bc2a0142/library_capsule.jpg?t=1798805650",
+      "tag_ids": [
+        599,
+        9,
+        220585,
+        7332,
+        1662,
+        3942,
+        1673,
+        3810,
+        12472,
+        1695
       ]
     },
     {
@@ -3520544,6 +3523538,23 @@
       ]
     },
     {
+      "appid": 5918480,
+      "name": "The Extractionist",
+      "poster": "steam/apps/5918480/2aa72180e195510548687f96b1201a7dda88c44d/library_capsule.jpg?t=1798805589",
+      "tag_ids": [
+        560542,
+        5981,
+        3834,
+        3810,
+        597,
+        599,
+        255534,
+        21,
+        5752,
+        7332
+      ]
+    },
+    {
       "appid": 5918540,
       "name": "Traction and Tread Design",
       "poster": "steam/apps/5918540/fb4205515a4548a1b7be7e88580353542fe0af72/library_capsule.jpg?t=1798742978",
@@ -3520557,6 +3523568,23 @@
         10383,
         3968,
         5673
+      ]
+    },
+    {
+      "appid": 5918680,
+      "name": "The AI Swears It's Fixed This Time",
+      "poster": "steam/apps/5918680/1d831ca4d0e42404825dee6e30a093fae7b1fba6/library_capsule.jpg?t=1798852397",
+      "tag_ids": [
+        597,
+        3871,
+        1664,
+        13906,
+        7926,
+        4136,
+        492,
+        3964,
+        5537,
+        599
       ]
     },
     {
@@ -3520574,6 +3523602,23 @@
         14139,
         8945,
         3834
+      ]
+    },
+    {
+      "appid": 5919120,
+      "name": "RaceD",
+      "poster": "steam/apps/5919120/e9018a122190a1d72af68b6f1a15b34c1e8e1251/library_capsule.jpg?t=1798847708",
+      "tag_ids": [
+        699,
+        12472,
+        1773,
+        3871,
+        122,
+        128,
+        4791,
+        1644,
+        4004,
+        1775
       ]
     },
     {
@@ -3520611,6 +3523656,23 @@
       ]
     },
     {
+      "appid": 5919250,
+      "name": "FARMLORD",
+      "poster": "steam/apps/5919250/3e3392a68956b23a61af9bb267d909b7291a3a92/library_capsule.jpg?t=1798792539",
+      "tag_ids": [
+        87918,
+        255534,
+        7332,
+        21,
+        1100689,
+        3810,
+        599,
+        3834,
+        1702,
+        1662
+      ]
+    },
+    {
       "appid": 5919290,
       "name": "Cozy Desk Spider",
       "poster": "steam/apps/5919290/0868af30fb45854a514915927151b8728c8b941f/library_capsule.jpg?t=1798735535",
@@ -3520625,6 +3523687,23 @@
         492,
         1654,
         9626
+      ]
+    },
+    {
+      "appid": 5919320,
+      "name": "Rigstead",
+      "poster": "steam/apps/5919320/0700cbc5907aa755aa678f28ea96fbb75f6c3c3f/library_capsule.jpg?t=1798787974",
+      "tag_ids": [
+        7332,
+        1662,
+        255534,
+        8945,
+        3835,
+        1702,
+        3834,
+        4637,
+        3964,
+        492
       ]
     },
     {
@@ -3520696,6 +3523775,23 @@
       ]
     },
     {
+      "appid": 5919740,
+      "name": "Smoke 1 Million Cigarettes",
+      "poster": "steam/apps/5919740/e3af9e1c89235fc9721080fd33dbb32a9947a6b8/library_capsule.jpg?t=1798848896",
+      "tag_ids": [
+        597,
+        599,
+        3810,
+        615955,
+        560542,
+        4191,
+        3839,
+        4175,
+        9626,
+        255534
+      ]
+    },
+    {
       "appid": 5919950,
       "name": "Chief Snuff",
       "poster": "steam/apps/5919950/a4ce9e4aa909a51dd4a109d86c262dfcc492c18f/library_capsule.jpg?t=1798123941",
@@ -3520710,6 +3523806,23 @@
         4004,
         4342,
         5923
+      ]
+    },
+    {
+      "appid": 5919960,
+      "name": "Ministers & Warlords: The Tang-Song Transition    ",
+      "poster": "steam/apps/5919960/c6d10145573c54ef3fbc1cf88941faaa031fdc35/library_capsule.jpg?t=1798797606",
+      "tag_ids": [
+        122,
+        4364,
+        599,
+        9,
+        26921,
+        3987,
+        17305,
+        6426,
+        4168,
+        1678
       ]
     },
     {
@@ -3520781,6 +3523894,40 @@
       ]
     },
     {
+      "appid": 5920130,
+      "name": "Finding Julia",
+      "poster": "steam/apps/5920130/a061a0d6b4f4523047c49c28bec6cc6b125c3a2a/library_capsule.jpg?t=1798844417",
+      "tag_ids": [
+        1663,
+        1667,
+        3978,
+        4004,
+        4166,
+        19,
+        3839,
+        1774,
+        10808,
+        3834
+      ]
+    },
+    {
+      "appid": 5920320,
+      "name": "BLACK MERIDIAN: HOSTAGE ZERO",
+      "poster": "steam/apps/5920320/f7d58ed671065d7fc8472074b40e64474927083c/library_capsule.jpg?t=1798858756",
+      "tag_ids": [
+        1663,
+        3814,
+        19,
+        6730,
+        1774,
+        4191,
+        3839,
+        1697,
+        5765,
+        4168
+      ]
+    },
+    {
       "appid": 5920360,
       "name": "Tile TD",
       "poster": "steam/apps/5920360/a185645597bb9a40db19ade3290f63cb9d29cf73/library_capsule.jpg?t=1798198464",
@@ -3520795,6 +3523942,23 @@
         3871,
         5350,
         4182
+      ]
+    },
+    {
+      "appid": 5920420,
+      "name": "Cube: Chambers of Fate",
+      "poster": "steam/apps/5920420/9e8f454200be3770ee0a4b3676d0a1f2d9f2ff6a/library_capsule.jpg?t=1798780745",
+      "tag_ids": [
+        9,
+        6835,
+        1091588,
+        791774,
+        1666,
+        1716,
+        1720,
+        3834,
+        3839,
+        4252
       ]
     },
     {
@@ -3520875,6 +3524039,57 @@
         1716,
         4255,
         3871
+      ]
+    },
+    {
+      "appid": 5920800,
+      "name": "Chrono Prison",
+      "poster": "steam/apps/5920800/65344619603006d956368a433e67ec22186b1569/library_capsule.jpg?t=1798801301",
+      "tag_ids": [
+        122,
+        3834,
+        4106,
+        19,
+        4191,
+        3839,
+        21,
+        4608,
+        3987,
+        1742
+      ]
+    },
+    {
+      "appid": 5920880,
+      "name": "Discaster",
+      "poster": "steam/apps/5920880/997750c6672e6fd50e0791a87ab90bfa3f8c5cea/library_capsule.jpg?t=1798803084",
+      "tag_ids": [
+        599,
+        1239876,
+        597,
+        35079,
+        255534,
+        12472,
+        1654,
+        97376,
+        23491,
+        4136
+      ]
+    },
+    {
+      "appid": 5920890,
+      "name": "The Last Sea",
+      "poster": "steam/apps/5920890/8c4b935bf88c1b7cde4d427f898421363c6725d6/library_capsule.jpg?t=1798791657",
+      "tag_ids": [
+        9,
+        1676,
+        1662,
+        7332,
+        1659,
+        4328,
+        220585,
+        1708,
+        1645,
+        7107
       ]
     },
     {
@@ -3521014,6 +3524229,108 @@
       ]
     },
     {
+      "appid": 5921480,
+      "name": "FREEZE HELL",
+      "poster": "steam/apps/5921480/d6ddf353306da1de9a8365735276e6a14a6a0fe9/library_capsule.jpg?t=1798810897",
+      "tag_ids": [
+        597,
+        599,
+        35079,
+        7178,
+        3810,
+        3834,
+        4191,
+        4562,
+        3839,
+        4305
+      ]
+    },
+    {
+      "appid": 5921590,
+      "name": "Automation Monkeys",
+      "poster": "steam/apps/5921590/469a264a7bc00d5663e7bf705fd4667c85e6e006/library_capsule.jpg?t=1798795762",
+      "tag_ids": [
+        597,
+        9,
+        599,
+        7178,
+        4328,
+        560542,
+        1738,
+        615955,
+        35079,
+        9204
+      ]
+    },
+    {
+      "appid": 5922040,
+      "name": "100,000 Windows",
+      "poster": "steam/apps/5922040/7d120bca68c7510de4d8562dd90a549d02081362/library_capsule.jpg?t=1798789017",
+      "tag_ids": [
+        35079,
+        599,
+        560542,
+        255534,
+        4191,
+        3839,
+        1654,
+        4305,
+        492,
+        4252
+      ]
+    },
+    {
+      "appid": 5922090,
+      "name": "Guildland",
+      "poster": "steam/apps/5922090/60599f22d4f87da5607f809cb076ed9624a3655c/library_capsule.jpg?t=1798833830",
+      "tag_ids": [
+        9,
+        3813,
+        220585,
+        1775,
+        12057,
+        7332,
+        4252,
+        4202,
+        3993,
+        8945
+      ]
+    },
+    {
+      "appid": 5922300,
+      "name": "Large Pizza",
+      "poster": "steam/apps/5922300/19ab6e1df29940803778da2071f5e32379db5e50/library_capsule.jpg?t=1798825181",
+      "tag_ids": [
+        597,
+        599,
+        1220528,
+        35079,
+        1663,
+        4191,
+        3839,
+        3920,
+        12472,
+        1702
+      ]
+    },
+    {
+      "appid": 5922490,
+      "name": "The Last Elevator",
+      "poster": "steam/apps/5922490/9dad0359dff6fbcd1dbbc95cd6db6b4d96da87a9/library_capsule.jpg?t=1798857825",
+      "tag_ids": [
+        1667,
+        3839,
+        9157,
+        1721,
+        21,
+        4166,
+        492,
+        3978,
+        6426,
+        3942
+      ]
+    },
+    {
       "appid": 5922500,
       "name": "Naughty Devs 18+",
       "poster": "steam/apps/5922500/1e9db9a3eb87269ed2bb3dfa26a7627796e98658/library_capsule.jpg?t=1798142771",
@@ -3521045,6 +3524362,23 @@
         4191,
         3839,
         1697
+      ]
+    },
+    {
+      "appid": 5922740,
+      "name": "Nuts of Steel",
+      "poster": "steam/apps/5922740/6d085db931949a2d4a462f49f3f9645e125da29b/library_capsule.jpg?t=1798797289",
+      "tag_ids": [
+        19,
+        1773,
+        1774,
+        4255,
+        3798,
+        4758,
+        3841,
+        3871,
+        4562,
+        4195
       ]
     },
     {
@@ -3521116,6 +3524450,23 @@
       ]
     },
     {
+      "appid": 5923080,
+      "name": "Fliegeralarm Pinball",
+      "poster": "steam/apps/5923080/104bc3b190dd9e4ffd8ef4407960eb11940468ae/library_capsule.jpg?t=1798826779",
+      "tag_ids": [
+        597,
+        6621,
+        1773,
+        3968,
+        5154,
+        599,
+        4191,
+        4305,
+        7743,
+        4046
+      ]
+    },
+    {
       "appid": 5923110,
       "name": "Heirs of Soulfire",
       "poster": "steam/apps/5923110/50a899bf3c2a4563002e0694f837ee6674341f1e/library_capsule.jpg?t=1798147463",
@@ -3521163,6 +3524514,23 @@
         3964,
         492,
         9626
+      ]
+    },
+    {
+      "appid": 5923190,
+      "name": "Rot Riders",
+      "poster": "steam/apps/5923190/3767fecf842579e3fc852aecd71e67b7f31bf8d8/library_capsule.jpg?t=1798846981",
+      "tag_ids": [
+        3843,
+        19,
+        21,
+        1659,
+        11104,
+        3835,
+        1644,
+        1695,
+        4345,
+        1685
       ]
     },
     {
@@ -3521217,6 +3524585,23 @@
       ]
     },
     {
+      "appid": 5923420,
+      "name": "Mix Me Harder",
+      "poster": "steam/apps/5923420/d97748a3e3b0bf0ff9bd6979ba33b52a2e634fd3/library_capsule.jpg?t=1798780720",
+      "tag_ids": [
+        597,
+        1752,
+        1773,
+        3871,
+        4085,
+        4305,
+        5154,
+        7108,
+        492,
+        4182
+      ]
+    },
+    {
       "appid": 5923560,
       "name": "Pee & Poo Cleaning Co.",
       "poster": "steam/apps/5923560/178015eae1539cdd30cbe850a67693abd3ca92b3/library_capsule.jpg?t=1798837799",
@@ -3521248,6 +3524633,40 @@
         4747,
         3968,
         21
+      ]
+    },
+    {
+      "appid": 5924380,
+      "name": "Graybles Castle",
+      "poster": "steam/apps/5924380/56c30461c5fffd0b1fd33a909fc3a80e96b81afa/library_capsule.jpg?t=1798785013",
+      "tag_ids": [
+        19,
+        597,
+        1664,
+        3834,
+        4191,
+        3839,
+        4166,
+        4342,
+        113,
+        492
+      ]
+    },
+    {
+      "appid": 5924390,
+      "name": "SkeletonLord: Halls of Night",
+      "poster": "steam/apps/5924390/009f32546c5d62c1a093dd670d160b3002b96505/library_capsule.jpg?t=1798861805",
+      "tag_ids": [
+        9,
+        1084988,
+        3813,
+        4604,
+        4182,
+        492,
+        7107,
+        8945,
+        6730,
+        1708
       ]
     },
     {
@@ -3521319,6 +3524738,23 @@
       ]
     },
     {
+      "appid": 5924590,
+      "name": "The Blight Incident",
+      "poster": "steam/apps/5924590/dc8d0d432b925ba3b642faf275859cc007ba78c3/library_capsule.jpg?t=1798846367",
+      "tag_ids": [
+        19,
+        21,
+        4106,
+        3834,
+        4191,
+        3839,
+        4175,
+        4166,
+        492,
+        4342
+      ]
+    },
+    {
       "appid": 5924620,
       "name": "Golden Waterwheel",
       "poster": "steam/apps/5924620/80ffb108d4ca2dd706e0f623bbf13b6a60cce3b1/library_capsule.jpg?t=1798769327",
@@ -3521333,6 +3524769,91 @@
         12472,
         4695,
         255534
+      ]
+    },
+    {
+      "appid": 5925380,
+      "name": "The Paradise of Illunes",
+      "poster": "steam/apps/5925380/c5077ee4efb515f47dcfe0262a8807030bc0bcad/library_capsule.jpg?t=1798854096",
+      "tag_ids": [
+        3834,
+        122,
+        1646,
+        10695,
+        4231,
+        4434,
+        4106,
+        19,
+        7208,
+        4191
+      ]
+    },
+    {
+      "appid": 5925440,
+      "name": "The Mortar: Normandy 1944",
+      "poster": "steam/apps/5925440/920e86f301447019c31fc5d90cae310dfd96a1aa/library_capsule.jpg?t=1798790695",
+      "tag_ids": [
+        3813,
+        9,
+        3968,
+        4168,
+        599,
+        4150,
+        1774,
+        4191,
+        5851,
+        7481
+      ]
+    },
+    {
+      "appid": 5925540,
+      "name": "Echoes of the Arena",
+      "poster": "steam/apps/5925540/053fba2dd1b1a5e8a8c08369a63ddc248270a917/library_capsule.jpg?t=1798838466",
+      "tag_ids": [
+        9,
+        122,
+        1084988,
+        3959,
+        4604,
+        1708,
+        4182,
+        4236,
+        4747,
+        492
+      ]
+    },
+    {
+      "appid": 5925630,
+      "name": "JetSurge Circuit",
+      "poster": "steam/apps/5925630/a2d8040570597bae2337fd8b5f7def4e43edf9f8/library_capsule.jpg?t=1798855154",
+      "tag_ids": [
+        699,
+        1773,
+        1644,
+        15045,
+        4295,
+        1734,
+        5390,
+        3942,
+        492,
+        4182
+      ]
+    },
+    {
+      "appid": 5925780,
+      "name": "Lines: Forever",
+      "poster": "steam/apps/5925780/6b554bceedf0c07c8b51f77f8c326e0f475d3d05/library_capsule.jpg?t=1798798962",
+      "tag_ids": [
+        597,
+        1664,
+        6129,
+        1654,
+        4094,
+        4305,
+        4182,
+        3871,
+        4166,
+        97376
       ]
     },
     {
@@ -3521353,6 +3524874,57 @@
       ]
     },
     {
+      "appid": 5925850,
+      "name": "Walking Castle: Six Legs to Dawn",
+      "poster": "steam/apps/5925850/12c5d4e9decb04424d8906febb6b83064b3f69a3/library_capsule.jpg?t=1798861152",
+      "tag_ids": [
+        3834,
+        9,
+        3813,
+        599,
+        4328,
+        220585,
+        1645,
+        21,
+        7332,
+        4191
+      ]
+    },
+    {
+      "appid": 5925890,
+      "name": "Sugar Scoop",
+      "poster": "steam/apps/5925890/72b37a1e9ca05470a47d66cc72ab6287bd505e1e/library_capsule.jpg?t=1798780982",
+      "tag_ids": [
+        3841,
+        3834,
+        3839,
+        21,
+        1667,
+        10816,
+        1685,
+        7368,
+        3859,
+        4182
+      ]
+    },
+    {
+      "appid": 5925900,
+      "name": "Turnview: Webcam Head Tracking",
+      "poster": "steam/apps/5925900/32697c522131f2e6228467e0c1e1e11f5e8f0fe1/library_capsule.jpg?t=1798841640",
+      "tag_ids": [
+        87,
+        599,
+        699,
+        1644,
+        3839,
+        4175,
+        4182,
+        8013,
+        8075,
+        10383
+      ]
+    },
+    {
       "appid": 5925950,
       "name": "Stronghold Survivor",
       "poster": "steam/apps/5925950/467719ccfb897c1f99fe4ff159c91a54ab3029cf/library_capsule.jpg?t=1798214832",
@@ -3521367,6 +3524939,23 @@
         4328,
         599,
         1645
+      ]
+    },
+    {
+      "appid": 5926030,
+      "name": "Heliobound",
+      "poster": "steam/apps/5926030/18c37741f73bba2aa3ef828ad2538c74c1df8d61/library_capsule.jpg?t=1798842205",
+      "tag_ids": [
+        9,
+        1716,
+        1741,
+        3959,
+        14139,
+        3871,
+        3964,
+        3835,
+        3942,
+        1708
       ]
     },
     {
@@ -3521438,6 +3525027,23 @@
       ]
     },
     {
+      "appid": 5926320,
+      "name": "Unafraid",
+      "poster": "steam/apps/5926320/82e65e439c8462f6b1296e692ac36581874d5f06/library_capsule.jpg?t=1798839394",
+      "tag_ids": [
+        1721,
+        4166,
+        3834,
+        5900,
+        1710,
+        21,
+        1667,
+        3839,
+        492,
+        5716
+      ]
+    },
+    {
       "appid": 5926330,
       "name": "CLAW-D & OPEN OS - Save Earth",
       "poster": "steam/apps/5926330/e503394d1313193a48ff980b75e496056756c4c9/library_capsule.jpg?t=1798811868",
@@ -3521452,6 +3525058,40 @@
         597,
         35079,
         560542
+      ]
+    },
+    {
+      "appid": 5926360,
+      "name": "Who's The GOAT",
+      "poster": "steam/apps/5926360/3881bae4c9f9b0e8cab8a3a7ed6d1a9a95e7b916/library_capsule.jpg?t=1798827730",
+      "tag_ids": [
+        19,
+        1773,
+        4191,
+        4562,
+        4145,
+        4305,
+        1697,
+        5350,
+        4136,
+        1775
+      ]
+    },
+    {
+      "appid": 5926370,
+      "name": "Dino Diesel Inc",
+      "poster": "steam/apps/5926370/ab5bc9041bc7734d36774f1294d23cbbcefa643f/library_capsule.jpg?t=1798797341",
+      "tag_ids": [
+        19,
+        1663,
+        560542,
+        5160,
+        1774,
+        4191,
+        5547,
+        723991,
+        3839,
+        4821
       ]
     },
     {
@@ -3521523,6 +3525163,23 @@
       ]
     },
     {
+      "appid": 5926730,
+      "name": "Dust It Off!",
+      "poster": "steam/apps/5926730/aee3b9e27f852a4794be22eb502ecae90a747a4c/library_capsule.jpg?t=1798858342",
+      "tag_ids": [
+        597,
+        599,
+        23491,
+        1654,
+        3839,
+        916648,
+        1719,
+        4191,
+        9,
+        35079
+      ]
+    },
+    {
       "appid": 5926880,
       "name": "Slot Adventure",
       "poster": "steam/apps/5926880/f00d54ca46a7482deef910add465a24c77095866/library_capsule.jpg?t=1798771042",
@@ -3521571,6 +3525228,40 @@
       ]
     },
     {
+      "appid": 5927030,
+      "name": "Breaking Enigma 3D",
+      "poster": "steam/apps/5927030/dbd8b8f09215397a19aca912a16ef64f19c36c59/library_capsule.jpg?t=1798811453",
+      "tag_ids": [
+        19,
+        9,
+        21,
+        4106,
+        1773,
+        7178,
+        1664,
+        4191,
+        4252,
+        5350
+      ]
+    },
+    {
+      "appid": 5927070,
+      "name": "Delta Strike",
+      "poster": "steam/apps/5927070/b0eeedef02a4aeb8842846c9c457bab76b8d80af/library_capsule.jpg?t=1798852513",
+      "tag_ids": [
+        19,
+        597,
+        4106,
+        1773,
+        1774,
+        5547,
+        1023537,
+        4255,
+        4637,
+        4758
+      ]
+    },
+    {
       "appid": 5927140,
       "name": "Teacher of the Nile",
       "poster": "steam/apps/5927140/33f04f5d5c46287f420882cfb6fdf158b01f667c/library_capsule.jpg?t=1798787108",
@@ -3521585,6 +3525276,74 @@
         597,
         7332,
         8945
+      ]
+    },
+    {
+      "appid": 5927310,
+      "name": "BRINEBANNER",
+      "poster": "steam/apps/5927310/39396c37de7f8cb586b8a0012f1483f6d4164c57/library_capsule.jpg?t=1798848672",
+      "tag_ids": [
+        9,
+        1676,
+        7332,
+        3813,
+        8945,
+        4168,
+        4182,
+        4684,
+        1775,
+        4191
+      ]
+    },
+    {
+      "appid": 5927330,
+      "name": "Bastard Company",
+      "poster": "steam/apps/5927330/f437b8799cfe5cf805c8e51985702d51d7945977/library_capsule.jpg?t=1798851438",
+      "tag_ids": [
+        14139,
+        599,
+        9,
+        4791,
+        1708,
+        3942,
+        1741,
+        122,
+        4325,
+        21725
+      ]
+    },
+    {
+      "appid": 5927670,
+      "name": "Concert Tycoon",
+      "poster": "steam/apps/5927670/c5aa897cf7873d08ab990bc642c446cb0110484c/library_capsule.jpg?t=1798791302",
+      "tag_ids": [
+        599,
+        12472,
+        1643,
+        9,
+        1621,
+        4695,
+        8945,
+        4136,
+        492,
+        16689
+      ]
+    },
+    {
+      "appid": 5927840,
+      "name": "Train Factory",
+      "poster": "steam/apps/5927840/a3b76e3f87317d75e03b7ec994b3da71d023f8a9/library_capsule.jpg?t=1798828649",
+      "tag_ids": [
+        16689,
+        3813,
+        615955,
+        3810,
+        255534,
+        1643,
+        1702,
+        12472,
+        30358,
+        597
       ]
     },
     {
@@ -3521619,6 +3525378,23 @@
         3987,
         4168,
         1708
+      ]
+    },
+    {
+      "appid": 5928130,
+      "name": "Elira Slot-Queen",
+      "poster": "steam/apps/5928130/ba29d000efb1e1661903559c308fbbd2f8f07b7d/library_capsule.jpg?t=1798857150",
+      "tag_ids": [
+        16250,
+        4736,
+        4325,
+        4747,
+        597,
+        1773,
+        4182,
+        3964,
+        5154,
+        4342
       ]
     },
     {
@@ -3521685,6 +3525461,23 @@
         1654,
         4004,
         3993
+      ]
+    },
+    {
+      "appid": 5928920,
+      "name": "Rough to Riches",
+      "poster": "steam/apps/5928920/5520be8ef97074f7bcc334acf76c30cb803b327c/library_capsule.jpg?t=1798838614",
+      "tag_ids": [
+        597,
+        599,
+        3810,
+        560542,
+        4191,
+        4305,
+        492,
+        3839,
+        4252,
+        97376
       ]
     },
     {
@@ -3522045,6 +3525838,23 @@
       ]
     },
     {
+      "appid": 5929650,
+      "name": "How to Loot 1,000,000 Containers",
+      "poster": "steam/apps/5929650/6fabb942f5273eba27f58c39155714cc838821bd/library_capsule.jpg?t=1798837898",
+      "tag_ids": [
+        560542,
+        597,
+        599,
+        3968,
+        5363,
+        4236,
+        3839,
+        4136,
+        1654,
+        492
+      ]
+    },
+    {
       "appid": 5930090,
       "name": "Basementaur",
       "poster": "steam/apps/5930090/477402c47f6e9c98a4359a1bbbdeb11a311f52db/library_capsule.jpg?t=1798622239",
@@ -3522059,6 +3525869,23 @@
         1716,
         1751,
         5923
+      ]
+    },
+    {
+      "appid": 5930200,
+      "name": "Laser Cleaning Simulator",
+      "poster": "steam/apps/5930200/96b0e3a3da98ad1e957d4af5c3bb9452c4a191bf/library_capsule.jpg?t=1798812227",
+      "tag_ids": [
+        597,
+        599,
+        23491,
+        1220528,
+        35079,
+        91114,
+        492,
+        4191,
+        3839,
+        4175
       ]
     },
     {
@@ -3522147,6 +3525974,23 @@
       ]
     },
     {
+      "appid": 5933610,
+      "name": "All In for You",
+      "poster": "steam/apps/5933610/763d3879bd80a82ef392e40e401b2c12b72e625e/library_capsule.jpg?t=1798832268",
+      "tag_ids": [
+        597,
+        1666,
+        17389,
+        6835,
+        3871,
+        4085,
+        4305,
+        4726,
+        3839,
+        4136
+      ]
+    },
+    {
       "appid": 5933770,
       "name": "Lucky Little Desk",
       "poster": "steam/apps/5933770/040ccd43b42546d553f263d5f0321bc61c27b67a/library_capsule.jpg?t=1798237386",
@@ -3522229,6 +3526073,23 @@
         4236,
         4667,
         6730
+      ]
+    },
+    {
+      "appid": 5934600,
+      "name": "Sell A Million Fish",
+      "poster": "steam/apps/5934600/f95b14562f15bcce5f9fe70bd15eb214e180e9fa/library_capsule.jpg?t=1798831769",
+      "tag_ids": [
+        15564,
+        599,
+        91114,
+        560542,
+        97376,
+        1654,
+        597,
+        35079,
+        4695,
+        12472
       ]
     },
     {
@@ -3522861,6 +3526722,23 @@
       ]
     },
     {
+      "appid": 5948550,
+      "name": "Inkborne",
+      "poster": "steam/apps/5948550/9439f88ee46e411f8e13f5e7897d6b836ef40f3a/library_capsule.jpg?t=1798821324",
+      "tag_ids": [
+        4328,
+        597,
+        1654,
+        3810,
+        1643,
+        97376,
+        599,
+        4166,
+        4252,
+        5125
+      ]
+    },
+    {
       "appid": 5948950,
       "name": "Home Alone The Invasion PART 1",
       "poster": "steam/apps/5948950/830b9cffcc95638ef2eec2cf453be6294bd04833/library_capsule.jpg?t=1798797369",
@@ -3523131,6 +3527009,23 @@
       ]
     },
     {
+      "appid": 5954110,
+      "name": "O Mighty Book, Please!",
+      "poster": "steam/apps/5954110/b9f605164da6ab5359139d8aa7d9a3468c84c712/library_capsule.jpg?t=1798783254",
+      "tag_ids": [
+        9,
+        1091588,
+        4325,
+        3959,
+        3964,
+        32322,
+        1716,
+        1741,
+        1684,
+        4136
+      ]
+    },
+    {
       "appid": 5954570,
       "name": "Quadrillion Mushrooms",
       "poster": "steam/apps/5954570/9c5b0f2d76a1031afccebecd231984f794a93bcc/library_capsule.jpg?t=1798477334",
@@ -3523194,6 +3527089,23 @@
         3968,
         4191,
         4726
+      ]
+    },
+    {
+      "appid": 5957330,
+      "name": "Siegius: HD Collection",
+      "poster": "steam/apps/5957330/1529ff24bd1106cef763252c0c538c677d50675b/library_capsule.jpg?t=1798815244",
+      "tag_ids": [
+        1676,
+        9,
+        4158,
+        19,
+        3813,
+        3798,
+        1646,
+        6730,
+        3871,
+        6948
       ]
     },
     {
@@ -3523299,6 +3527211,23 @@
       ]
     },
     {
+      "appid": 5958340,
+      "name": "Ash & Mana",
+      "poster": "steam/apps/5958340/d75f03ed8fcea72a28f1274912e5d088b7f3bd91/library_capsule.jpg?t=1798842961",
+      "tag_ids": [
+        9,
+        5300,
+        1676,
+        599,
+        7332,
+        5363,
+        4057,
+        1684,
+        4182,
+        3859
+      ]
+    },
+    {
       "appid": 5958710,
       "name": "HouseRules",
       "poster": "steam/apps/5958710/7436d563a34cb0664920baeca06bcb1e947c2f78/library_capsule.jpg?t=1798554541",
@@ -3523350,6 +3527279,21 @@
       ]
     },
     {
+      "appid": 5959850,
+      "name": "Creepy Clinic",
+      "poster": "steam/apps/5959850/13f5cea5d29d085c270757b0e0d4cd85e6c21897/library_capsule.jpg?t=1798825407",
+      "tag_ids": [
+        4191,
+        4182,
+        1667,
+        1742,
+        1721,
+        4342,
+        492,
+        4064
+      ]
+    },
+    {
       "appid": 5960470,
       "name": "Leaf Away: Cozy Cleanup",
       "poster": "steam/apps/5960470/2f56d9014fa0abe1549798166b67dfb4d1c0cd0d/library_capsule.jpg?t=1798535180",
@@ -3523367,6 +3527311,23 @@
       ]
     },
     {
+      "appid": 5961370,
+      "name": "Pocket Furry XXX",
+      "poster": "steam/apps/5961370/b1b758909eb1a701fb48ec55671916c22181ffd9/library_capsule.jpg?t=1798798190",
+      "tag_ids": [
+        12095,
+        6650,
+        9551,
+        10235,
+        4947,
+        3799,
+        8093,
+        3810,
+        4695,
+        8945
+      ]
+    },
+    {
       "appid": 5961660,
       "name": "Keyception",
       "poster": "steam/apps/5961660/49f1a8de9c2d9abd9c43b2bf088d1f46a3048922/library_capsule.jpg?t=1798488969",
@@ -3523381,6 +3527342,23 @@
         492,
         3834,
         4252
+      ]
+    },
+    {
+      "appid": 5962100,
+      "name": "Secondhand Wonders",
+      "poster": "steam/apps/5962100/2c142eb32a1cc7f72ae19a9ab9c8379b5631001e/library_capsule.jpg?t=1798839764",
+      "tag_ids": [
+        21,
+        3834,
+        1664,
+        3839,
+        97376,
+        1654,
+        552282,
+        1742,
+        4252,
+        4057
       ]
     },
     {
@@ -3523655,6 +3527633,40 @@
       ]
     },
     {
+      "appid": 5968030,
+      "name": "California Lust Resort",
+      "poster": "steam/apps/5968030/4a8acc7c21a4082ce0c8c12a775f6cdd47ed601b/library_capsule.jpg?t=1798796469",
+      "tag_ids": [
+        4486,
+        3799,
+        4947,
+        597,
+        10235,
+        599,
+        9551,
+        21,
+        3871,
+        1654
+      ]
+    },
+    {
+      "appid": 5968050,
+      "name": "LUSTKEEPER: Horny Manor",
+      "poster": "steam/apps/5968050/d756e031fcb0cc8c4775868b53f7c31ef265f3c9/library_capsule.jpg?t=1798796466",
+      "tag_ids": [
+        597,
+        21,
+        3799,
+        1664,
+        9551,
+        3834,
+        1738,
+        3871,
+        4085,
+        4726
+      ]
+    },
+    {
       "appid": 5968190,
       "name": "Eat the Galaxy",
       "poster": "steam/apps/5968190/8f4b9a2204003845a1a0073c7564b03b4454035c/library_capsule.jpg?t=1798719719",
@@ -3523822,6 +3527834,23 @@
         3859,
         17389,
         4747
+      ]
+    },
+    {
+      "appid": 5972220,
+      "name": "Lasso Drift",
+      "poster": "steam/apps/5972220/ffde49da82913c214f43b9776cbf717129020dc1/library_capsule.jpg?t=1798834372",
+      "tag_ids": [
+        42804,
+        699,
+        4106,
+        4191,
+        3835,
+        1695,
+        19,
+        597,
+        4175,
+        1684
       ]
     },
     {
@@ -3524029,6 +3528058,57 @@
       ]
     },
     {
+      "appid": 5980780,
+      "name": "選戰風雲：Election Night",
+      "poster": "steam/apps/5980780/6a6f9b06cd5be714f6065392fb248d028a959fbe/library_capsule.jpg?t=1798782579",
+      "tag_ids": [
+        9,
+        32322,
+        26921,
+        1666,
+        1741,
+        597,
+        4004,
+        5923,
+        6691,
+        1651
+      ]
+    },
+    {
+      "appid": 5980850,
+      "name": "The Quantum Groove: Lions Gate, Cosmic Funk Portal",
+      "poster": "steam/apps/5980850/5c8626e9a2ef9c4f0f5eedef67d65daa67026ff7/library_capsule.jpg?t=1798784008",
+      "tag_ids": [
+        4231,
+        1621,
+        122,
+        4106,
+        4791,
+        1752,
+        3834,
+        1720,
+        1664,
+        492
+      ]
+    },
+    {
+      "appid": 5981010,
+      "name": "You Made This",
+      "poster": "steam/apps/5981010/4a1623a4d3d55f391206e0230d3cc8a3d989fb32/library_capsule.jpg?t=1798810315",
+      "tag_ids": [
+        3810,
+        597,
+        3968,
+        4136,
+        1697,
+        1719,
+        4191,
+        4195,
+        4252,
+        492
+      ]
+    },
+    {
       "appid": 5981250,
       "name": "Curse on the Siren's Lament",
       "poster": "steam/apps/5981250/5a2f4a1822c2b139d2b4adfa00095279c6b1f153/library_capsule.jpg?t=1798737659",
@@ -3524060,6 +3528140,23 @@
         8093,
         1742,
         35079
+      ]
+    },
+    {
+      "appid": 5982600,
+      "name": "Age of Aquariums",
+      "poster": "steam/apps/5982600/8e11a7b705a10e285ab55c4e38b59810fc666318/library_capsule.jpg?t=1798822538",
+      "tag_ids": [
+        597,
+        599,
+        1698,
+        3810,
+        916648,
+        1220528,
+        3871,
+        3964,
+        6691,
+        4166
       ]
     },
     {
@@ -3524199,6 +3528296,40 @@
       ]
     },
     {
+      "appid": 5989140,
+      "name": "Evolution Brawl",
+      "poster": "steam/apps/5989140/1108e8545a61de380f8b2cb8de0b47f9ac32e023/library_capsule.jpg?t=1798824113",
+      "tag_ids": [
+        9,
+        3959,
+        597,
+        1645,
+        4726,
+        916648,
+        492,
+        1676,
+        4182,
+        4305
+      ]
+    },
+    {
+      "appid": 5989290,
+      "name": "MischkaCityStations",
+      "poster": "steam/apps/5989290/84f6143469d973387d8357e4f71caddf7f238447/library_capsule.jpg?t=1798805161",
+      "tag_ids": [
+        4328,
+        26921,
+        3810,
+        9,
+        1643,
+        12472,
+        599,
+        4172,
+        1616,
+        10383
+      ]
+    },
+    {
       "appid": 5990790,
       "name": "Pancakes to the Moon 🥞🌕",
       "poster": "steam/apps/5990790/651e528c2b63198ab00d3eaf45786ef29ab620f2/library_capsule.jpg?t=1798749505",
@@ -3524233,6 +3528364,35 @@
       ]
     },
     {
+      "appid": 5992500,
+      "name": "Pocket Money",
+      "poster": "steam/apps/5992500/143413470dd94b20d9604009a5ace97497fbd5eb/library_capsule.jpg?t=1798853581",
+      "tag_ids": [
+        599,
+        560542,
+        6691,
+        4182,
+        597
+      ]
+    },
+    {
+      "appid": 5993120,
+      "name": "LIGHTBREACH",
+      "poster": "steam/apps/5993120/128dbf7242ed2b6c46d7f7420404c6196243b578/library_capsule.jpg?t=1798848012",
+      "tag_ids": [
+        1667,
+        3843,
+        3978,
+        3859,
+        3839,
+        19,
+        21,
+        1685,
+        4166,
+        3834
+      ]
+    },
+    {
       "appid": 5993400,
       "name": "Penis Bird: Backdoor Baseball",
       "poster": "steam/apps/5993400/2e2779ff5992007bc5f037db82eb0adc47c97d22/library_capsule.jpg?t=1798739919",
@@ -3524247,6 +3528407,23 @@
         492,
         4747,
         4191
+      ]
+    },
+    {
+      "appid": 5993950,
+      "name": "Old Town Market Together",
+      "poster": "steam/apps/5993950/d863103000bc55c0f6497babb7dbd54bab3399d3/library_capsule.jpg?t=1798841901",
+      "tag_ids": [
+        599,
+        1685,
+        3843,
+        91114,
+        597,
+        492,
+        12472,
+        3859,
+        97376,
+        10235
       ]
     },
     {
@@ -3524267,6 +3528444,23 @@
       ]
     },
     {
+      "appid": 5995220,
+      "name": "Glow Seek",
+      "poster": "steam/apps/5995220/90601d6d9ebd9e2a6933a689dc9b41d0eb4b74b5/library_capsule.jpg?t=1798827972",
+      "tag_ids": [
+        597,
+        7178,
+        3859,
+        4136,
+        4726,
+        1775,
+        1687,
+        5350,
+        4195,
+        4305
+      ]
+    },
+    {
       "appid": 5998060,
       "name": "Clause Zero",
       "poster": "steam/apps/5998060/842153c1abea7375fd7c2d1725178acfc5014675/library_capsule.jpg?t=1798742898",
@@ -3524281,6 +3528475,74 @@
         12472,
         6426,
         492
+      ]
+    },
+    {
+      "appid": 5998400,
+      "name": "Of Lust and Pride",
+      "poster": "steam/apps/5998400/87d8c24b1c68716630f5d83cfcdadf41e5b34081/library_capsule.jpg?t=1798780085",
+      "tag_ids": [
+        122,
+        21,
+        9,
+        9551,
+        11014,
+        4434,
+        10695,
+        1741,
+        4474,
+        1720
+      ]
+    },
+    {
+      "appid": 5999330,
+      "name": "Can't Park There",
+      "poster": "steam/apps/5999330/8f612911d72768f6c7cd291841a15a0b75f7ef4d/library_capsule.jpg?t=1798847918",
+      "tag_ids": [
+        35079,
+        599,
+        3968,
+        4191,
+        97376,
+        1654,
+        1695,
+        4195,
+        3859,
+        4182
+      ]
+    },
+    {
+      "appid": 5999350,
+      "name": "DEAD OMEN 2000",
+      "poster": "steam/apps/5999350/41d4e096589b7240f1007b46254ae87159ff7575/library_capsule.jpg?t=1798814858",
+      "tag_ids": [
+        1721,
+        21,
+        3843,
+        1667,
+        4166,
+        1664,
+        4182,
+        4345,
+        4667,
+        1685
+      ]
+    },
+    {
+      "appid": 6001900,
+      "name": "Saltbound: The Sea Collects",
+      "poster": "steam/apps/6001900/f1fcd10321a64c06527b65810299b3ac561bef31/library_capsule.jpg?t=1798836326",
+      "tag_ids": [
+        3964,
+        19,
+        15564,
+        3978,
+        21,
+        1654,
+        3834,
+        3871,
+        1759,
+        597
       ]
     },
     {
@@ -3524301,6 +3528563,57 @@
       ]
     },
     {
+      "appid": 6004100,
+      "name": "Coin Shop Simulator",
+      "poster": "steam/apps/6004100/3f3b93ae6bb8885cedbbb16fa0faa29096c07404/library_capsule.jpg?t=1798860393",
+      "tag_ids": [
+        599,
+        91114,
+        35079,
+        1220528,
+        5652,
+        12472,
+        4695,
+        97376,
+        4202,
+        3839
+      ]
+    },
+    {
+      "appid": 6004230,
+      "name": "Golden Dome Honeymoon",
+      "poster": "steam/apps/6004230/0bd70a70e75b4d1a3c187149ffaa9aa28831628a/library_capsule.jpg?t=1798827002",
+      "tag_ids": [
+        3799,
+        599,
+        4947,
+        21,
+        9551,
+        6426,
+        12095,
+        6971,
+        4085,
+        5608
+      ]
+    },
+    {
+      "appid": 6005240,
+      "name": "Every Sport Is a Weapon",
+      "poster": "steam/apps/6005240/d30d48c6e831b3848d7779c3afd7ac4ac6899408/library_capsule.jpg?t=1798853360",
+      "tag_ids": [
+        701,
+        723991,
+        42804,
+        3959,
+        1773,
+        1662,
+        4182,
+        4791,
+        1646,
+        19
+      ]
+    },
+    {
       "appid": 6006030,
       "name": "Horny Photo Studio",
       "poster": "steam/apps/6006030/a220cd862324b975ecd9b07d8aa174cc417c18d0/library_capsule.jpg?t=1798732396",
@@ -3524315,6 +3528628,40 @@
         4486,
         4085,
         3871
+      ]
+    },
+    {
+      "appid": 6013430,
+      "name": "Ten Days with Elena",
+      "poster": "steam/apps/6013430/4426c55c0c59779d2039377fd5fafef694fc5fb5/library_capsule.jpg?t=1798806394",
+      "tag_ids": [
+        3839,
+        6650,
+        12095,
+        6426,
+        4182,
+        492,
+        597,
+        1719,
+        3799,
+        4191
+      ]
+    },
+    {
+      "appid": 6019350,
+      "name": "Her Private Collection: Seven Sins - Lust Arcana",
+      "poster": "steam/apps/6019350/4a4d4b7fc51ac3157cb932bceff1657a6c13af7a/library_capsule.jpg?t=1798799805",
+      "tag_ids": [
+        9,
+        12095,
+        1084988,
+        6650,
+        791774,
+        1666,
+        9130,
+        3959,
+        492,
+        4604
       ]
     },
     {

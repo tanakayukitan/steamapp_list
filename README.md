@@ -16,8 +16,8 @@ The list files contain a `total` count, tag metadata, and an `apps` array. In th
 
 GitHub Actions fetches the list daily at 00:00 UTC (07:00 WIB) and commits changes automatically. Poster and tag metadata is fetched from Steam's store browse API and cached from the previous run, so later runs only fetch new apps.
 
-Steam apps: **215,587**
+Steam apps: **215,845**
 
-Last successful fetch: **2027-01-02 01:56:38 UTC**
+Last successful fetch: **2027-01-02 04:04:23 UTC**
 
 You can also trigger an update manually from the [Actions tab](../../actions/workflows/update-steam-games.yml).
