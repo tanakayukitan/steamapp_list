@@ -301,6 +301,8 @@ def main():
     full_apps = []
     for appid, name, poster, tag_ids in game_records:
         compact_app = {"i": appid, "n": name}
+        if not poster:
+            compact_app["p"] = 0
         if tag_ids:
             compact_app["t"] = [tag_index[tag_id] for tag_id in tag_ids]
         compact_apps.append(compact_app)
